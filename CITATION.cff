@@ -24,11 +24,6 @@ keywords:
   - composite index
   - country ranking
   - quarterly report
-# After the first Zenodo release, add its concept DOI here:
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.TODO"
-#     description: "All versions of the Global AI Depth Index"
 preferred-citation:
   type: report
   title: "The Global AI Depth Index, Q4 2026, methodology version 1.0"

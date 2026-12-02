@@ -107,7 +107,7 @@ The data are scores, ranks, and ranges. The values of the individual indicators 
 
 > Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4
 
-[`CITATION.cff`](CITATION.cff) gives the same citation to GitHub's "Cite this repository" button and to reference managers. Each release is archived on Zenodo with its own DOI.
+Please cite the report, at the link above, rather than this repository. [`CITATION.cff`](CITATION.cff) gives the same citation to GitHub's "Cite this repository" button and to reference managers.
 
 ```bibtex
 @techreport{automaton2026depth,
