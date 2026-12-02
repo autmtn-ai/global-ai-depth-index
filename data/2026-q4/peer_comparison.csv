@@ -1,0 +1,166 @@
+iso3,iso2,name,gdp_per_capita_usd,gap_to_peer_line,gap_low,gap_high,position
+USA,US,United States,86170,17.1,5.4,28.1,above
+CHN,CN,China,13293,26.5,20.1,33.3,not called (partly estimated)
+SGP,SG,Singapore,94897,8.7,6.4,9.5,above
+KOR,KR,South Korea,36239,12.4,10.2,15.1,above
+ARE,AE,UAE,50274,8.9,6.7,11,above
+FRA,FR,France,46103,4.3,1.8,6.2,above
+CHE,CH,Switzerland,107702,-2.1,-5,-0.3,below
+GBR,GB,United Kingdom,53341,1.5,-0.9,3.1,within
+NLD,NL,Netherlands,67465,2.2,0.4,3.5,above
+CAN,CA,Canada,55016,2.5,0.5,4.1,above
+ISR,IL,Israel,54217,6.6,4.6,8.4,above
+DEU,DE,Germany,56104,-0.9,-3.1,0.5,within
+NOR,NO,Norway,89889,-0.4,-2.7,1,within
+AUS,AU,Australia,64610,-0.7,-2.8,0.9,within
+SWE,SE,Sweden,57223,1.5,-0.4,2.8,within
+JPN,JP,Japan,33797,1.1,-1.1,3,within
+DNK,DK,Denmark,71026,-0.5,-3.1,1.3,within
+ESP,ES,Spain,35327,1,-0.5,2.3,within
+FIN,FI,Finland,53156,0.3,-2,2.2,within
+LUX,LU,Luxembourg,137782,-6.9,-10.6,-4.8,not called (partly estimated)
+IRL,IE,Ireland,112895,-10.8,-14.6,-8.9,below
+ISL,IS,Iceland,85863,0.3,-2.9,2.7,not called (partly estimated)
+LTU,LT,Lithuania,29604,6.4,3.8,9.4,above
+AUT,AT,Austria,58269,-5.3,-7.1,-4.1,below
+ITA,IT,Italy,40430,-6.1,-8.5,-4.9,below
+NZL,NZ,New Zealand,49432,-2.6,-4.9,-0.5,below
+BEL,BE,Belgium,56582,-6.7,-8.7,-5.2,below
+PRT,PT,Portugal,29328,0.4,-0.9,1.4,within
+EST,EE,Estonia,31428,4.1,1.2,6.7,not called (partly estimated)
+POL,PL,Poland,25104,-1.3,-2.6,-0.1,below
+MLT,MT,Malta,44024,2.2,-0.2,4.5,not called (partly estimated)
+SVN,SI,Slovenia,34301,1.9,0.4,3.7,above
+CZE,CZ,Czechia,31828,-1.3,-2.6,0,within
+SAU,SA,Saudi Arabia,35528,-5.8,-7.8,-3.5,below
+CYP,CY,Cyprus,27707,4,1.1,6.4,not called (partly estimated)
+AND,AD,Andorra,49357,4,1,5.5,not called (partly estimated)
+LVA,LV,Latvia,23579,4.4,1.4,7.6,not called (partly estimated)
+BGR,BG,Bulgaria,17597,3.6,2.2,5.5,above
+QAT,QA,Qatar,75685,-10.6,-13.8,-8.4,below
+GRC,GR,Greece,24626,-0.8,-2.1,0.6,within
+HUN,HU,Hungary,23305,-0.3,-1.8,1.7,within
+SVK,SK,Slovakia,25993,-0.8,-1.8,0.5,within
+BRA,BR,Brazil,10311,0.4,-0.4,1.7,within
+MYS,MY,Malaysia,11874,2.7,1.8,3.9,above
+CHL,CL,Chile,16659,0.3,-0.6,1.4,within
+HRV,HR,Croatia,24050,0.1,-0.7,1.2,within
+SRB,RS,Serbia,13678,4.1,2.7,5.8,above
+TUR,TR,Turkiye,15893,-2.6,-3.1,-1.7,below
+MNE,ME,Montenegro,13270,7.7,4.7,12.1,not called (partly estimated)
+URY,UY,Uruguay,24308,-0.7,-1.3,0.1,within
+GEO,GE,Georgia,8968,7.3,5.5,10.1,above
+BHR,BH,Bahrain,29717,-1.5,-3.7,0.3,not called (partly estimated)
+VNM,VN,Vietnam,4717,6.5,4.4,9.2,above
+ARG,AR,Argentina,13970,-1.5,-2.5,0,within
+IND,IN,India,2592,6.2,5,7.8,above
+KAZ,KZ,Kazakhstan,14155,-0.6,-1.7,1.2,within
+CRI,CR,Costa Rica,18853,-1.1,-2.3,0.6,within
+COL,CO,Colombia,7951,1.9,0.3,3.9,above
+ROU,RO,Romania,20080,-4.6,-5.1,-4,below
+MDA,MD,Moldova,7579,7.1,5.6,9.1,above
+OMN,OM,Oman,20285,-2.4,-3.6,-1.1,below
+AZE,AZ,Azerbaijan,7295,4.5,1.8,8.5,above
+THA,TH,Thailand,7387,1,-0.1,2.6,within
+ZAF,ZA,South Africa,6267,2.5,1,4.5,above
+MUS,MU,Mauritius,11991,3.9,1.3,6.2,not called (partly estimated)
+BRN,BN,Brunei,33153,-2.9,-4.8,-0.6,not called (partly estimated)
+LBN,LB,Lebanon,4473,7.8,5.8,10.4,above
+JOR,JO,Jordan,5074,5.9,4.1,8.6,above
+ALB,AL,Albania,11374,2.5,1.8,3.7,above
+MKD,MK,North Macedonia,9292,4.4,1.5,6.8,not called (partly estimated)
+BIH,BA,Bosnia and Herzegovina,9398,3.2,2.1,4.8,above
+TUN,TN,Tunisia,4188,6.7,4.7,9.2,above
+PER,PE,Peru,8526,-0.3,-1.3,1.2,within
+KWT,KW,Kuwait,32856,-9.1,-10.8,-7.7,below
+MEX,MX,Mexico,13988,-7.7,-9.2,-6.2,below
+IDN,ID,Indonesia,4925,0.3,-0.2,1.2,within
+PHL,PH,Philippines,3985,3.2,1.9,5.1,above
+UKR,UA,Ukraine,5040,3.2,0.9,6.1,above
+TTO,TT,Trinidad and Tobago,18733,-1.7,-3.8,0.2,not called (partly estimated)
+PAN,PA,Panama,19161,-4.2,-5.3,-3,below
+BRB,BB,Barbados,26897,-2,-4.7,-0.2,not called (partly estimated)
+ECU,EC,Ecuador,6827,1.4,0.5,3.1,above
+BHS,BS,Bahamas,39455,-6.7,-9.7,-4.2,not called (partly estimated)
+MNG,MN,Mongolia,6751,3.9,3,5.4,above
+MDV,MV,Maldives,13379,1.7,-0.7,4,not called (partly estimated)
+MAR,MA,Morocco,4218,3.3,2.1,5.5,above
+LCA,LC,Saint Lucia,14494,2.1,-0.1,4.2,not called (partly estimated)
+RUS,RU,Russia,15219,-11,-14.7,-7.5,not called (partly estimated)
+DOM,DO,Dominican Republic,10876,-3.5,-5,-1.5,below
+JAM,JM,Jamaica,7754,1.3,0.1,3.2,above
+ARM,AM,Armenia,8556,0.3,-2.9,3.7,within
+EGY,EG,Egypt,3338,1.1,0.1,2.5,above
+DZA,DZ,Algeria,5753,-1.5,-1.9,-0.5,below
+SLV,SV,El Salvador,5503,1.6,0.7,3.1,above
+PRY,PY,Paraguay,6457,0.4,0.1,1.4,above
+BLR,BY,Belarus,8606,-2.3,-5.6,0.9,not called (partly estimated)
+BWA,BW,Botswana,7650,0.4,-0.5,1.4,within
+UZB,UZ,Uzbekistan,3337,2,-0.8,5.8,within
+BTN,BT,Bhutan,4228,5,2.1,7.3,not called (partly estimated)
+FJI,FJ,Fiji,6426,2.2,0,4,not called (partly estimated)
+NPL,NP,Nepal,1460,6.3,4.8,8.2,above
+LBY,LY,Libya,6569,-1.2,-2.2,-0.1,below
+IRN,IR,Iran,5190,-3.4,-6.3,-0.6,not called (partly estimated)
+KGZ,KG,Kyrgyzstan,2515,4.7,3.3,7,above
+BOL,BO,Bolivia,4421,0.2,-0.5,1.5,within
+NAM,NA,Namibia,4502,2,1.5,2.9,above
+LKA,LK,Sri Lanka,4545,-1.1,-3.8,1.8,within
+PAK,PK,Pakistan,1479,2.4,1.3,4.1,above
+IRQ,IQ,Iraq,6074,-4.7,-6.1,-3.3,below
+SEN,SN,Senegal,1739,4.4,3.3,5.9,above
+CPV,CV,Cabo Verde,5170,2.5,0.4,4.5,not called (partly estimated)
+GHA,GH,Ghana,2419,1.6,0.7,2.9,above
+KEN,KE,Kenya,2133,1.7,0.3,3.5,above
+GTM,GT,Guatemala,6151,-3.7,-4.6,-2.3,below
+GUY,GY,Guyana,29675,-11.3,-14.2,-8.7,below
+NGA,NG,Nigeria,1084,2.9,1.8,4.4,above
+GAB,GA,Gabon,8230,-3.9,-6.9,-2.9,below
+HND,HN,Honduras,3416,-0.3,-0.9,0.7,within
+NIC,NI,Nicaragua,2848,1.1,0.6,2.4,above
+CIV,CI,Cote d'Ivoire,2728,-0.5,-1.3,0.6,within
+BLZ,BZ,Belize,7681,-1.4,-3.4,0.8,not called (partly estimated)
+CMR,CM,Cameroon,1830,1.5,0.4,3,above
+SWZ,SZ,Eswatini,3910,0.9,-1.4,2.7,not called (partly estimated)
+RWA,RW,Rwanda,1060,4.6,2.5,7.2,above
+BGD,BD,Bangladesh,2593,-3.2,-4.6,-1.3,below
+BEN,BJ,Benin,1485,2.8,2.1,4.1,above
+VEN,VE,Venezuela,4244,-4.2,-6.7,-1.6,not called (partly estimated)
+ZMB,ZM,Zambia,1187,2.7,1.9,3.9,above
+DJI,DJ,Djibouti,3553,0.3,-1.9,2.2,not called (partly estimated)
+SUR,SR,Suriname,6962,-2.9,-4.3,-1.2,below
+TGO,TG,Togo,1266,2.7,2.1,3.6,above
+ZWE,ZW,Zimbabwe,2496,-1.7,-2.5,-0.8,below
+MRT,MR,Mauritania,2105,0.5,0.5,1.2,above
+GMB,GM,Gambia,871,4.9,4.1,5.9,above
+LAO,LA,Laos,2124,-0.9,-1.6,0.3,within
+LSO,LS,Lesotho,1023,3.5,3,4.2,above
+TLS,TL,Timor-Leste,1332,2.4,-1.4,4.5,not called (partly estimated)
+AGO,AO,Angola,2721,-5,-6.2,-3.5,below
+MDG,MG,Madagascar,550,2.9,2.1,3.8,above
+ETH,ET,Ethiopia,1134,-1.7,-3.3,-0.4,below
+KHM,KH,Cambodia,2628,-4.1,-6.7,-1.2,below
+BFA,BF,Burkina Faso,982,0.3,-1,1.2,within
+COG,CG,Congo,2482,-2.9,-3.9,-1.7,below
+TJK,TJ,Tajikistan,1362,-0.5,-2.7,2,within
+TZA,TZ,Tanzania,1156,-1.8,-2.9,-0.8,below
+MMR,MM,Myanmar,1359,-2.4,-3.2,-1.4,below
+MWI,MW,Malawi,522,2.6,0.9,3.6,above
+UGA,UG,Uganda,1078,-1.9,-3.1,-0.6,below
+SLE,SL,Sierra Leone,807,1,0.4,1.7,above
+LBR,LR,Liberia,851,0.6,0.1,1.3,above
+MOZ,MZ,Mozambique,657,-0.3,-1.1,0.8,within
+GIN,GN,Guinea,1695,-4.1,-5.5,-2.9,below
+PNG,PG,Papua New Guinea,2912,-6.6,-8.2,-4.9,below
+SOM,SO,Somalia,630,-0.1,-1.7,1.9,within
+MLI,ML,Mali,1093,-3.1,-5.4,-1.8,below
+COD,CD,DR Congo,693,-2.8,-3.8,-2.1,below
+TKM,TM,Turkmenistan,5904,-11.5,-14.5,-7.9,not called (partly estimated)
+HTI,HT,Haiti,2060,-5.9,-7.6,-4,below
+SDN,SD,Sudan,985,-3.9,-5.8,-3.2,below
+AFG,AF,Afghanistan,417,-1.3,-2.6,0.9,within
+BDI,BI,Burundi,216,0.8,-0.3,1.3,within
+TCD,TD,Chad,981,-5.1,-10.4,-3.9,below
+NER,NE,Niger,730,-4.7,-8.8,-3.4,below
+GNB,GW,Guinea-Bissau,998,-4,-6.7,-0.9,not called (partly estimated)
+CAF,CF,Central African Republic,516,-3.3,-5.9,-0.7,not called (partly estimated)

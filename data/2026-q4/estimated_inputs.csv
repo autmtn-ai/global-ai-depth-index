@@ -1,0 +1,55 @@
+iso3,iso2,name,input,basis,usage_indicator
+CHN,CN,China,AI usage intensity (two-lab consensus),proxy (domestic-platform bridge),true
+CHN,CN,China,GitHub developers per million,proxy (domestic-platform bridge),false
+CHN,CN,China,Accelerator command,"estimated: the midpoint of a sourced range, above the measured lower bound",false
+FRA,FR,France,AI compute arrived,estimated from operational data-centre capacity,false
+NLD,NL,Netherlands,AI compute arrived,estimated from operational data-centre capacity,false
+DEU,DE,Germany,AI compute arrived,estimated from operational data-centre capacity,false
+SWE,SE,Sweden,AI compute arrived,estimated from operational data-centre capacity,false
+DNK,DK,Denmark,AI compute arrived,estimated from operational data-centre capacity,false
+ESP,ES,Spain,AI compute arrived,estimated from operational data-centre capacity,false
+TWN,TW,Taiwan,AI compute arrived,estimated from operational data-centre capacity,false
+FIN,FI,Finland,AI compute arrived,estimated from operational data-centre capacity,false
+LUX,LU,Luxembourg,Share of the working-age population using AI,estimated,true
+IRL,IE,Ireland,AI compute arrived,estimated from operational data-centre capacity,false
+ISL,IS,Iceland,Share of the working-age population using AI,estimated,true
+AUT,AT,Austria,AI compute arrived,estimated from operational data-centre capacity,false
+ITA,IT,Italy,AI compute arrived,estimated from operational data-centre capacity,false
+BEL,BE,Belgium,AI compute arrived,estimated from operational data-centre capacity,false
+PRT,PT,Portugal,AI compute arrived,estimated from operational data-centre capacity,false
+EST,EE,Estonia,Share of the working-age population using AI,estimated,true
+POL,PL,Poland,AI compute arrived,estimated from operational data-centre capacity,false
+MLT,MT,Malta,Share of the working-age population using AI,estimated,true
+CYP,CY,Cyprus,Share of the working-age population using AI,estimated,true
+AND,AD,Andorra,Share of the working-age population using AI,estimated,true
+LVA,LV,Latvia,Share of the working-age population using AI,estimated,true
+GRC,GR,Greece,AI compute arrived,estimated from operational data-centre capacity,false
+MNE,ME,Montenegro,Share of the working-age population using AI,estimated,true
+BHR,BH,Bahrain,Share of the working-age population using AI,estimated,true
+VNM,VN,Vietnam,AI compute arrived,estimated from operational data-centre capacity,false
+MUS,MU,Mauritius,Share of the working-age population using AI,estimated,true
+BRN,BN,Brunei,Share of the working-age population using AI,estimated,true
+MKD,MK,North Macedonia,Share of the working-age population using AI,estimated,true
+TTO,TT,Trinidad and Tobago,Share of the working-age population using AI,estimated,true
+BRB,BB,Barbados,Share of the working-age population using AI,estimated,true
+BHS,BS,Bahamas,Share of the working-age population using AI,estimated,true
+MDV,MV,Maldives,Share of the working-age population using AI,estimated,true
+LCA,LC,Saint Lucia,Share of the working-age population using AI,estimated,true
+RUS,RU,Russia,AI usage intensity (two-lab consensus),estimated,true
+BLR,BY,Belarus,AI usage intensity (two-lab consensus),estimated,true
+BTN,BT,Bhutan,Share of the working-age population using AI,estimated,true
+FJI,FJ,Fiji,Share of the working-age population using AI,estimated,true
+IRN,IR,Iran,AI usage intensity (two-lab consensus),estimated,true
+CPV,CV,Cabo Verde,Share of the working-age population using AI,estimated,true
+BLZ,BZ,Belize,Share of the working-age population using AI,estimated,true
+SWZ,SZ,Eswatini,Share of the working-age population using AI,estimated,true
+VEN,VE,Venezuela,AI usage intensity (two-lab consensus),estimated,true
+DJI,DJ,Djibouti,Share of the working-age population using AI,estimated,true
+CUB,CU,Cuba,AI usage intensity (two-lab consensus),estimated,true
+TLS,TL,Timor-Leste,Share of the working-age population using AI,estimated,true
+YEM,YE,Yemen,Share of the working-age population using AI,estimated,true
+SYR,SY,Syria,AI usage intensity (two-lab consensus),estimated,true
+TKM,TM,Turkmenistan,AI usage intensity (two-lab consensus),estimated,true
+ERI,ER,Eritrea,AI usage intensity (two-lab consensus),estimated,true
+GNB,GW,Guinea-Bissau,AI usage intensity (two-lab consensus),estimated,true
+CAF,CF,Central African Republic,AI usage intensity (two-lab consensus),estimated,true

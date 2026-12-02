@@ -1,0 +1,976 @@
+iso3,iso2,name,status,pillar,pillar_weight,score,rank
+USA,US,United States,ranked,Reach,0.0923076923076923,68.1,23
+USA,US,United States,ranked,Intensity,0.1846153846153846,66.8,26
+USA,US,United States,ranked,Builders,0.1846153846153846,83.1,5
+USA,US,United States,ranked,Foundations,0.13846153846153844,87.2,7
+USA,US,United States,ranked,Frontier,0.4,91.3,1
+CHN,CN,China,ranked,Reach,0.0923076923076923,82.8,4
+CHN,CN,China,ranked,Intensity,0.1846153846153846,60.8,38
+CHN,CN,China,ranked,Builders,0.1846153846153846,64.3,21
+CHN,CN,China,ranked,Foundations,0.13846153846153844,75.1,29
+CHN,CN,China,ranked,Frontier,0.4,69.8,2
+SGP,SG,Singapore,ranked,Reach,0.0923076923076923,92.1,2
+SGP,SG,Singapore,ranked,Intensity,0.1846153846153846,89.8,1
+SGP,SG,Singapore,ranked,Builders,0.1846153846153846,90.8,1
+SGP,SG,Singapore,ranked,Foundations,0.13846153846153844,90.8,1
+SGP,SG,Singapore,ranked,Frontier,0.4,17.4,10
+KOR,KR,South Korea,ranked,Reach,0.0923076923076923,75.5,13
+KOR,KR,South Korea,ranked,Intensity,0.1846153846153846,69.9,19
+KOR,KR,South Korea,ranked,Builders,0.1846153846153846,78.3,11
+KOR,KR,South Korea,ranked,Foundations,0.13846153846153844,82.6,13
+KOR,KR,South Korea,ranked,Frontier,0.4,31.4,3
+ARE,AE,UAE,ranked,Reach,0.0923076923076923,96.8,1
+ARE,AE,UAE,ranked,Intensity,0.1846153846153846,72.1,14
+ARE,AE,UAE,ranked,Builders,0.1846153846153846,77.3,14
+ARE,AE,UAE,ranked,Foundations,0.13846153846153844,82.5,15
+ARE,AE,UAE,ranked,Frontier,0.4,17.5,9
+FRA,FR,France,ranked,Reach,0.0923076923076923,82.8,5
+FRA,FR,France,ranked,Intensity,0.1846153846153846,71,15
+FRA,FR,France,ranked,Builders,0.1846153846153846,72.3,17
+FRA,FR,France,ranked,Foundations,0.13846153846153844,82.2,16
+FRA,FR,France,ranked,Frontier,0.4,22,4
+CHE,CH,Switzerland,ranked,Reach,0.0923076923076923,74.2,15
+CHE,CH,Switzerland,ranked,Intensity,0.1846153846153846,78.5,4
+CHE,CH,Switzerland,ranked,Builders,0.1846153846153846,87.8,2
+CHE,CH,Switzerland,ranked,Foundations,0.13846153846153844,83.8,10
+CHE,CH,Switzerland,ranked,Frontier,0.4,11.6,14
+GBR,GB,United Kingdom,ranked,Reach,0.0923076923076923,78.2,9
+GBR,GB,United Kingdom,ranked,Intensity,0.1846153846153846,64.8,32
+GBR,GB,United Kingdom,ranked,Builders,0.1846153846153846,79,9
+GBR,GB,United Kingdom,ranked,Foundations,0.13846153846153844,84,9
+GBR,GB,United Kingdom,ranked,Frontier,0.4,20.7,6
+NLD,NL,Netherlands,ranked,Reach,0.0923076923076923,78,10
+NLD,NL,Netherlands,ranked,Intensity,0.1846153846153846,78.5,6
+NLD,NL,Netherlands,ranked,Builders,0.1846153846153846,78,12
+NLD,NL,Netherlands,ranked,Foundations,0.13846153846153844,87.4,5
+NLD,NL,Netherlands,ranked,Frontier,0.4,13.1,12
+CAN,CA,Canada,ranked,Reach,0.0923076923076923,73.6,17
+CAN,CA,Canada,ranked,Intensity,0.1846153846153846,72.5,12
+CAN,CA,Canada,ranked,Builders,0.1846153846153846,78.9,10
+CAN,CA,Canada,ranked,Foundations,0.13846153846153844,81.8,18
+CAN,CA,Canada,ranked,Frontier,0.4,18.1,8
+ISR,IL,Israel,ranked,Reach,0.0923076923076923,73.8,16
+ISR,IL,Israel,ranked,Intensity,0.1846153846153846,70.8,16
+ISR,IL,Israel,ranked,Builders,0.1846153846153846,87.4,3
+ISR,IL,Israel,ranked,Foundations,0.13846153846153844,81.6,21
+ISR,IL,Israel,ranked,Frontier,0.4,14.8,11
+DEU,DE,Germany,ranked,Reach,0.0923076923076923,67.3,26
+DEU,DE,Germany,ranked,Intensity,0.1846153846153846,65.4,31
+DEU,DE,Germany,ranked,Builders,0.1846153846153846,75.9,15
+DEU,DE,Germany,ranked,Foundations,0.13846153846153844,89.9,3
+DEU,DE,Germany,ranked,Frontier,0.4,19.8,7
+NOR,NO,Norway,ranked,Reach,0.0923076923076923,82.6,6
+NOR,NO,Norway,ranked,Intensity,0.1846153846153846,73.9,9
+NOR,NO,Norway,ranked,Builders,0.1846153846153846,84.7,4
+NOR,NO,Norway,ranked,Foundations,0.13846153846153844,86.1,8
+NOR,NO,Norway,ranked,Frontier,0.4,6.3,21
+AUS,AU,Australia,ranked,Reach,0.0923076923076923,75.6,12
+AUS,AU,Australia,ranked,Intensity,0.1846153846153846,76.7,8
+AUS,AU,Australia,ranked,Builders,0.1846153846153846,73.4,16
+AUS,AU,Australia,ranked,Foundations,0.13846153846153844,81.7,19
+AUS,AU,Australia,ranked,Frontier,0.4,12.7,13
+SWE,SE,Sweden,ranked,Reach,0.0923076923076923,72.5,19
+SWE,SE,Sweden,ranked,Intensity,0.1846153846153846,67.7,23
+SWE,SE,Sweden,ranked,Builders,0.1846153846153846,79.2,7
+SWE,SE,Sweden,ranked,Foundations,0.13846153846153844,83.1,12
+SWE,SE,Sweden,ranked,Frontier,0.4,9.3,18
+JPN,JP,Japan,ranked,Reach,0.0923076923076923,57.6,51
+JPN,JP,Japan,ranked,Intensity,0.1846153846153846,58.8,46
+JPN,JP,Japan,ranked,Builders,0.1846153846153846,65.3,20
+JPN,JP,Japan,ranked,Foundations,0.13846153846153844,88.9,4
+JPN,JP,Japan,ranked,Frontier,0.4,21.4,5
+DNK,DK,Denmark,ranked,Reach,0.0923076923076923,67.4,25
+DNK,DK,Denmark,ranked,Intensity,0.1846153846153846,68.7,22
+DNK,DK,Denmark,ranked,Builders,0.1846153846153846,82.4,6
+DNK,DK,Denmark,ranked,Foundations,0.13846153846153844,87.4,6
+DNK,DK,Denmark,ranked,Frontier,0.4,5.4,27
+ESP,ES,Spain,ranked,Reach,0.0923076923076923,79.3,7
+ESP,ES,Spain,ranked,Intensity,0.1846153846153846,65.9,28
+ESP,ES,Spain,ranked,Builders,0.1846153846153846,68.9,18
+ESP,ES,Spain,ranked,Foundations,0.13846153846153844,82,17
+ESP,ES,Spain,ranked,Frontier,0.4,7.6,20
+TWN,TW,Taiwan,ranked,Reach,0.0923076923076923,68.9,21
+TWN,TW,Taiwan,ranked,Intensity,0.1846153846153846,59,45
+TWN,TW,Taiwan,ranked,Builders,0.1846153846153846,77.6,13
+TWN,TW,Taiwan,ranked,Foundations,0.13846153846153844,76.6,26
+TWN,TW,Taiwan,ranked,Frontier,0.4,10,16
+FIN,FI,Finland,ranked,Reach,0.0923076923076923,65.3,33
+FIN,FI,Finland,ranked,Intensity,0.1846153846153846,64,33
+FIN,FI,Finland,ranked,Builders,0.1846153846153846,61.4,23
+FIN,FI,Finland,ranked,Foundations,0.13846153846153844,90.8,2
+FIN,FI,Finland,ranked,Frontier,0.4,9.5,17
+LUX,LU,Luxembourg,ranked,Reach,0.0923076923076923,73.1,18
+LUX,LU,Luxembourg,ranked,Intensity,0.1846153846153846,81.1,2
+LUX,LU,Luxembourg,ranked,Builders,0.1846153846153846,63.2,22
+LUX,LU,Luxembourg,ranked,Foundations,0.13846153846153844,81.6,20
+LUX,LU,Luxembourg,ranked,Frontier,0.4,0,
+IRL,IE,Ireland,ranked,Reach,0.0923076923076923,83,3
+IRL,IE,Ireland,ranked,Intensity,0.1846153846153846,67.5,24
+IRL,IE,Ireland,ranked,Builders,0.1846153846153846,59,27
+IRL,IE,Ireland,ranked,Foundations,0.13846153846153844,82.6,14
+IRL,IE,Ireland,ranked,Frontier,0.4,5.2,28
+ISL,IS,Iceland,ranked,Reach,0.0923076923076923,67.9,24
+ISL,IS,Iceland,ranked,Intensity,0.1846153846153846,73.9,10
+ISL,IS,Iceland,ranked,Builders,0.1846153846153846,60.1,26
+ISL,IS,Iceland,ranked,Foundations,0.13846153846153844,81.3,23
+ISL,IS,Iceland,ranked,Frontier,0.4,4.7,30
+LTU,LT,Lithuania,ranked,Reach,0.0923076923076923,58.2,49
+LTU,LT,Lithuania,ranked,Intensity,0.1846153846153846,69.8,20
+LTU,LT,Lithuania,ranked,Builders,0.1846153846153846,79.1,8
+LTU,LT,Lithuania,ranked,Foundations,0.13846153846153844,72.1,34
+LTU,LT,Lithuania,ranked,Frontier,0.4,0.7,60
+AUT,AT,Austria,ranked,Reach,0.0923076923076923,70.6,20
+AUT,AT,Austria,ranked,Intensity,0.1846153846153846,65.4,30
+AUT,AT,Austria,ranked,Builders,0.1846153846153846,58,29
+AUT,AT,Austria,ranked,Foundations,0.13846153846153844,83.2,11
+AUT,AT,Austria,ranked,Frontier,0.4,3.6,34
+ITA,IT,Italy,ranked,Reach,0.0923076923076923,66.3,28
+ITA,IT,Italy,ranked,Intensity,0.1846153846153846,54.8,59
+ITA,IT,Italy,ranked,Builders,0.1846153846153846,65.3,19
+ITA,IT,Italy,ranked,Foundations,0.13846153846153844,81.6,22
+ITA,IT,Italy,ranked,Frontier,0.4,5.9,24
+NZL,NZ,New Zealand,ranked,Reach,0.0923076923076923,78.5,8
+NZL,NZ,New Zealand,ranked,Intensity,0.1846153846153846,70.4,17
+NZL,NZ,New Zealand,ranked,Builders,0.1846153846153846,57.5,34
+NZL,NZ,New Zealand,ranked,Foundations,0.13846153846153844,65.3,46
+NZL,NZ,New Zealand,ranked,Frontier,0.4,3.5,35
+BEL,BE,Belgium,ranked,Reach,0.0923076923076923,75.3,14
+BEL,BE,Belgium,ranked,Intensity,0.1846153846153846,69.3,21
+BEL,BE,Belgium,ranked,Builders,0.1846153846153846,56.3,36
+BEL,BE,Belgium,ranked,Foundations,0.13846153846153844,66.3,44
+BEL,BE,Belgium,ranked,Frontier,0.4,4.3,31
+PRT,PT,Portugal,ranked,Reach,0.0923076923076923,61.4,40
+PRT,PT,Portugal,ranked,Intensity,0.1846153846153846,66.2,27
+PRT,PT,Portugal,ranked,Builders,0.1846153846153846,58.4,28
+PRT,PT,Portugal,ranked,Foundations,0.13846153846153844,73.2,33
+PRT,PT,Portugal,ranked,Frontier,0.4,2.7,40
+EST,EE,Estonia,ranked,Reach,0.0923076923076923,56.9,53
+EST,EE,Estonia,ranked,Intensity,0.1846153846153846,72.7,11
+EST,EE,Estonia,ranked,Builders,0.1846153846153846,61.2,25
+EST,EE,Estonia,ranked,Foundations,0.13846153846153844,71.6,36
+EST,EE,Estonia,ranked,Frontier,0.4,0,
+POL,PL,Poland,ranked,Reach,0.0923076923076923,67.3,26
+POL,PL,Poland,ranked,Intensity,0.1846153846153846,58.6,49
+POL,PL,Poland,ranked,Builders,0.1846153846153846,54,40
+POL,PL,Poland,ranked,Foundations,0.13846153846153844,73.8,31
+POL,PL,Poland,ranked,Frontier,0.4,5.9,23
+MLT,MT,Malta,ranked,Reach,0.0923076923076923,60.6,43
+MLT,MT,Malta,ranked,Intensity,0.1846153846153846,78.5,4
+MLT,MT,Malta,ranked,Builders,0.1846153846153846,57.8,31
+MLT,MT,Malta,ranked,Foundations,0.13846153846153844,63.9,51
+MLT,MT,Malta,ranked,Frontier,0.4,0,
+SVN,SI,Slovenia,ranked,Reach,0.0923076923076923,64.7,34
+SVN,SI,Slovenia,ranked,Intensity,0.1846153846153846,66.8,25
+SVN,SI,Slovenia,ranked,Builders,0.1846153846153846,56.3,37
+SVN,SI,Slovenia,ranked,Foundations,0.13846153846153844,78.5,24
+SVN,SI,Slovenia,ranked,Frontier,0.4,0,
+CZE,CZ,Czechia,ranked,Reach,0.0923076923076923,66,30
+CZE,CZ,Czechia,ranked,Intensity,0.1846153846153846,63,35
+CZE,CZ,Czechia,ranked,Builders,0.1846153846153846,57.7,32
+CZE,CZ,Czechia,ranked,Foundations,0.13846153846153844,78.3,25
+CZE,CZ,Czechia,ranked,Frontier,0.4,0.1,69
+SAU,SA,Saudi Arabia,ranked,Reach,0.0923076923076923,66.3,28
+SAU,SA,Saudi Arabia,ranked,Intensity,0.1846153846153846,54.4,62
+SAU,SA,Saudi Arabia,ranked,Builders,0.1846153846153846,49.5,57
+SAU,SA,Saudi Arabia,ranked,Foundations,0.13846153846153844,75.9,27
+SAU,SA,Saudi Arabia,ranked,Frontier,0.4,8.9,19
+CYP,CY,Cyprus,ranked,Reach,0.0923076923076923,55.5,59
+CYP,CY,Cyprus,ranked,Intensity,0.1846153846153846,70.2,18
+CYP,CY,Cyprus,ranked,Builders,0.1846153846153846,61.3,24
+CYP,CY,Cyprus,ranked,Foundations,0.13846153846153844,64.9,47
+CYP,CY,Cyprus,ranked,Frontier,0.4,0,
+AND,AD,Andorra,ranked,Reach,0.0923076923076923,61.9,37
+AND,AD,Andorra,ranked,Intensity,0.1846153846153846,79.8,3
+AND,AD,Andorra,ranked,Builders,0.1846153846153846,57.6,33
+AND,AD,Andorra,ranked,Foundations,0.13846153846153844,54.1,68
+AND,AD,Andorra,ranked,Frontier,0.4,0,
+LVA,LV,Latvia,ranked,Reach,0.0923076923076923,53.8,64
+LVA,LV,Latvia,ranked,Intensity,0.1846153846153846,72.4,13
+LVA,LV,Latvia,ranked,Builders,0.1846153846153846,56.6,35
+LVA,LV,Latvia,ranked,Foundations,0.13846153846153844,67.5,41
+LVA,LV,Latvia,ranked,Frontier,0.4,0,
+BGR,BG,Bulgaria,ranked,Reach,0.0923076923076923,65.5,32
+BGR,BG,Bulgaria,ranked,Intensity,0.1846153846153846,57.8,50
+BGR,BG,Bulgaria,ranked,Builders,0.1846153846153846,53.7,41
+BGR,BG,Bulgaria,ranked,Foundations,0.13846153846153844,71.6,37
+BGR,BG,Bulgaria,ranked,Frontier,0.4,1.2,54
+QAT,QA,Qatar,ranked,Reach,0.0923076923076923,78,10
+QAT,QA,Qatar,ranked,Intensity,0.1846153846153846,62.3,37
+QAT,QA,Qatar,ranked,Builders,0.1846153846153846,51.7,48
+QAT,QA,Qatar,ranked,Foundations,0.13846153846153844,56.7,59
+QAT,QA,Qatar,ranked,Frontier,0.4,2.4,42
+GRC,GR,Greece,ranked,Reach,0.0923076923076923,52.6,66
+GRC,GR,Greece,ranked,Intensity,0.1846153846153846,60.6,39
+GRC,GR,Greece,ranked,Builders,0.1846153846153846,53.6,42
+GRC,GR,Greece,ranked,Foundations,0.13846153846153844,75.8,28
+GRC,GR,Greece,ranked,Frontier,0.4,1.4,52
+HUN,HU,Hungary,ranked,Reach,0.0923076923076923,68.4,22
+HUN,HU,Hungary,ranked,Intensity,0.1846153846153846,57.2,52
+HUN,HU,Hungary,ranked,Builders,0.1846153846153846,52.3,47
+HUN,HU,Hungary,ranked,Foundations,0.13846153846153844,74.2,30
+HUN,HU,Hungary,ranked,Frontier,0.4,0,
+SVK,SK,Slovakia,ranked,Reach,0.0923076923076923,61,42
+SVK,SK,Slovakia,ranked,Intensity,0.1846153846153846,58.8,47
+SVK,SK,Slovakia,ranked,Builders,0.1846153846153846,52.6,45
+SVK,SK,Slovakia,ranked,Foundations,0.13846153846153844,71.3,38
+SVK,SK,Slovakia,ranked,Frontier,0.4,0,
+BRA,BR,Brazil,ranked,Reach,0.0923076923076923,50.4,71
+BRA,BR,Brazil,ranked,Intensity,0.1846153846153846,53.1,69
+BRA,BR,Brazil,ranked,Builders,0.1846153846153846,54.9,38
+BRA,BR,Brazil,ranked,Foundations,0.13846153846153844,65.3,45
+BRA,BR,Brazil,ranked,Frontier,0.4,5.4,25
+MYS,MY,Malaysia,ranked,Reach,0.0923076923076923,54.4,62
+MYS,MY,Malaysia,ranked,Intensity,0.1846153846153846,53.2,67
+MYS,MY,Malaysia,ranked,Builders,0.1846153846153846,50.2,53
+MYS,MY,Malaysia,ranked,Foundations,0.13846153846153844,66.6,42
+MYS,MY,Malaysia,ranked,Frontier,0.4,6.2,22
+CHL,CL,Chile,ranked,Reach,0.0923076923076923,56.6,55
+CHL,CL,Chile,ranked,Intensity,0.1846153846153846,60.2,41
+CHL,CL,Chile,ranked,Builders,0.1846153846153846,50.9,50
+CHL,CL,Chile,ranked,Foundations,0.13846153846153844,59.4,57
+CHL,CL,Chile,ranked,Frontier,0.4,3.4,37
+HRV,HR,Croatia,ranked,Reach,0.0923076923076923,61.1,41
+HRV,HR,Croatia,ranked,Intensity,0.1846153846153846,63.5,34
+HRV,HR,Croatia,ranked,Builders,0.1846153846153846,52.6,44
+HRV,HR,Croatia,ranked,Foundations,0.13846153846153844,59.8,55
+HRV,HR,Croatia,ranked,Frontier,0.4,0,
+SRB,RS,Serbia,ranked,Reach,0.0923076923076923,58.5,48
+SRB,RS,Serbia,ranked,Intensity,0.1846153846153846,59.3,43
+SRB,RS,Serbia,ranked,Builders,0.1846153846153846,53.2,43
+SRB,RS,Serbia,ranked,Foundations,0.13846153846153844,63.3,52
+SRB,RS,Serbia,ranked,Frontier,0.4,0.6,61
+TUR,TR,Turkiye,ranked,Reach,0.0923076923076923,48,76
+TUR,TR,Turkiye,ranked,Intensity,0.1846153846153846,50.4,75
+TUR,TR,Turkiye,ranked,Builders,0.1846153846153846,58,30
+TUR,TR,Turkiye,ranked,Foundations,0.13846153846153844,66.5,43
+TUR,TR,Turkiye,ranked,Frontier,0.4,4.1,33
+MNE,ME,Montenegro,ranked,Reach,0.0923076923076923,47.4,79
+MNE,ME,Montenegro,ranked,Intensity,0.1846153846153846,77.7,7
+MNE,ME,Montenegro,ranked,Builders,0.1846153846153846,54.6,39
+MNE,ME,Montenegro,ranked,Foundations,0.13846153846153844,46.5,90
+MNE,ME,Montenegro,ranked,Frontier,0.4,0,
+URY,UY,Uruguay,ranked,Reach,0.0923076923076923,59,47
+URY,UY,Uruguay,ranked,Intensity,0.1846153846153846,62.9,36
+URY,UY,Uruguay,ranked,Builders,0.1846153846153846,50.8,51
+URY,UY,Uruguay,ranked,Foundations,0.13846153846153844,56.4,62
+URY,UY,Uruguay,ranked,Frontier,0.4,0.2,68
+GEO,GE,Georgia,ranked,Reach,0.0923076923076923,52.8,65
+GEO,GE,Georgia,ranked,Intensity,0.1846153846153846,65.7,29
+GEO,GE,Georgia,ranked,Builders,0.1846153846153846,52.5,46
+GEO,GE,Georgia,ranked,Foundations,0.13846153846153844,54.4,67
+GEO,GE,Georgia,ranked,Frontier,0.4,0,
+BHR,BH,Bahrain,ranked,Reach,0.0923076923076923,56.3,57
+BHR,BH,Bahrain,ranked,Intensity,0.1846153846153846,58.8,48
+BHR,BH,Bahrain,ranked,Builders,0.1846153846153846,51.3,49
+BHR,BH,Bahrain,ranked,Foundations,0.13846153846153844,59.6,56
+BHR,BH,Bahrain,ranked,Frontier,0.4,0.3,65
+VNM,VN,Vietnam,ranked,Reach,0.0923076923076923,62,36
+VNM,VN,Vietnam,ranked,Intensity,0.1846153846153846,46.3,92
+VNM,VN,Vietnam,ranked,Builders,0.1846153846153846,48.4,62
+VNM,VN,Vietnam,ranked,Foundations,0.13846153846153844,69.3,39
+VNM,VN,Vietnam,ranked,Frontier,0.4,3.4,36
+ARG,AR,Argentina,ranked,Reach,0.0923076923076923,55.7,58
+ARG,AR,Argentina,ranked,Intensity,0.1846153846153846,57.2,51
+ARG,AR,Argentina,ranked,Builders,0.1846153846153846,48,66
+ARG,AR,Argentina,ranked,Foundations,0.13846153846153844,60.4,54
+ARG,AR,Argentina,ranked,Frontier,0.4,1.7,48
+IND,IN,India,ranked,Reach,0.0923076923076923,47.2,80
+IND,IN,India,ranked,Intensity,0.1846153846153846,40.1,118
+IND,IN,India,ranked,Builders,0.1846153846153846,49.2,60
+IND,IN,India,ranked,Foundations,0.13846153846153844,57.7,58
+IND,IN,India,ranked,Frontier,0.4,11.5,15
+KAZ,KZ,Kazakhstan,ranked,Reach,0.0923076923076923,43.9,86
+KAZ,KZ,Kazakhstan,ranked,Intensity,0.1846153846153846,53.4,66
+KAZ,KZ,Kazakhstan,ranked,Builders,0.1846153846153846,47,74
+KAZ,KZ,Kazakhstan,ranked,Foundations,0.13846153846153844,71.9,35
+KAZ,KZ,Kazakhstan,ranked,Frontier,0.4,2.2,45
+CRI,CR,Costa Rica,ranked,Reach,0.0923076923076923,64.3,35
+CRI,CR,Costa Rica,ranked,Intensity,0.1846153846153846,60.4,40
+CRI,CR,Costa Rica,ranked,Builders,0.1846153846153846,47.7,69
+CRI,CR,Costa Rica,ranked,Foundations,0.13846153846153844,48.2,82
+CRI,CR,Costa Rica,ranked,Frontier,0.4,0,
+COL,CO,Colombia,ranked,Reach,0.0923076923076923,59.3,45
+COL,CO,Colombia,ranked,Intensity,0.1846153846153846,53.1,68
+COL,CO,Colombia,ranked,Builders,0.1846153846153846,46.6,77
+COL,CO,Colombia,ranked,Foundations,0.13846153846153844,54.9,64
+COL,CO,Colombia,ranked,Frontier,0.4,1.8,47
+ROU,RO,Romania,ranked,Reach,0.0923076923076923,46.2,82
+ROU,RO,Romania,ranked,Intensity,0.1846153846153846,54.9,58
+ROU,RO,Romania,ranked,Builders,0.1846153846153846,50,55
+ROU,RO,Romania,ranked,Foundations,0.13846153846153844,62.2,53
+ROU,RO,Romania,ranked,Frontier,0.4,0,
+MDA,MD,Moldova,ranked,Reach,0.0923076923076923,48.3,75
+MDA,MD,Moldova,ranked,Intensity,0.1846153846153846,59.2,44
+MDA,MD,Moldova,ranked,Builders,0.1846153846153846,49.4,59
+MDA,MD,Moldova,ranked,Foundations,0.13846153846153844,53.7,69
+MDA,MD,Moldova,ranked,Frontier,0.4,0,
+OMN,OM,Oman,ranked,Reach,0.0923076923076923,61.6,39
+OMN,OM,Oman,ranked,Intensity,0.1846153846153846,49.9,80
+OMN,OM,Oman,ranked,Builders,0.1846153846153846,47.4,71
+OMN,OM,Oman,ranked,Foundations,0.13846153846153844,52.2,72
+OMN,OM,Oman,ranked,Frontier,0.4,2.3,43
+AZE,AZ,Azerbaijan,ranked,Reach,0.0923076923076923,47.6,77
+AZE,AZ,Azerbaijan,ranked,Intensity,0.1846153846153846,59.5,42
+AZE,AZ,Azerbaijan,ranked,Builders,0.1846153846153846,47,73
+AZE,AZ,Azerbaijan,ranked,Foundations,0.13846153846153844,53.3,70
+AZE,AZ,Azerbaijan,ranked,Frontier,0.4,0,
+THA,TH,Thailand,ranked,Reach,0.0923076923076923,35.6,103
+THA,TH,Thailand,ranked,Intensity,0.1846153846153846,46.8,89
+THA,TH,Thailand,ranked,Builders,0.1846153846153846,45.6,80
+THA,TH,Thailand,ranked,Foundations,0.13846153846153844,67.9,40
+THA,TH,Thailand,ranked,Frontier,0.4,4.9,29
+ZAF,ZA,South Africa,ranked,Reach,0.0923076923076923,56.4,56
+ZAF,ZA,South Africa,ranked,Intensity,0.1846153846153846,42.9,105
+ZAF,ZA,South Africa,ranked,Builders,0.1846153846153846,42.2,93
+ZAF,ZA,South Africa,ranked,Foundations,0.13846153846153844,64.7,48
+ZAF,ZA,South Africa,ranked,Frontier,0.4,4.2,32
+MUS,MU,Mauritius,ranked,Reach,0.0923076923076923,46.3,81
+MUS,MU,Mauritius,ranked,Intensity,0.1846153846153846,56.3,56
+MUS,MU,Mauritius,ranked,Builders,0.1846153846153846,46.6,78
+MUS,MU,Mauritius,ranked,Foundations,0.13846153846153844,56.4,61
+MUS,MU,Mauritius,ranked,Frontier,0.4,0,
+BRN,BN,Brunei,ranked,Reach,0.0923076923076923,57.5,52
+BRN,BN,Brunei,ranked,Intensity,0.1846153846153846,56.9,53
+BRN,BN,Brunei,ranked,Builders,0.1846153846153846,48.2,65
+BRN,BN,Brunei,ranked,Foundations,0.13846153846153844,45.9,91
+BRN,BN,Brunei,ranked,Frontier,0.4,0,
+LBN,LB,Lebanon,ranked,Reach,0.0923076923076923,61.7,38
+LBN,LB,Lebanon,ranked,Intensity,0.1846153846153846,52.6,71
+LBN,LB,Lebanon,ranked,Builders,0.1846153846153846,48.2,64
+LBN,LB,Lebanon,ranked,Foundations,0.13846153846153844,44.8,95
+LBN,LB,Lebanon,ranked,Frontier,0.4,0,
+JOR,JO,Jordan,ranked,Reach,0.0923076923076923,66,30
+JOR,JO,Jordan,ranked,Intensity,0.1846153846153846,48.7,82
+JOR,JO,Jordan,ranked,Builders,0.1846153846153846,47.7,68
+JOR,JO,Jordan,ranked,Foundations,0.13846153846153844,47.6,86
+JOR,JO,Jordan,ranked,Frontier,0.4,0,
+ALB,AL,Albania,ranked,Reach,0.0923076923076923,48.5,73
+ALB,AL,Albania,ranked,Intensity,0.1846153846153846,56.3,57
+ALB,AL,Albania,ranked,Builders,0.1846153846153846,47.4,72
+ALB,AL,Albania,ranked,Foundations,0.13846153846153844,48.3,80
+ALB,AL,Albania,ranked,Frontier,0.4,0,
+MKD,MK,North Macedonia,ranked,Reach,0.0923076923076923,43.5,87
+MKD,MK,North Macedonia,ranked,Intensity,0.1846153846153846,56.8,54
+MKD,MK,North Macedonia,ranked,Builders,0.1846153846153846,49.4,58
+MKD,MK,North Macedonia,ranked,Foundations,0.13846153846153844,47.8,84
+MKD,MK,North Macedonia,ranked,Frontier,0.4,0.2,67
+BIH,BA,Bosnia and Herzegovina,ranked,Reach,0.0923076923076923,55.4,60
+BIH,BA,Bosnia and Herzegovina,ranked,Intensity,0.1846153846153846,52.3,73
+BIH,BA,Bosnia and Herzegovina,ranked,Builders,0.1846153846153846,46.6,76
+BIH,BA,Bosnia and Herzegovina,ranked,Foundations,0.13846153846153844,48,83
+BIH,BA,Bosnia and Herzegovina,ranked,Frontier,0.4,0,
+TUN,TN,Tunisia,ranked,Reach,0.0923076923076923,36.9,100
+TUN,TN,Tunisia,ranked,Intensity,0.1846153846153846,53.5,64
+TUN,TN,Tunisia,ranked,Builders,0.1846153846153846,49.2,61
+TUN,TN,Tunisia,ranked,Foundations,0.13846153846153844,55.9,63
+TUN,TN,Tunisia,ranked,Frontier,0.4,0,
+PER,PE,Peru,ranked,Reach,0.0923076923076923,44.8,84
+PER,PE,Peru,ranked,Intensity,0.1846153846153846,54.2,63
+PER,PE,Peru,ranked,Builders,0.1846153846153846,44.3,86
+PER,PE,Peru,ranked,Foundations,0.13846153846153844,52.1,74
+PER,PE,Peru,ranked,Frontier,0.4,0.8,58
+KWT,KW,Kuwait,ranked,Reach,0.0923076923076923,54.4,62
+KWT,KW,Kuwait,ranked,Intensity,0.1846153846153846,52.8,70
+KWT,KW,Kuwait,ranked,Builders,0.1846153846153846,45.4,82
+KWT,KW,Kuwait,ranked,Foundations,0.13846153846153844,47.5,87
+KWT,KW,Kuwait,ranked,Frontier,0.4,0,
+MEX,MX,Mexico,ranked,Reach,0.0923076923076923,52.4,67
+MEX,MX,Mexico,ranked,Intensity,0.1846153846153846,47.9,85
+MEX,MX,Mexico,ranked,Builders,0.1846153846153846,40.9,97
+MEX,MX,Mexico,ranked,Foundations,0.13846153846153844,52.2,73
+MEX,MX,Mexico,ranked,Frontier,0.4,3.2,38
+IDN,ID,Indonesia,ranked,Reach,0.0923076923076923,39.1,95
+IDN,ID,Indonesia,ranked,Intensity,0.1846153846153846,43.1,104
+IDN,ID,Indonesia,ranked,Builders,0.1846153846153846,46.4,79
+IDN,ID,Indonesia,ranked,Foundations,0.13846153846153844,52.9,71
+IDN,ID,Indonesia,ranked,Frontier,0.4,5.4,26
+PHL,PH,Philippines,ranked,Reach,0.0923076923076923,51.2,68
+PHL,PH,Philippines,ranked,Intensity,0.1846153846153846,44.7,97
+PHL,PH,Philippines,ranked,Builders,0.1846153846153846,40.8,98
+PHL,PH,Philippines,ranked,Foundations,0.13846153846153844,56.6,60
+PHL,PH,Philippines,ranked,Frontier,0.4,3,39
+UKR,UA,Ukraine,ranked,Reach,0.0923076923076923,23.1,140
+UKR,UA,Ukraine,ranked,Intensity,0.1846153846153846,49.9,79
+UKR,UA,Ukraine,ranked,Builders,0.1846153846153846,50,56
+UKR,UA,Ukraine,ranked,Foundations,0.13846153846153844,64.6,49
+UKR,UA,Ukraine,ranked,Frontier,0.4,2.7,41
+TTO,TT,Trinidad and Tobago,ranked,Reach,0.0923076923076923,51.2,69
+TTO,TT,Trinidad and Tobago,ranked,Intensity,0.1846153846153846,51.6,74
+TTO,TT,Trinidad and Tobago,ranked,Builders,0.1846153846153846,43.1,90
+TTO,TT,Trinidad and Tobago,ranked,Foundations,0.13846153846153844,50.4,76
+TTO,TT,Trinidad and Tobago,ranked,Frontier,0.4,0,
+PAN,PA,Panama,ranked,Reach,0.0923076923076923,56.9,54
+PAN,PA,Panama,ranked,Intensity,0.1846153846153846,54.6,61
+PAN,PA,Panama,ranked,Builders,0.1846153846153846,40.7,99
+PAN,PA,Panama,ranked,Foundations,0.13846153846153844,47,89
+PAN,PA,Panama,ranked,Frontier,0.4,0,
+BRB,BB,Barbados,ranked,Reach,0.0923076923076923,55.2,61
+BRB,BB,Barbados,ranked,Intensity,0.1846153846153846,52.6,72
+BRB,BB,Barbados,ranked,Builders,0.1846153846153846,46.7,75
+BRB,BB,Barbados,ranked,Foundations,0.13846153846153844,41.2,104
+BRB,BB,Barbados,ranked,Frontier,0.4,0,
+ECU,EC,Ecuador,ranked,Reach,0.0923076923076923,50.5,70
+ECU,EC,Ecuador,ranked,Intensity,0.1846153846153846,48.1,84
+ECU,EC,Ecuador,ranked,Builders,0.1846153846153846,45.4,81
+ECU,EC,Ecuador,ranked,Foundations,0.13846153846153844,47.7,85
+ECU,EC,Ecuador,ranked,Frontier,0.4,0,
+BHS,BS,Bahamas,ranked,Reach,0.0923076923076923,59.4,44
+BHS,BS,Bahamas,ranked,Intensity,0.1846153846153846,49.3,81
+BHS,BS,Bahamas,ranked,Builders,0.1846153846153846,39.4,105
+BHS,BS,Bahamas,ranked,Foundations,0.13846153846153844,50,77
+BHS,BS,Bahamas,ranked,Frontier,0.4,0,
+MNG,MN,Mongolia,ranked,Reach,0.0923076923076923,46,83
+MNG,MN,Mongolia,ranked,Intensity,0.1846153846153846,53.5,65
+MNG,MN,Mongolia,ranked,Builders,0.1846153846153846,44.1,87
+MNG,MN,Mongolia,ranked,Foundations,0.13846153846153844,44.9,94
+MNG,MN,Mongolia,ranked,Frontier,0.4,0.2,66
+MDV,MV,Maldives,ranked,Reach,0.0923076923076923,47.5,78
+MDV,MV,Maldives,ranked,Intensity,0.1846153846153846,56.5,55
+MDV,MV,Maldives,ranked,Builders,0.1846153846153846,48.3,63
+MDV,MV,Maldives,ranked,Foundations,0.13846153846153844,35.3,125
+MDV,MV,Maldives,ranked,Frontier,0.4,0,
+MAR,MA,Morocco,ranked,Reach,0.0923076923076923,31.6,113
+MAR,MA,Morocco,ranked,Intensity,0.1846153846153846,50,77
+MAR,MA,Morocco,ranked,Builders,0.1846153846153846,45.2,83
+MAR,MA,Morocco,ranked,Foundations,0.13846153846153844,54.8,66
+MAR,MA,Morocco,ranked,Frontier,0.4,1.1,56
+LCA,LC,Saint Lucia,ranked,Reach,0.0923076923076923,48.4,74
+LCA,LC,Saint Lucia,ranked,Intensity,0.1846153846153846,50,77
+LCA,LC,Saint Lucia,ranked,Builders,0.1846153846153846,47.8,67
+LCA,LC,Saint Lucia,ranked,Foundations,0.13846153846153844,37.5,116
+LCA,LC,Saint Lucia,ranked,Frontier,0.4,0,
+RUS,RU,Russia,ranked,Reach,0.0923076923076923,24.6,138
+RUS,RU,Russia,ranked,Intensity,0.1846153846153846,39.6,121
+RUS,RU,Russia,ranked,Builders,0.1846153846153846,44.8,85
+RUS,RU,Russia,ranked,Foundations,0.13846153846153844,73.4,32
+RUS,RU,Russia,ranked,Frontier,0.4,2.3,44
+DOM,DO,Dominican Republic,ranked,Reach,0.0923076923076923,59.2,46
+DOM,DO,Dominican Republic,ranked,Intensity,0.1846153846153846,50.1,76
+DOM,DO,Dominican Republic,ranked,Builders,0.1846153846153846,37.1,113
+DOM,DO,Dominican Republic,ranked,Foundations,0.13846153846153844,39,111
+DOM,DO,Dominican Republic,ranked,Frontier,0.4,0,
+JAM,JM,Jamaica,ranked,Reach,0.0923076923076923,58,50
+JAM,JM,Jamaica,ranked,Intensity,0.1846153846153846,47.5,86
+JAM,JM,Jamaica,ranked,Builders,0.1846153846153846,36.3,115
+JAM,JM,Jamaica,ranked,Foundations,0.13846153846153844,43.6,97
+JAM,JM,Jamaica,ranked,Frontier,0.4,0,
+ARM,AM,Armenia,ranked,Reach,0.0923076923076923,15.6,161
+ARM,AM,Armenia,ranked,Intensity,0.1846153846153846,54.7,60
+ARM,AM,Armenia,ranked,Builders,0.1846153846153846,50.3,52
+ARM,AM,Armenia,ranked,Foundations,0.13846153846153844,49.2,78
+ARM,AM,Armenia,ranked,Frontier,0.4,1.6,51
+EGY,EG,Egypt,ranked,Reach,0.0923076923076923,40.8,90
+EGY,EG,Egypt,ranked,Intensity,0.1846153846153846,41.6,110
+EGY,EG,Egypt,ranked,Builders,0.1846153846153846,42.8,91
+EGY,EG,Egypt,ranked,Foundations,0.13846153846153844,48.2,81
+EGY,EG,Egypt,ranked,Frontier,0.4,0,
+DZA,DZ,Algeria,ranked,Reach,0.0923076923076923,36.6,101
+DZA,DZ,Algeria,ranked,Intensity,0.1846153846153846,45.8,95
+DZA,DZ,Algeria,ranked,Builders,0.1846153846153846,39.8,102
+DZA,DZ,Algeria,ranked,Foundations,0.13846153846153844,45.6,92
+DZA,DZ,Algeria,ranked,Frontier,0.4,1.2,55
+SLV,SV,El Salvador,ranked,Reach,0.0923076923076923,50.2,72
+SLV,SV,El Salvador,ranked,Intensity,0.1846153846153846,46.6,90
+SLV,SV,El Salvador,ranked,Builders,0.1846153846153846,39.5,103
+SLV,SV,El Salvador,ranked,Foundations,0.13846153846153844,38.4,113
+SLV,SV,El Salvador,ranked,Frontier,0.4,0,
+PRY,PY,Paraguay,ranked,Reach,0.0923076923076923,33.3,110
+PRY,PY,Paraguay,ranked,Intensity,0.1846153846153846,46.3,93
+PRY,PY,Paraguay,ranked,Builders,0.1846153846153846,38.9,107
+PRY,PY,Paraguay,ranked,Foundations,0.13846153846153844,45.2,93
+PRY,PY,Paraguay,ranked,Frontier,0.4,1.9,46
+BLR,BY,Belarus,ranked,Reach,0.0923076923076923,26.1,136
+BLR,BY,Belarus,ranked,Intensity,0.1846153846153846,41.4,111
+BLR,BY,Belarus,ranked,Builders,0.1846153846153846,44.8,84
+BLR,BY,Belarus,ranked,Foundations,0.13846153846153844,54.9,65
+BLR,BY,Belarus,ranked,Frontier,0.4,0.5,63
+BWA,BW,Botswana,ranked,Reach,0.0923076923076923,39.6,93
+BWA,BW,Botswana,ranked,Intensity,0.1846153846153846,43.4,103
+BWA,BW,Botswana,ranked,Builders,0.1846153846153846,43.7,89
+BWA,BW,Botswana,ranked,Foundations,0.13846153846153844,40.8,106
+BWA,BW,Botswana,ranked,Frontier,0.4,0,
+UZB,UZ,Uzbekistan,ranked,Reach,0.0923076923076923,15.1,162
+UZB,UZ,Uzbekistan,ranked,Intensity,0.1846153846153846,41.1,112
+UZB,UZ,Uzbekistan,ranked,Builders,0.1846153846153846,47.5,70
+UZB,UZ,Uzbekistan,ranked,Foundations,0.13846153846153844,64.6,50
+UZB,UZ,Uzbekistan,ranked,Frontier,0.4,1.7,50
+BTN,BT,Bhutan,ranked,Reach,0.0923076923076923,34.9,106
+BTN,BT,Bhutan,ranked,Intensity,0.1846153846153846,46.1,94
+BTN,BT,Bhutan,ranked,Builders,0.1846153846153846,42.4,92
+BTN,BT,Bhutan,ranked,Foundations,0.13846153846153844,38.4,112
+BTN,BT,Bhutan,ranked,Frontier,0.4,0,
+FJI,FJ,Fiji,ranked,Reach,0.0923076923076923,39.5,94
+FJI,FJ,Fiji,ranked,Intensity,0.1846153846153846,44.1,100
+FJI,FJ,Fiji,ranked,Builders,0.1846153846153846,39.8,101
+FJI,FJ,Fiji,ranked,Foundations,0.13846153846153844,39.6,110
+FJI,FJ,Fiji,ranked,Frontier,0.4,0,
+NPL,NP,Nepal,ranked,Reach,0.0923076923076923,38.6,96
+NPL,NP,Nepal,ranked,Intensity,0.1846153846153846,42.4,107
+NPL,NP,Nepal,ranked,Builders,0.1846153846153846,41.2,94
+NPL,NP,Nepal,ranked,Foundations,0.13846153846153844,40,109
+NPL,NP,Nepal,ranked,Frontier,0.4,0,
+LBY,LY,Libya,ranked,Reach,0.0923076923076923,40.8,90
+LBY,LY,Libya,ranked,Intensity,0.1846153846153846,48.1,83
+LBY,LY,Libya,ranked,Builders,0.1846153846153846,38.7,108
+LBY,LY,Libya,ranked,Foundations,0.13846153846153844,34.1,132
+LBY,LY,Libya,ranked,Frontier,0.4,0,
+IRN,IR,Iran,ranked,Reach,0.0923076923076923,33.9,109
+IRN,IR,Iran,ranked,Intensity,0.1846153846153846,39.5,123
+IRN,IR,Iran,ranked,Builders,0.1846153846153846,38.4,109
+IRN,IR,Iran,ranked,Foundations,0.13846153846153844,50.6,75
+IRN,IR,Iran,ranked,Frontier,0.4,0,
+KGZ,KG,Kyrgyzstan,ranked,Reach,0.0923076923076923,25,137
+KGZ,KG,Kyrgyzstan,ranked,Intensity,0.1846153846153846,43.6,102
+KGZ,KG,Kyrgyzstan,ranked,Builders,0.1846153846153846,41.2,95
+KGZ,KG,Kyrgyzstan,ranked,Foundations,0.13846153846153844,48.4,79
+KGZ,KG,Kyrgyzstan,ranked,Frontier,0.4,0.1,70
+BOL,BO,Bolivia,ranked,Reach,0.0923076923076923,35.3,104
+BOL,BO,Bolivia,ranked,Intensity,0.1846153846153846,47.3,87
+BOL,BO,Bolivia,ranked,Builders,0.1846153846153846,37.2,112
+BOL,BO,Bolivia,ranked,Foundations,0.13846153846153844,36.7,120
+BOL,BO,Bolivia,ranked,Frontier,0.4,0,
+NAM,NA,Namibia,ranked,Reach,0.0923076923076923,40.6,92
+NAM,NA,Namibia,ranked,Intensity,0.1846153846153846,42.7,106
+NAM,NA,Namibia,ranked,Builders,0.1846153846153846,35.4,120
+NAM,NA,Namibia,ranked,Foundations,0.13846153846153844,41,105
+NAM,NA,Namibia,ranked,Frontier,0.4,0,
+LKA,LK,Sri Lanka,ranked,Reach,0.0923076923076923,15.1,162
+LKA,LK,Sri Lanka,ranked,Intensity,0.1846153846153846,44.6,98
+LKA,LK,Sri Lanka,ranked,Builders,0.1846153846153846,50.1,54
+LKA,LK,Sri Lanka,ranked,Foundations,0.13846153846153844,44,96
+LKA,LK,Sri Lanka,ranked,Frontier,0.4,0,
+PAK,PK,Pakistan,ranked,Reach,0.0923076923076923,31.3,114
+PAK,PK,Pakistan,ranked,Intensity,0.1846153846153846,39.6,122
+PAK,PK,Pakistan,ranked,Builders,0.1846153846153846,39.2,106
+PAK,PK,Pakistan,ranked,Foundations,0.13846153846153844,42.6,101
+PAK,PK,Pakistan,ranked,Frontier,0.4,0,
+IRQ,IQ,Iraq,ranked,Reach,0.0923076923076923,34.5,107
+IRQ,IQ,Iraq,ranked,Intensity,0.1846153846153846,40.5,115
+IRQ,IQ,Iraq,ranked,Builders,0.1846153846153846,41.1,96
+IRQ,IQ,Iraq,ranked,Foundations,0.13846153846153844,33.6,133
+IRQ,IQ,Iraq,ranked,Frontier,0.4,0.7,59
+SEN,SN,Senegal,ranked,Reach,0.0923076923076923,38.2,98
+SEN,SN,Senegal,ranked,Intensity,0.1846153846153846,39.7,120
+SEN,SN,Senegal,ranked,Builders,0.1846153846153846,35.8,118
+SEN,SN,Senegal,ranked,Foundations,0.13846153846153844,40.3,108
+SEN,SN,Senegal,ranked,Frontier,0.4,0,
+CPV,CV,Cabo Verde,ranked,Reach,0.0923076923076923,37.1,99
+CPV,CV,Cabo Verde,ranked,Intensity,0.1846153846153846,42.3,108
+CPV,CV,Cabo Verde,ranked,Builders,0.1846153846153846,35.6,119
+CPV,CV,Cabo Verde,ranked,Foundations,0.13846153846153844,37.1,117
+CPV,CV,Cabo Verde,ranked,Frontier,0.4,0,
+GHA,GH,Ghana,ranked,Reach,0.0923076923076923,26.4,123
+GHA,GH,Ghana,ranked,Intensity,0.1846153846153846,40.9,113
+GHA,GH,Ghana,ranked,Builders,0.1846153846153846,38.2,110
+GHA,GH,Ghana,ranked,Foundations,0.13846153846153844,43.4,98
+GHA,GH,Ghana,ranked,Frontier,0.4,0,
+KEN,KE,Kenya,ranked,Reach,0.0923076923076923,20.8,147
+KEN,KE,Kenya,ranked,Intensity,0.1846153846153846,40.6,114
+KEN,KE,Kenya,ranked,Builders,0.1846153846153846,39.4,104
+KEN,KE,Kenya,ranked,Foundations,0.13846153846153844,47.1,88
+KEN,KE,Kenya,ranked,Frontier,0.4,0.5,62
+GTM,GT,Guatemala,ranked,Reach,0.0923076923076923,44.8,84
+GTM,GT,Guatemala,ranked,Intensity,0.1846153846153846,41.8,109
+GTM,GT,Guatemala,ranked,Builders,0.1846153846153846,31.5,128
+GTM,GT,Guatemala,ranked,Foundations,0.13846153846153844,38.2,114
+GTM,GT,Guatemala,ranked,Frontier,0.4,0,
+GUY,GY,Guyana,ranked,Reach,0.0923076923076923,29.4,120
+GUY,GY,Guyana,ranked,Intensity,0.1846153846153846,46.3,91
+GUY,GY,Guyana,ranked,Builders,0.1846153846153846,36.5,114
+GUY,GY,Guyana,ranked,Foundations,0.13846153846153844,35.7,122
+GUY,GY,Guyana,ranked,Frontier,0.4,0,
+NGA,NG,Nigeria,ranked,Reach,0.0923076923076923,26.4,123
+NGA,NG,Nigeria,ranked,Intensity,0.1846153846153846,37.1,129
+NGA,NG,Nigeria,ranked,Builders,0.1846153846153846,37.2,111
+NGA,NG,Nigeria,ranked,Foundations,0.13846153846153844,42.9,99
+NGA,NG,Nigeria,ranked,Frontier,0.4,0,
+GAB,GA,Gabon,ranked,Reach,0.0923076923076923,41.3,89
+GAB,GA,Gabon,ranked,Intensity,0.1846153846153846,40.4,116
+GAB,GA,Gabon,ranked,Builders,0.1846153846153846,28.6,139
+GAB,GA,Gabon,ranked,Foundations,0.13846153846153844,37.8,115
+GAB,GA,Gabon,ranked,Frontier,0.4,0,
+HND,HN,Honduras,ranked,Reach,0.0923076923076923,38.4,97
+HND,HN,Honduras,ranked,Intensity,0.1846153846153846,40,119
+HND,HN,Honduras,ranked,Builders,0.1846153846153846,32,125
+HND,HN,Honduras,ranked,Foundations,0.13846153846153844,34.2,130
+HND,HN,Honduras,ranked,Frontier,0.4,0,
+NIC,NI,Nicaragua,ranked,Reach,0.0923076923076923,33,111
+NIC,NI,Nicaragua,ranked,Intensity,0.1846153846153846,44.1,100
+NIC,NI,Nicaragua,ranked,Builders,0.1846153846153846,31,132
+NIC,NI,Nicaragua,ranked,Foundations,0.13846153846153844,33.4,135
+NIC,NI,Nicaragua,ranked,Frontier,0.4,0,
+CIV,CI,Cote d'Ivoire,ranked,Reach,0.0923076923076923,36.4,102
+CIV,CI,Cote d'Ivoire,ranked,Intensity,0.1846153846153846,36.9,131
+CIV,CI,Cote d'Ivoire,ranked,Builders,0.1846153846153846,29.2,137
+CIV,CI,Cote d'Ivoire,ranked,Foundations,0.13846153846153844,42.7,100
+CIV,CI,Cote d'Ivoire,ranked,Frontier,0.4,0,
+BLZ,BZ,Belize,ranked,Reach,0.0923076923076923,41.4,88
+BLZ,BZ,Belize,ranked,Intensity,0.1846153846153846,45.6,96
+BLZ,BZ,Belize,ranked,Builders,0.1846153846153846,23.9,150
+BLZ,BZ,Belize,ranked,Foundations,0.13846153846153844,36.9,119
+BLZ,BZ,Belize,ranked,Frontier,0.4,0,
+CMR,CM,Cameroon,ranked,Reach,0.0923076923076923,21.6,142
+CMR,CM,Cameroon,ranked,Intensity,0.1846153846153846,37.4,128
+CMR,CM,Cameroon,ranked,Builders,0.1846153846153846,36,116
+CMR,CM,Cameroon,ranked,Foundations,0.13846153846153844,41.5,103
+CMR,CM,Cameroon,ranked,Frontier,0.4,0,
+SWZ,SZ,Eswatini,ranked,Reach,0.0923076923076923,34,108
+SWZ,SZ,Eswatini,ranked,Intensity,0.1846153846153846,39,124
+SWZ,SZ,Eswatini,ranked,Builders,0.1846153846153846,31.2,130
+SWZ,SZ,Eswatini,ranked,Foundations,0.13846153846153844,34.6,129
+SWZ,SZ,Eswatini,ranked,Frontier,0.4,0,
+RWA,RW,Rwanda,ranked,Reach,0.0923076923076923,15.1,162
+RWA,RW,Rwanda,ranked,Intensity,0.1846153846153846,34.9,140
+RWA,RW,Rwanda,ranked,Builders,0.1846153846153846,43.8,88
+RWA,RW,Rwanda,ranked,Foundations,0.13846153846153844,41.8,102
+RWA,RW,Rwanda,ranked,Frontier,0.4,0,
+BGD,BD,Bangladesh,ranked,Reach,0.0923076923076923,17,152
+BGD,BD,Bangladesh,ranked,Intensity,0.1846153846153846,34.8,141
+BGD,BD,Bangladesh,ranked,Builders,0.1846153846153846,40.3,100
+BGD,BD,Bangladesh,ranked,Foundations,0.13846153846153844,40.4,107
+BGD,BD,Bangladesh,ranked,Frontier,0.4,0.8,57
+BEN,BJ,Benin,ranked,Reach,0.0923076923076923,26.4,123
+BEN,BJ,Benin,ranked,Intensity,0.1846153846153846,38.3,126
+BEN,BJ,Benin,ranked,Builders,0.1846153846153846,33.6,121
+BEN,BJ,Benin,ranked,Foundations,0.13846153846153844,35.1,126
+BEN,BJ,Benin,ranked,Frontier,0.4,0,
+VEN,VE,Venezuela,ranked,Reach,0.0923076923076923,29.4,120
+VEN,VE,Venezuela,ranked,Intensity,0.1846153846153846,36.9,130
+VEN,VE,Venezuela,ranked,Builders,0.1846153846153846,33.2,122
+VEN,VE,Venezuela,ranked,Foundations,0.13846153846153844,33.4,134
+VEN,VE,Venezuela,ranked,Frontier,0.4,0,
+ZMB,ZM,Zambia,ranked,Reach,0.0923076923076923,35.3,104
+ZMB,ZM,Zambia,ranked,Intensity,0.1846153846153846,32.7,148
+ZMB,ZM,Zambia,ranked,Builders,0.1846153846153846,28.6,140
+ZMB,ZM,Zambia,ranked,Foundations,0.13846153846153844,37,118
+ZMB,ZM,Zambia,ranked,Frontier,0.4,0,
+DJI,DJ,Djibouti,ranked,Reach,0.0923076923076923,33,112
+DJI,DJ,Djibouti,ranked,Intensity,0.1846153846153846,40.3,117
+DJI,DJ,Djibouti,ranked,Builders,0.1846153846153846,27.3,145
+DJI,DJ,Djibouti,ranked,Foundations,0.13846153846153844,30,142
+DJI,DJ,Djibouti,ranked,Frontier,0.4,0.3,64
+SUR,SR,Suriname,ranked,Reach,0.0923076923076923,29.4,120
+SUR,SR,Suriname,ranked,Intensity,0.1846153846153846,47,88
+SUR,SR,Suriname,ranked,Builders,0.1846153846153846,21.9,155
+SUR,SR,Suriname,ranked,Foundations,0.13846153846153844,35.7,123
+SUR,SR,Suriname,ranked,Frontier,0.4,0,
+TGO,TG,Togo,ranked,Reach,0.0923076923076923,26.4,123
+TGO,TG,Togo,ranked,Intensity,0.1846153846153846,33.4,145
+TGO,TG,Togo,ranked,Builders,0.1846153846153846,30.3,133
+TGO,TG,Togo,ranked,Foundations,0.13846153846153844,35.3,124
+TGO,TG,Togo,ranked,Frontier,0.4,0,
+ZWE,ZW,Zimbabwe,ranked,Reach,0.0923076923076923,20.8,147
+ZWE,ZW,Zimbabwe,ranked,Intensity,0.1846153846153846,33.3,146
+ZWE,ZW,Zimbabwe,ranked,Builders,0.1846153846153846,32.7,123
+ZWE,ZW,Zimbabwe,ranked,Foundations,0.13846153846153844,35.7,121
+ZWE,ZW,Zimbabwe,ranked,Frontier,0.4,0,
+MRT,MR,Mauritania,ranked,Reach,0.0923076923076923,26.4,123
+MRT,MR,Mauritania,ranked,Intensity,0.1846153846153846,36.3,135
+MRT,MR,Mauritania,ranked,Builders,0.1846153846153846,28.4,141
+MRT,MR,Mauritania,ranked,Foundations,0.13846153846153844,32.6,137
+MRT,MR,Mauritania,ranked,Frontier,0.4,0,
+GMB,GM,Gambia,ranked,Reach,0.0923076923076923,30,115
+GMB,GM,Gambia,ranked,Intensity,0.1846153846153846,35.7,137
+GMB,GM,Gambia,ranked,Builders,0.1846153846153846,30.2,134
+GMB,GM,Gambia,ranked,Foundations,0.13846153846153844,27.5,149
+GMB,GM,Gambia,ranked,Frontier,0.4,0,
+LAO,LA,Laos,ranked,Reach,0.0923076923076923,18.7,151
+LAO,LA,Laos,ranked,Intensity,0.1846153846153846,35.3,139
+LAO,LA,Laos,ranked,Builders,0.1846153846153846,29.6,136
+LAO,LA,Laos,ranked,Foundations,0.13846153846153844,32.3,138
+LAO,LA,Laos,ranked,Frontier,0.4,0,
+LSO,LS,Lesotho,ranked,Reach,0.0923076923076923,24.6,138
+LSO,LS,Lesotho,ranked,Intensity,0.1846153846153846,33.5,144
+LSO,LS,Lesotho,ranked,Builders,0.1846153846153846,29,138
+LSO,LS,Lesotho,ranked,Foundations,0.13846153846153844,28.9,145
+LSO,LS,Lesotho,ranked,Frontier,0.4,0,
+CUB,CU,Cuba,ranked,Reach,0.0923076923076923,11.1,167
+CUB,CU,Cuba,ranked,Intensity,0.1846153846153846,44.3,99
+CUB,CU,Cuba,ranked,Builders,0.1846153846153846,31.1,131
+CUB,CU,Cuba,ranked,Foundations,0.13846153846153844,28.8,146
+CUB,CU,Cuba,ranked,Frontier,0.4,0,
+TLS,TL,Timor-Leste,ranked,Reach,0.0923076923076923,22.2,141
+TLS,TL,Timor-Leste,ranked,Intensity,0.1846153846153846,36.8,133
+TLS,TL,Timor-Leste,ranked,Builders,0.1846153846153846,31.3,129
+TLS,TL,Timor-Leste,ranked,Foundations,0.13846153846153844,21.9,161
+TLS,TL,Timor-Leste,ranked,Frontier,0.4,0,
+AGO,AO,Angola,ranked,Reach,0.0923076923076923,29.7,116
+AGO,AO,Angola,ranked,Intensity,0.1846153846153846,29.3,149
+AGO,AO,Angola,ranked,Builders,0.1846153846153846,21.9,156
+AGO,AO,Angola,ranked,Foundations,0.13846153846153844,32.6,136
+AGO,AO,Angola,ranked,Frontier,0.4,1.4,53
+MDG,MG,Madagascar,ranked,Reach,0.0923076923076923,29.7,116
+MDG,MG,Madagascar,ranked,Intensity,0.1846153846153846,29.1,150
+MDG,MG,Madagascar,ranked,Builders,0.1846153846153846,27.4,144
+MDG,MG,Madagascar,ranked,Foundations,0.13846153846153844,26.9,150
+MDG,MG,Madagascar,ranked,Frontier,0.4,0,
+ETH,ET,Ethiopia,ranked,Reach,0.0923076923076923,17,152
+ETH,ET,Ethiopia,ranked,Intensity,0.1846153846153846,24,163
+ETH,ET,Ethiopia,ranked,Builders,0.1846153846153846,31.6,126
+ETH,ET,Ethiopia,ranked,Foundations,0.13846153846153844,34.6,128
+ETH,ET,Ethiopia,ranked,Frontier,0.4,1.7,49
+KHM,KH,Cambodia,ranked,Reach,0.0923076923076923,7.2,171
+KHM,KH,Cambodia,ranked,Intensity,0.1846153846153846,36.4,134
+KHM,KH,Cambodia,ranked,Builders,0.1846153846153846,35.9,117
+KHM,KH,Cambodia,ranked,Foundations,0.13846153846153844,34.8,127
+KHM,KH,Cambodia,ranked,Frontier,0.4,0,
+BFA,BF,Burkina Faso,ranked,Reach,0.0923076923076923,26.4,123
+BFA,BF,Burkina Faso,ranked,Intensity,0.1846153846153846,27.8,154
+BFA,BF,Burkina Faso,ranked,Builders,0.1846153846153846,24.2,149
+BFA,BF,Burkina Faso,ranked,Foundations,0.13846153846153844,32.2,139
+BFA,BF,Burkina Faso,ranked,Frontier,0.4,0,
+COG,CG,Congo,ranked,Reach,0.0923076923076923,21.6,142
+COG,CG,Congo,ranked,Intensity,0.1846153846153846,36.9,132
+COG,CG,Congo,ranked,Builders,0.1846153846153846,26.6,146
+COG,CG,Congo,ranked,Foundations,0.13846153846153844,22.3,159
+COG,CG,Congo,ranked,Frontier,0.4,0,
+TJK,TJ,Tajikistan,ranked,Reach,0.0923076923076923,8.3,168
+TJK,TJ,Tajikistan,ranked,Intensity,0.1846153846153846,39,124
+TJK,TJ,Tajikistan,ranked,Builders,0.1846153846153846,31.5,127
+TJK,TJ,Tajikistan,ranked,Foundations,0.13846153846153844,30.9,141
+TJK,TJ,Tajikistan,ranked,Frontier,0.4,0,
+TZA,TZ,Tanzania,ranked,Reach,0.0923076923076923,17,152
+TZA,TZ,Tanzania,ranked,Intensity,0.1846153846153846,27.5,156
+TZA,TZ,Tanzania,ranked,Builders,0.1846153846153846,28,142
+TZA,TZ,Tanzania,ranked,Foundations,0.13846153846153844,34.2,131
+TZA,TZ,Tanzania,ranked,Frontier,0.4,0,
+MMR,MM,Myanmar,ranked,Reach,0.0923076923076923,26.4,123
+MMR,MM,Myanmar,ranked,Intensity,0.1846153846153846,32.9,147
+MMR,MM,Myanmar,ranked,Builders,0.1846153846153846,23.5,152
+MMR,MM,Myanmar,ranked,Foundations,0.13846153846153844,24.8,154
+MMR,MM,Myanmar,ranked,Frontier,0.4,0,
+MWI,MW,Malawi,ranked,Reach,0.0923076923076923,29.7,116
+MWI,MW,Malawi,ranked,Intensity,0.1846153846153846,26.2,160
+MWI,MW,Malawi,ranked,Builders,0.1846153846153846,25.4,147
+MWI,MW,Malawi,ranked,Foundations,0.13846153846153844,27.6,148
+MWI,MW,Malawi,ranked,Frontier,0.4,0,
+UGA,UG,Uganda,ranked,Reach,0.0923076923076923,17,152
+UGA,UG,Uganda,ranked,Intensity,0.1846153846153846,28.3,152
+UGA,UG,Uganda,ranked,Builders,0.1846153846153846,32.4,124
+UGA,UG,Uganda,ranked,Foundations,0.13846153846153844,21.7,163
+UGA,UG,Uganda,ranked,Frontier,0.4,0,
+SLE,SL,Sierra Leone,ranked,Reach,0.0923076923076923,26.4,123
+SLE,SL,Sierra Leone,ranked,Intensity,0.1846153846153846,27.7,155
+SLE,SL,Sierra Leone,ranked,Builders,0.1846153846153846,23.8,151
+SLE,SL,Sierra Leone,ranked,Foundations,0.13846153846153844,25.1,153
+SLE,SL,Sierra Leone,ranked,Frontier,0.4,0,
+YEM,YE,Yemen,ranked,Reach,0.0923076923076923,19.4,150
+YEM,YE,Yemen,ranked,Intensity,0.1846153846153846,34.6,142
+YEM,YE,Yemen,ranked,Builders,0.1846153846153846,30.1,135
+YEM,YE,Yemen,ranked,Foundations,0.13846153846153844,14.4,170
+YEM,YE,Yemen,ranked,Frontier,0.4,0,
+LBR,LR,Liberia,ranked,Reach,0.0923076923076923,26.4,123
+LBR,LR,Liberia,ranked,Intensity,0.1846153846153846,28.5,151
+LBR,LR,Liberia,ranked,Builders,0.1846153846153846,21.9,154
+LBR,LR,Liberia,ranked,Foundations,0.13846153846153844,22.9,157
+LBR,LR,Liberia,ranked,Frontier,0.4,0,
+MOZ,MZ,Mozambique,ranked,Reach,0.0923076923076923,29.7,116
+MOZ,MZ,Mozambique,ranked,Intensity,0.1846153846153846,27.1,157
+MOZ,MZ,Mozambique,ranked,Builders,0.1846153846153846,20.1,158
+MOZ,MZ,Mozambique,ranked,Foundations,0.13846153846153844,22.8,158
+MOZ,MZ,Mozambique,ranked,Frontier,0.4,0,
+SYR,SY,Syria,ranked,Reach,0.0923076923076923,14.1,166
+SYR,SY,Syria,ranked,Intensity,0.1846153846153846,22.5,165
+SYR,SY,Syria,ranked,Builders,0.1846153846153846,27.9,143
+SYR,SY,Syria,ranked,Foundations,0.13846153846153844,28.7,147
+SYR,SY,Syria,ranked,Frontier,0.4,0,
+GIN,GN,Guinea,ranked,Reach,0.0923076923076923,26.4,123
+GIN,GN,Guinea,ranked,Intensity,0.1846153846153846,28,153
+GIN,GN,Guinea,ranked,Builders,0.1846153846153846,17.7,160
+GIN,GN,Guinea,ranked,Foundations,0.13846153846153844,25.6,152
+GIN,GN,Guinea,ranked,Frontier,0.4,0,
+PNG,PG,Papua New Guinea,ranked,Reach,0.0923076923076923,15.1,162
+PNG,PG,Papua New Guinea,ranked,Intensity,0.1846153846153846,26.8,158
+PNG,PG,Papua New Guinea,ranked,Builders,0.1846153846153846,21.8,157
+PNG,PG,Papua New Guinea,ranked,Foundations,0.13846153846153844,29.9,143
+PNG,PG,Papua New Guinea,ranked,Frontier,0.4,0,
+SOM,SO,Somalia,ranked,Reach,0.0923076923076923,17,152
+SOM,SO,Somalia,ranked,Intensity,0.1846153846153846,37.8,127
+SOM,SO,Somalia,ranked,Builders,0.1846153846153846,25.2,148
+SOM,SO,Somalia,ranked,Foundations,0.13846153846153844,13.6,171
+SOM,SO,Somalia,ranked,Frontier,0.4,0,
+MLI,ML,Mali,ranked,Reach,0.0923076923076923,26.4,123
+MLI,ML,Mali,ranked,Intensity,0.1846153846153846,23.2,164
+MLI,ML,Mali,ranked,Builders,0.1846153846153846,17,163
+MLI,ML,Mali,ranked,Foundations,0.13846153846153844,29,144
+MLI,ML,Mali,ranked,Frontier,0.4,0,
+COD,CD,DR Congo,ranked,Reach,0.0923076923076923,21.6,142
+COD,CD,DR Congo,ranked,Intensity,0.1846153846153846,24.8,161
+COD,CD,DR Congo,ranked,Builders,0.1846153846153846,17.3,162
+COD,CD,DR Congo,ranked,Foundations,0.13846153846153844,26.8,151
+COD,CD,DR Congo,ranked,Frontier,0.4,0,
+TKM,TM,Turkmenistan,ranked,Reach,0.0923076923076923,8.3,168
+TKM,TM,Turkmenistan,ranked,Intensity,0.1846153846153846,36.2,136
+TKM,TM,Turkmenistan,ranked,Builders,0.1846153846153846,16.7,164
+TKM,TM,Turkmenistan,ranked,Foundations,0.13846153846153844,31.6,140
+TKM,TM,Turkmenistan,ranked,Frontier,0.4,0,
+HTI,HT,Haiti,ranked,Reach,0.0923076923076923,20.8,147
+HTI,HT,Haiti,ranked,Intensity,0.1846153846153846,35.4,138
+HTI,HT,Haiti,ranked,Builders,0.1846153846153846,17.7,161
+HTI,HT,Haiti,ranked,Foundations,0.13846153846153844,15.6,168
+HTI,HT,Haiti,ranked,Frontier,0.4,0,
+SDN,SD,Sudan,ranked,Reach,0.0923076923076923,17,152
+SDN,SD,Sudan,ranked,Intensity,0.1846153846153846,24.4,162
+SDN,SD,Sudan,ranked,Builders,0.1846153846153846,19.6,159
+SDN,SD,Sudan,ranked,Foundations,0.13846153846153844,24.6,155
+SDN,SD,Sudan,ranked,Frontier,0.4,0,
+AFG,AF,Afghanistan,ranked,Reach,0.0923076923076923,8.3,168
+AFG,AF,Afghanistan,ranked,Intensity,0.1846153846153846,34.1,143
+AFG,AF,Afghanistan,ranked,Builders,0.1846153846153846,22.2,153
+AFG,AF,Afghanistan,ranked,Foundations,0.13846153846153844,14.9,169
+AFG,AF,Afghanistan,ranked,Frontier,0.4,0,
+BDI,BI,Burundi,ranked,Reach,0.0923076923076923,17,152
+BDI,BI,Burundi,ranked,Intensity,0.1846153846153846,22.3,167
+BDI,BI,Burundi,ranked,Builders,0.1846153846153846,16.1,165
+BDI,BI,Burundi,ranked,Foundations,0.13846153846153844,18.6,165
+BDI,BI,Burundi,ranked,Frontier,0.4,0,
+TCD,TD,Chad,ranked,Reach,0.0923076923076923,21.6,142
+TCD,TD,Chad,ranked,Intensity,0.1846153846153846,19.6,170
+TCD,TD,Chad,ranked,Builders,0.1846153846153846,13.2,167
+TCD,TD,Chad,ranked,Foundations,0.13846153846153844,22.2,160
+TCD,TD,Chad,ranked,Frontier,0.4,0,
+SSD,SS,South Sudan,ranked,Reach,0.0923076923076923,17,152
+SSD,SS,South Sudan,ranked,Intensity,0.1846153846153846,21.3,169
+SSD,SS,South Sudan,ranked,Builders,0.1846153846153846,15.2,166
+SSD,SS,South Sudan,ranked,Foundations,0.13846153846153844,18.5,166
+SSD,SS,South Sudan,ranked,Frontier,0.4,0,
+NER,NE,Niger,ranked,Reach,0.0923076923076923,26.4,123
+NER,NE,Niger,ranked,Intensity,0.1846153846153846,19.6,170
+NER,NE,Niger,ranked,Builders,0.1846153846153846,11.2,168
+NER,NE,Niger,ranked,Foundations,0.13846153846153844,18.9,164
+NER,NE,Niger,ranked,Frontier,0.4,0,
+ERI,ER,Eritrea,ranked,Reach,0.0923076923076923,17,152
+ERI,ER,Eritrea,ranked,Intensity,0.1846153846153846,22.5,165
+ERI,ER,Eritrea,ranked,Builders,0.1846153846153846,10.2,169
+ERI,ER,Eritrea,ranked,Foundations,0.13846153846153844,23.4,156
+ERI,ER,Eritrea,ranked,Frontier,0.4,0,
+GNB,GW,Guinea-Bissau,ranked,Reach,0.0923076923076923,26.4,123
+GNB,GW,Guinea-Bissau,ranked,Intensity,0.1846153846153846,26.4,159
+GNB,GW,Guinea-Bissau,ranked,Builders,0.1846153846153846,7.1,171
+GNB,GW,Guinea-Bissau,ranked,Foundations,0.13846153846153844,21.8,162
+GNB,GW,Guinea-Bissau,ranked,Frontier,0.4,0,
+CAF,CF,Central African Republic,ranked,Reach,0.0923076923076923,21.6,142
+CAF,CF,Central African Republic,ranked,Intensity,0.1846153846153846,21.5,168
+CAF,CF,Central African Republic,ranked,Builders,0.1846153846153846,8.5,170
+CAF,CF,Central African Republic,ranked,Foundations,0.13846153846153844,16.1,167
+CAF,CF,Central African Republic,ranked,Frontier,0.4,0,
+HKG,HK,Hong Kong,not ranked,Reach,0.0923076923076923,62.9,
+HKG,HK,Hong Kong,not ranked,Intensity,0.1846153846153846,55.5,
+HKG,HK,Hong Kong,not ranked,Builders,0.1846153846153846,81.9,
+HKG,HK,Hong Kong,not ranked,Foundations,0.13846153846153844,61.9,
+HKG,HK,Hong Kong,not ranked,Frontier,0.4,5.5,
+LIE,LI,Liechtenstein,not ranked,Reach,0.0923076923076923,78.3,
+LIE,LI,Liechtenstein,not ranked,Intensity,0.1846153846153846,67.3,
+LIE,LI,Liechtenstein,not ranked,Builders,0.1846153846153846,62.9,
+LIE,LI,Liechtenstein,not ranked,Foundations,0.13846153846153844,55.7,
+LIE,LI,Liechtenstein,not ranked,Frontier,0.4,0,
+MCO,MC,Monaco,not ranked,Reach,0.0923076923076923,81.2,
+MCO,MC,Monaco,not ranked,Intensity,0.1846153846153846,69.6,
+MCO,MC,Monaco,not ranked,Builders,0.1846153846153846,61.1,
+MCO,MC,Monaco,not ranked,Foundations,0.13846153846153844,49.2,
+MCO,MC,Monaco,not ranked,Frontier,0.4,0,
+SMR,SM,San Marino,not ranked,Reach,0.0923076923076923,60.6,
+SMR,SM,San Marino,not ranked,Intensity,0.1846153846153846,53,
+SMR,SM,San Marino,not ranked,Builders,0.1846153846153846,54.1,
+SMR,SM,San Marino,not ranked,Foundations,0.13846153846153844,53.9,
+SMR,SM,San Marino,not ranked,Frontier,0.4,0,
+SYC,SC,Seychelles,not ranked,Reach,0.0923076923076923,51,
+SYC,SC,Seychelles,not ranked,Intensity,0.1846153846153846,46.4,
+SYC,SC,Seychelles,not ranked,Builders,0.1846153846153846,54.1,
+SYC,SC,Seychelles,not ranked,Foundations,0.13846153846153844,45,
+SYC,SC,Seychelles,not ranked,Frontier,0.4,0,
+KNA,KN,Saint Kitts and Nevis,not ranked,Reach,0.0923076923076923,53.9,
+KNA,KN,Saint Kitts and Nevis,not ranked,Intensity,0.1846153846153846,48.6,
+KNA,KN,Saint Kitts and Nevis,not ranked,Builders,0.1846153846153846,52.6,
+KNA,KN,Saint Kitts and Nevis,not ranked,Foundations,0.13846153846153844,37.4,
+KNA,KN,Saint Kitts and Nevis,not ranked,Frontier,0.4,0,
+ATG,AG,Antigua and Barbuda,not ranked,Reach,0.0923076923076923,53.5,
+ATG,AG,Antigua and Barbuda,not ranked,Intensity,0.1846153846153846,48.3,
+ATG,AG,Antigua and Barbuda,not ranked,Builders,0.1846153846153846,45.9,
+ATG,AG,Antigua and Barbuda,not ranked,Foundations,0.13846153846153844,40.6,
+ATG,AG,Antigua and Barbuda,not ranked,Frontier,0.4,0,
+PLW,PW,Palau,not ranked,Reach,0.0923076923076923,50.9,
+PLW,PW,Palau,not ranked,Intensity,0.1846153846153846,46.3,
+PLW,PW,Palau,not ranked,Builders,0.1846153846153846,48.5,
+PLW,PW,Palau,not ranked,Foundations,0.13846153846153844,33.6,
+PLW,PW,Palau,not ranked,Frontier,0.4,0,
+GRD,GD,Grenada,not ranked,Reach,0.0923076923076923,45.9,
+GRD,GD,Grenada,not ranked,Intensity,0.1846153846153846,47.7,
+GRD,GD,Grenada,not ranked,Builders,0.1846153846153846,46.3,
+GRD,GD,Grenada,not ranked,Foundations,0.13846153846153844,31.4,
+GRD,GD,Grenada,not ranked,Frontier,0.4,0,
+VCT,VC,Saint Vincent and the Grenadines,not ranked,Reach,0.0923076923076923,45.9,
+VCT,VC,Saint Vincent and the Grenadines,not ranked,Intensity,0.1846153846153846,47.6,
+VCT,VC,Saint Vincent and the Grenadines,not ranked,Builders,0.1846153846153846,43.8,
+VCT,VC,Saint Vincent and the Grenadines,not ranked,Foundations,0.13846153846153844,31,
+VCT,VC,Saint Vincent and the Grenadines,not ranked,Frontier,0.4,0,
+DMA,DM,Dominica,not ranked,Reach,0.0923076923076923,44.8,
+DMA,DM,Dominica,not ranked,Intensity,0.1846153846153846,46.8,
+DMA,DM,Dominica,not ranked,Builders,0.1846153846153846,25.1,
+DMA,DM,Dominica,not ranked,Foundations,0.13846153846153844,36.1,
+DMA,DM,Dominica,not ranked,Frontier,0.4,0,
+WSM,WS,Samoa,not ranked,Reach,0.0923076923076923,37.6,
+WSM,WS,Samoa,not ranked,Intensity,0.1846153846153846,41.2,
+WSM,WS,Samoa,not ranked,Builders,0.1846153846153846,32,
+WSM,WS,Samoa,not ranked,Foundations,0.13846153846153844,24.7,
+WSM,WS,Samoa,not ranked,Frontier,0.4,0,
+NRU,NR,Nauru,not ranked,Reach,0.0923076923076923,48.1,
+NRU,NR,Nauru,not ranked,Intensity,0.1846153846153846,44.1,
+NRU,NR,Nauru,not ranked,Builders,0.1846153846153846,19.8,
+NRU,NR,Nauru,not ranked,Foundations,0.13846153846153844,34.3,
+NRU,NR,Nauru,not ranked,Frontier,0.4,0,
+MHL,MH,Marshall Islands,not ranked,Reach,0.0923076923076923,41.3,
+MHL,MH,Marshall Islands,not ranked,Intensity,0.1846153846153846,44.1,
+MHL,MH,Marshall Islands,not ranked,Builders,0.1846153846153846,19.8,
+MHL,MH,Marshall Islands,not ranked,Foundations,0.13846153846153844,29.3,
+MHL,MH,Marshall Islands,not ranked,Frontier,0.4,0,
+TON,TO,Tonga,not ranked,Reach,0.0923076923076923,39.1,
+TON,TO,Tonga,not ranked,Intensity,0.1846153846153846,42.4,
+TON,TO,Tonga,not ranked,Builders,0.1846153846153846,18.9,
+TON,TO,Tonga,not ranked,Foundations,0.13846153846153844,30.8,
+TON,TO,Tonga,not ranked,Frontier,0.4,0,
+TUV,TV,Tuvalu,not ranked,Reach,0.0923076923076923,38.5,
+TUV,TV,Tuvalu,not ranked,Intensity,0.1846153846153846,42,
+TUV,TV,Tuvalu,not ranked,Builders,0.1846153846153846,19,
+TUV,TV,Tuvalu,not ranked,Foundations,0.13846153846153844,31.2,
+TUV,TV,Tuvalu,not ranked,Frontier,0.4,0,
+GNQ,GQ,Equatorial Guinea,not ranked,Reach,0.0923076923076923,40.4,
+GNQ,GQ,Equatorial Guinea,not ranked,Intensity,0.1846153846153846,43.4,
+GNQ,GQ,Equatorial Guinea,not ranked,Builders,0.1846153846153846,21.4,
+GNQ,GQ,Equatorial Guinea,not ranked,Foundations,0.13846153846153844,23.8,
+GNQ,GQ,Equatorial Guinea,not ranked,Frontier,0.4,0,
+VUT,VU,Vanuatu,not ranked,Reach,0.0923076923076923,34.2,
+VUT,VU,Vanuatu,not ranked,Intensity,0.1846153846153846,38,
+VUT,VU,Vanuatu,not ranked,Builders,0.1846153846153846,15.6,
+VUT,VU,Vanuatu,not ranked,Foundations,0.13846153846153844,35.6,
+VUT,VU,Vanuatu,not ranked,Frontier,0.4,0,
+FSM,FM,Micronesia,not ranked,Reach,0.0923076923076923,35,
+FSM,FM,Micronesia,not ranked,Intensity,0.1846153846153846,39.2,
+FSM,FM,Micronesia,not ranked,Builders,0.1846153846153846,16.6,
+FSM,FM,Micronesia,not ranked,Foundations,0.13846153846153844,24.6,
+FSM,FM,Micronesia,not ranked,Frontier,0.4,0,
+COM,KM,Comoros,not ranked,Reach,0.0923076923076923,25.9,
+COM,KM,Comoros,not ranked,Intensity,0.1846153846153846,31.6,
+COM,KM,Comoros,not ranked,Builders,0.1846153846153846,26.8,
+COM,KM,Comoros,not ranked,Foundations,0.13846153846153844,18.2,
+COM,KM,Comoros,not ranked,Frontier,0.4,0,
+STP,ST,Sao Tome and Principe,not ranked,Reach,0.0923076923076923,32.8,
+STP,ST,Sao Tome and Principe,not ranked,Intensity,0.1846153846153846,37,
+STP,ST,Sao Tome and Principe,not ranked,Builders,0.1846153846153846,15.3,
+STP,ST,Sao Tome and Principe,not ranked,Foundations,0.13846153846153844,26.9,
+STP,ST,Sao Tome and Principe,not ranked,Frontier,0.4,0,
+KIR,KI,Kiribati,not ranked,Reach,0.0923076923076923,29.3,
+KIR,KI,Kiribati,not ranked,Intensity,0.1846153846153846,34.3,
+KIR,KI,Kiribati,not ranked,Builders,0.1846153846153846,15.8,
+KIR,KI,Kiribati,not ranked,Foundations,0.13846153846153844,29.5,
+KIR,KI,Kiribati,not ranked,Frontier,0.4,0,
+PRK,KP,North Korea,not ranked,Reach,0.0923076923076923,19.4,
+PRK,KP,North Korea,not ranked,Intensity,0.1846153846153846,22.5,
+PRK,KP,North Korea,not ranked,Builders,0.1846153846153846,20.2,
+PRK,KP,North Korea,not ranked,Foundations,0.13846153846153844,35,
+PRK,KP,North Korea,not ranked,Frontier,0.4,0,
+SLB,SB,Solomon Islands,not ranked,Reach,0.0923076923076923,26.3,
+SLB,SB,Solomon Islands,not ranked,Intensity,0.1846153846153846,32,
+SLB,SB,Solomon Islands,not ranked,Builders,0.1846153846153846,12,
+SLB,SB,Solomon Islands,not ranked,Foundations,0.13846153846153844,28.8,
+SLB,SB,Solomon Islands,not ranked,Frontier,0.4,0,

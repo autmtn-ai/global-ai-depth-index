@@ -1,0 +1,622 @@
+{
+  "profile": "data-package",
+  "name": "global-ai-depth-index-2026-q4",
+  "title": "The Global AI Depth Index, Q4 2026",
+  "description": "The Global AI Depth Index scores 195 economies (All 193 UN member states plus Taiwan and Hong Kong (195 economies)) on how deeply AI is used and built, and ranks 171. Published in Automaton Quarterly, December 2026. Scores, ranks, rank ranges, pillar scores, coverage, and estimate flags, from the issue's published index.json.",
+  "version": "2026-q4 (methodology 1.0)",
+  "homepage": "https://autmtn.com/quarterly/2026-q4",
+  "keywords": [
+    "artificial intelligence",
+    "AI adoption",
+    "AI diffusion",
+    "composite index",
+    "country ranking",
+    "quarterly report"
+  ],
+  "contributors": [
+    {
+      "title": "Automaton",
+      "role": "author",
+      "path": "https://autmtn.com",
+      "email": "research@autmtn.com"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-ND-4.0",
+      "title": "Creative Commons Attribution-NoDerivatives 4.0 International",
+      "path": "https://creativecommons.org/licenses/by-nd/4.0/"
+    }
+  ],
+  "rights": "© 2026 Automaton. Licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0), https://creativecommons.org/licenses/by-nd/4.0/: it may be shared unchanged, for any purpose, with the citation below. News organisations may also redraw its figures and tables in their own style, and translate them, provided the numbers are unchanged and the citation is given. Third-party material quoted in the report remains its owners'.",
+  "citation": "Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4",
+  "changes": "Source values are transformed: rescaled to 0 to 100 against fixed reference points, converted to ranks where a source publishes ranks, estimated where marked, and combined into pillar and index scores.",
+  "analysis_only": "Dealroom.co, Hurun, Artificial Analysis, Oxford Insights, and UNESCO UIS values are used in the analysis only. Their raw values and indicator scores are not included in these files; only their contribution inside the pillar and composite scores is published.",
+  "sources": [
+    {
+      "title": "Oxford Insights, Government AI Readiness Index 2025. Used as an input; its values are not published in these files."
+    },
+    {
+      "title": "Source: Adapted from UNESCO Institute for Statistics (UIS), https://api.uis.unesco.org/api/public/data/indicators?indicator=FOSGP.5T8.F500600700, extracted 20 November 2026. Used as an input; its values are not published in these files."
+    },
+    {
+      "title": "Contains data from OpenAI Signals v3.0 (OpenAI, 26 October 2026), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Ranks converted to normal scores."
+    },
+    {
+      "title": "Contains data from the Anthropic Economic Index (Anthropic, release of 26 June 2026), released under CC BY. Values transformed."
+    },
+    {
+      "title": "Microsoft AI Diffusion Report data (Misra et al. 2025, arXiv 2511.02781), MIT License: Copyright (c) [2026] [Microsoft]. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    {
+      "title": "World Bank, World Development Indicators, licensed under CC BY 4.0. Values transformed."
+    },
+    {
+      "title": "Epoch AI, Data on AI models and Data on AI chip sales (accessed 20 November 2026), licensed under CC BY 4.0."
+    },
+    {
+      "title": "Source: OpenRouter (openrouter.ai/rankings), as of 19 November 2026. Licensed under CC BY 4.0. Weekly token shares by model author over thirteen weeks, and the thirty-day model leaderboard, aggregated by the author's headquarters country."
+    },
+    {
+      "title": "Hugging Face Hub API (huggingface.co), model download counts over the trailing thirty days, read 20 November 2026; aggregated by developer country."
+    },
+    {
+      "title": "China Internet Network Information Center (CNNIC), Report on the Development of Generative AI Applications (2026), 29 September 2026. Official national statistic."
+    },
+    {
+      "title": "Hurun Research Institute, Hurun Global Unicorn Index 2026 (25 June 2026). Used as an input; its values are not published in these files."
+    },
+    {
+      "title": "GitHub Innovation Graph (v1.0.12), CC0 1.0."
+    },
+    {
+      "title": "OpenAlex, CC0."
+    },
+    {
+      "title": "UN E-Government Survey 2024 © 2024 by United Nations."
+    },
+    {
+      "title": "TOP500, November 2026 list (top500.org)."
+    },
+    {
+      "title": "Common Crawl (CC-MAIN-2026-43) language statistics; Unicode CLDR, Copyright © 1991-2026 Unicode, Inc., under the Unicode License V3."
+    },
+    {
+      "title": "Emerging Technology Observatory (CSET), chip supply-chain explorer data, August 2026 update, and CSET, The Semiconductor Supply Chain (2021); with TechInsights, SIA and WSTS (via ETO), TrendForce, Counterpoint Research, and the 2022 annual reports of Infineon, NXP, and STMicroelectronics, converted at the European Central Bank's euro reference rate. Shares used inside a derived score."
+    },
+    {
+      "title": "ITHome, Kaiyuanshe China open-source report 2025. A published count used to scale China's developer measure."
+    },
+    {
+      "title": "Operational data-centre capacity, used to estimate AI compute where chip arrivals are not reported: Knight Frank, Data Centre Atlas 2026; MUFG, Europe data-centre market (July 2026); Cushman & Wakefield (Netherlands, September 2026); Bitkom; Eurobuild CEE; AziendaBanca; Renewable Energy Magazine; Taipei Times; and BMI, as reported by TechNode."
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "title": "Scores, ranks, and ranges",
+      "description": "One row per economy: the index score and rank, the rank and score ranges, the per-person and Frontier views, coverage, and estimate flags.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 39506,
+      "hash": "9c4b37dfcd4ecff64daec0d2bb2879b3",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "lineTerminator": "\n",
+        "quoteChar": "\""
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code. Namibia is NA: read this column with no missing-value markers other than the empty string.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The economy's name in English, as the report writes it."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "The region the report shows the economy in: the World Bank's regions, with East Asia and Pacific shown as East Asia and as Southeast Asia and the Pacific, and Europe and Central Asia as Europe and as Central Asia and the Caucasus (Afghanistan and Pakistan with South Asia)."
+          },
+          {
+            "name": "world_bank_region",
+            "type": "string",
+            "description": "The World Bank's own region."
+          },
+          {
+            "name": "income_group",
+            "type": "string",
+            "description": "The World Bank's income group."
+          },
+          {
+            "name": "report_section",
+            "type": "string",
+            "description": "Gulf or ASEAN where the issue covers the economy in a regional section; empty otherwise."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight is measured or no usage indicator is measured).",
+            "constraints": {
+              "enum": [
+                "ranked",
+                "not ranked"
+              ]
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank among the ranked economies, 1 is first. Empty when not ranked."
+          },
+          {
+            "name": "rank_low",
+            "type": "integer",
+            "description": "Best place in the rank range: the 5th percentile of the economy's simulated rank across 5,000 simulations of the weights, the measurement error of the data, and the estimates. A sensitivity range, not a confidence interval."
+          },
+          {
+            "name": "rank_high",
+            "type": "integer",
+            "description": "Worst place in the rank range (95th percentile of the simulated rank)."
+          },
+          {
+            "name": "median_rank",
+            "type": "number",
+            "description": "Median simulated rank."
+          },
+          {
+            "name": "share_of_simulations_ranked_first",
+            "type": "number",
+            "description": "Share of the 5,000 simulations in which the economy ranks first, 0 to 1."
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "The Global AI Depth Index score. Provisional where status is not ranked."
+          },
+          {
+            "name": "score_low",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "5th percentile of the simulated score."
+          },
+          {
+            "name": "score_high",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "95th percentile of the simulated score."
+          },
+          {
+            "name": "provisional",
+            "type": "boolean",
+            "description": "True where the score is provisional (the economy is scored, not ranked)."
+          },
+          {
+            "name": "per_person_score",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "The four per-person pillars alone (Frontier weight set to zero)."
+          },
+          {
+            "name": "per_person_rank",
+            "type": "integer",
+            "description": "Rank on the per-person score, among the same ranked economies."
+          },
+          {
+            "name": "frontier_score",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "The Frontier pillar, in absolute terms."
+          },
+          {
+            "name": "frontier_rank",
+            "type": "integer",
+            "description": "Rank on the Frontier pillar alone; empty where the economy has no frontier capability or is not ranked."
+          },
+          {
+            "name": "frontier_models",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "Frontier's models half: notable and large-scale models, top-ranked model families, the use of a country's models, and AI unicorns."
+          },
+          {
+            "name": "frontier_stack",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "Frontier's hardware half: accelerator design, the hardware supply chain, and AI compute arrived."
+          },
+          {
+            "name": "coverage_pct",
+            "type": "number",
+            "unit": "percent of nominal index weight",
+            "description": "Share of index weight resting on data (measured values, census zeros, and values derived from a related measured source). A country is ranked only at 75 or more."
+          },
+          {
+            "name": "measured_directly_pct",
+            "type": "number",
+            "unit": "percent of nominal index weight",
+            "description": "Share of index weight measured directly: leaves out values estimated by a fixed rule and values derived from a related measured source."
+          },
+          {
+            "name": "partly_estimated",
+            "type": "boolean",
+            "description": "True where a usage indicator (reach or usage intensity) is estimated or bridged. Its estimate's error widens the rank range; the report draws these ranges dashed."
+          },
+          {
+            "name": "has_estimated_input",
+            "type": "boolean",
+            "description": "True where any input is estimated or derived (a usage indicator, or another input such as AI compute estimated from data-centre capacity). These are the economies the report marks partly estimated, with a dagger."
+          },
+          {
+            "name": "not_ranked_reason",
+            "type": "string",
+            "description": "For an economy scored but not ranked: why, and which sources do not cover it."
+          }
+        ],
+        "primaryKey": [
+          "iso3"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "pillars",
+      "path": "pillars.csv",
+      "title": "Pillar scores",
+      "description": "One row per economy and pillar: the five pillar scores and ranks, with each pillar's weight.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 54978,
+      "hash": "7e5b6b9cfea9a2e9b4a7aa3e695e9b6a",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "lineTerminator": "\n",
+        "quoteChar": "\""
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code. Namibia is NA: read this column with no missing-value markers other than the empty string.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The economy's name in English, as the report writes it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "ranked, or not ranked.",
+            "constraints": {
+              "enum": [
+                "ranked",
+                "not ranked"
+              ]
+            }
+          },
+          {
+            "name": "pillar",
+            "type": "string",
+            "description": "Reach, Intensity, Builders, Foundations, or Frontier.",
+            "constraints": {
+              "enum": [
+                "Reach",
+                "Intensity",
+                "Builders",
+                "Foundations",
+                "Frontier"
+              ]
+            }
+          },
+          {
+            "name": "pillar_weight",
+            "type": "number",
+            "unit": "share of the index, 0 to 1",
+            "description": "The pillar's published weight."
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "The pillar score."
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank on the pillar among ranked economies; empty for economies not ranked."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "pillar"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "estimated-inputs",
+      "path": "estimated_inputs.csv",
+      "title": "Estimated and derived inputs",
+      "description": "One row per estimated or derived input, for ranked economies: which input, and how it was estimated. No input values are published.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4352,
+      "hash": "ccd7108299025386bafe734996275e6b",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "lineTerminator": "\n",
+        "quoteChar": "\""
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code. Namibia is NA: read this column with no missing-value markers other than the empty string.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The economy's name in English, as the report writes it."
+          },
+          {
+            "name": "input",
+            "type": "string",
+            "description": "The input that is estimated or derived, by name (no value is published)."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "How it was estimated or derived."
+          },
+          {
+            "name": "usage_indicator",
+            "type": "boolean",
+            "description": "True where the input is a usage indicator (the partly_estimated flag)."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "input"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "peer-comparison",
+      "path": "peer_comparison.csv",
+      "title": "Comparison with peers",
+      "description": "Each ranked economy's distance from the peer line, with the range, and the World Bank GDP per capita the line uses.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7533,
+      "hash": "d5b0eb94663663c2e71591c90571b41f",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "lineTerminator": "\n",
+        "quoteChar": "\""
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code. Namibia is NA: read this column with no missing-value markers other than the empty string.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The economy's name in English, as the report writes it."
+          },
+          {
+            "name": "gdp_per_capita_usd",
+            "type": "number",
+            "unit": "current US dollars",
+            "description": "GDP per capita, latest year (World Bank, NY.GDP.PCAP.CD). Third-party data: World Bank, CC BY 4.0."
+          },
+          {
+            "name": "gap_to_peer_line",
+            "type": "number",
+            "unit": "points, 0 to 100 scale",
+            "description": "Score minus the peer line: the score countries of similar income per person and population reach, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."
+          },
+          {
+            "name": "gap_low",
+            "type": "number",
+            "unit": "points",
+            "description": "5th percentile of the simulated gap."
+          },
+          {
+            "name": "gap_high",
+            "type": "number",
+            "unit": "points",
+            "description": "95th percentile of the simulated gap."
+          },
+          {
+            "name": "position",
+            "type": "string",
+            "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (partly estimated)."
+          }
+        ],
+        "primaryKey": [
+          "iso3"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "peers",
+      "path": "peers.csv",
+      "title": "Peers named for each economy",
+      "description": "The peers the report lists for each economy, with their rank, score, and gap.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 35789,
+      "hash": "0e7f2102b744e0111a8623d48b8a9a08",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "lineTerminator": "\n",
+        "quoteChar": "\""
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code. Namibia is NA: read this column with no missing-value markers other than the empty string.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{2}"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The economy's name in English, as the report writes it."
+          },
+          {
+            "name": "peer_order",
+            "type": "integer",
+            "description": "Order in which the report lists the peer."
+          },
+          {
+            "name": "peer_iso3",
+            "type": "string",
+            "description": "The peer's ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "peer_name",
+            "type": "string",
+            "description": "The peer's name."
+          },
+          {
+            "name": "peer_rank",
+            "type": "integer",
+            "description": "The peer's rank."
+          },
+          {
+            "name": "peer_score",
+            "type": "number",
+            "unit": "points, 0 to 100",
+            "description": "The peer's score."
+          },
+          {
+            "name": "peer_gap_to_peer_line",
+            "type": "number",
+            "unit": "points",
+            "description": "The peer's own gap to the peer line."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "peer_iso3"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "index-json",
+      "path": "index.json",
+      "title": "The published index.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "The issue's published data file, byte for byte as served at https://autmtn.com/quarterly/2026-q4/assets/index.json, with the method's metadata.",
+      "bytes": 314806,
+      "hash": "2d8245d0fb37df42690252f9899b6253"
+    }
+  ]
+}
