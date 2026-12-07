@@ -5,11 +5,6 @@ title: "The Global AI Depth Index"
 abstract: "The Global AI Depth Index scores 195 economies on how deeply their people, firms, and states use and build AI, and ranks 171. Four pillars measured per person (Reach, Intensity, Builders, and Foundations) carry 60% of the weight, and Frontier, measured in absolute terms, 40%. Each rank is published with its range across 5,000 simulations. Published in Automaton Quarterly, December 2026."
 version: "2026-q4"
 date-released: 2026-12-08
-# The report credits Automaton as its author. To credit people as well, add them here, for example:
-#   - given-names: TODO
-#     family-names: TODO
-#     orcid: "https://orcid.org/TODO"
-#     affiliation: Automaton
 authors:
   - name: Automaton
     website: "https://autmtn.com"
