@@ -8,9 +8,9 @@
 
 <br>
 
-**The countries with the most AI users are not the ones that use AI most deeply.** The Global AI Depth Index measures the difference. It scores all 195 of the world's economies on how deeply their people, firms, and states use and build AI, and ranks the 171 for which at least three-quarters of the evidence is measured. How many people use generative AI carries less than a tenth of the weight. The rest goes to how intensely people use frontier AI tools, how many build with them, what the state has laid down beneath them, and where the most capable AI is built.
+**The countries with the most AI users are not the ones that use AI most deeply.** The Global AI Depth Index measures the difference. It scores 195 economies on how deeply their people, firms, and states use and build AI, and ranks the 171 for which at least three-quarters of the evidence is measured. How many people use generative AI carries less than a tenth of the weight. The rest goes to how intensely people use frontier AI tools, how many build with them, what the state has laid down beneath them, and where the most capable AI is built.
 
-The index is published every quarter in [Automaton Quarterly](https://autmtn.com/quarterly/2026-q4/). This repository holds each issue's data and its method as published, for anyone to cite, check, and use.
+The Index is published every quarter in the [Automaton Quarterly](https://autmtn.com/quarterly/2026-q4/). This repository holds each issue's data and its method as published, for anyone to cite and use.
 
 **Latest issue:** Q4 2026, December 2026, methodology version 1.0 · [Read the report](https://autmtn.com/quarterly/2026-q4/) · [PDF](https://autmtn.com/quarterly/2026-q4/automaton-quarterly-2026-q4.pdf) · [Data](data/2026-q4/) · [Method](methodology/2026-q4.md)
 
@@ -32,28 +32,6 @@ The United States leads alone and China stands second. Below them the places are
 | 8 | United Kingdom | 53.4 | 6 to 12 |
 | 9 | Netherlands † | 53.4 | 5 to 13 |
 | 10 | Canada | 53.3 | 6 to 12 |
-
-**The Gulf and Southeast Asia,** the two regions this issue covers in depth, measured with exactly the instruments, reference points, and weights used for every other country.
-
-| Rank | Economy | Score | Range |
-|---:|:---|---:|:---:|
-| 3 | Singapore | 61.4 | 2 to 4 |
-| 5 | UAE | 54.7 | 5 to 10 |
-| 35 | Saudi Arabia | 38.8 | 26 to 39 |
-| 40 | Qatar | 36.7 | 35 to 47 |
-| 45 | Malaysia | 35.6 | 38 to 51 |
-| 53 | Bahrain † | 33.8 | 45 to 63 |
-| 54 | Vietnam † | 33.7 | 46 to 61 |
-| 62 | Oman | 31.7 | 57 to 67 |
-| 64 | Thailand | 31.1 | 56 to 79 |
-| 67 | Brunei † | 30.9 | 55 to 79 |
-| 75 | Kuwait | 29.7 | 70 to 81 |
-| 77 | Indonesia | 29.5 | 66 to 86 |
-| 78 | Philippines | 29.3 | 68 to 87 |
-| 136 | Laos | 17.8 | 134 to 140 |
-| 139 | Timor-Leste † | 17.2 | 130 to 159 |
-| 143 | Cambodia | 16.8 | 130 to 156 |
-| 148 | Myanmar | 16.1 | 142 to 150 |
 
 Scores run from 0 to 100. † Partly estimated: at least one input is estimated or derived from a related measured source, and the share measured directly leaves it out. The full ranking of 171 economies, and the provisional scores of the 24 that are scored but not ranked, are in [`scores.csv`](data/2026-q4/scores.csv).
 
@@ -90,14 +68,14 @@ The tables are UTF-8 CSV with a header row, one economy per ISO 3166-1 code (alp
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/automaton-research/automaton-index/main/data/2026-q4/scores.csv"
+url = "https://raw.githubusercontent.com/autmtn-ai/global-ai-depth-index/main/data/2026-q4/scores.csv"
 scores = pd.read_csv(url, keep_default_na=False, na_values=[""])
 ```
 
 ```r
 library(readr)
 
-url <- "https://raw.githubusercontent.com/automaton-research/automaton-index/main/data/2026-q4/scores.csv"
+url <- "https://raw.githubusercontent.com/autmtn-ai/global-ai-depth-index/main/data/2026-q4/scores.csv"
 scores <- read_csv(url, na = "")
 ```
 
@@ -105,7 +83,7 @@ The data are scores, ranks, and ranges. The values of the individual indicators 
 
 ## How to cite
 
-> Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4
+> Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4/
 
 Please cite the report, at the link above, rather than this repository. [`CITATION.cff`](CITATION.cff) gives the same citation to GitHub's "Cite this repository" button and to reference managers.
 
@@ -117,7 +95,7 @@ Please cite the report, at the link above, rather than this repository. [`CITATI
   type        = {Automaton Quarterly},
   year        = {2026},
   month       = dec,
-  url         = {https://autmtn.com/quarterly/2026-q4}
+  url         = {https://autmtn.com/quarterly/2026-q4/}
 }
 ```
 
@@ -129,7 +107,7 @@ The data, the method, and the text here carry the issue's own licence:
 
 The citation is the one above, and the full terms are in [LICENSE](LICENSE).
 
-The index rests on the published data of Microsoft, Anthropic, OpenAI, GitHub, OpenAlex, Epoch AI, OpenRouter, Hugging Face, TOP500, the United Nations, the World Bank, UNESCO, Oxford Insights, Common Crawl, Unicode, and others. Source values are transformed: rescaled to 0 to 100 against fixed reference points, converted to ranks where a source publishes ranks, estimated where marked, and combined into pillar and index scores. [ATTRIBUTION.md](ATTRIBUTION.md) lists every source, the licence it publishes under, the attribution it asks for in its own words, and where it enters the data; [NOTICE](NOTICE) carries the notices that travel with any copy. The organisations listed there supplied data, not conclusions. They do not endorse the index, its rankings, or any interpretation of them; the analysis is Automaton's own.
+The Index rests on the published data of Microsoft, Anthropic, OpenAI, GitHub, OpenAlex, Epoch AI, OpenRouter, Hugging Face, TOP500, the United Nations, the World Bank, UNESCO, Oxford Insights, Common Crawl, Unicode, and others. Source values are transformed: rescaled to 0 to 100 against fixed reference points, converted to ranks where a source publishes ranks, estimated where marked, and combined into pillar and index scores. [ATTRIBUTION.md](ATTRIBUTION.md) lists every source, the licence it publishes under, the attribution it asks for in its own words, and where it enters the data; [NOTICE](NOTICE) carries the notices that travel with any copy. The organisations listed there supplied data, not conclusions. They do not endorse the Index, its rankings, or any interpretation of them; the analysis is Automaton's own.
 
 ## Corrections
 
@@ -143,6 +121,6 @@ Every issue is published in full in each of these languages, each edition with i
 
 ## About
 
-The Global AI Depth Index is produced independently by [Automaton](https://autmtn.com). It is not commissioned or funded by any government, company, or other institution, and every country is scored from public data by the same fixed rules.
+The Global AI Depth Index is produced and funded by [Automaton](https://autmtn.com) alone. No government, and no other company or institution, commissions or funds it, and every economy is scored from public data by the same fixed rules.
 
-Data and method: [research@autmtn.com](mailto:research@autmtn.com). Press: [press@autmtn.com](mailto:press@autmtn.com). Everything else: [engage@autmtn.com](mailto:engage@autmtn.com).
+Data and method: [research@autmtn.com](mailto:research@autmtn.com). Press: [press@autmtn.com](mailto:press@autmtn.com).

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this data or method, please cite it as below: Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4"
+message: "If you use this data or method, please cite it as below: Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4/"
 type: dataset
 title: "The Global AI Depth Index"
 abstract: "The Global AI Depth Index scores 195 economies on how deeply their people, firms, and states use and build AI, and ranks 171. Four pillars measured per person (Reach, Intensity, Builders, and Foundations) carry 60% of the weight, and Frontier, measured in absolute terms, 40%. Each rank is published with its range across 5,000 simulations. Published in Automaton Quarterly, December 2026."
@@ -9,8 +9,8 @@ authors:
   - name: Automaton
     website: "https://autmtn.com"
     email: research@autmtn.com
-url: "https://autmtn.com/quarterly/2026-q4"
-repository: "https://github.com/automaton-research/automaton-index"
+url: "https://autmtn.com/quarterly/2026-q4/"
+repository: "https://github.com/autmtn-ai/global-ai-depth-index"
 license: CC-BY-ND-4.0
 keywords:
   - artificial intelligence
@@ -28,5 +28,5 @@ preferred-citation:
   month: 12
   collection-title: "Automaton Quarterly"
   issue: "Q4 2026"
-  url: "https://autmtn.com/quarterly/2026-q4"
+  url: "https://autmtn.com/quarterly/2026-q4/"
   license: CC-BY-ND-4.0

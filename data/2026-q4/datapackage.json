@@ -150,11 +150,6 @@
             "description": "The World Bank's income group."
           },
           {
-            "name": "report_section",
-            "type": "string",
-            "description": "Gulf or ASEAN where the issue covers the economy in a regional section; empty otherwise."
-          },
-          {
             "name": "status",
             "type": "string",
             "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight is measured or no usage indicator is measured).",

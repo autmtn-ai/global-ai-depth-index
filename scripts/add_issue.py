@@ -88,7 +88,6 @@ SCORE_FIELDS = ID + [
     {"name": "region", "type": "string", "description": "The region the report shows the economy in: the World Bank's regions, with East Asia and Pacific shown as East Asia and as Southeast Asia and the Pacific, and Europe and Central Asia as Europe and as Central Asia and the Caucasus (Afghanistan and Pakistan with South Asia)."},
     {"name": "world_bank_region", "type": "string", "description": "The World Bank's own region."},
     {"name": "income_group", "type": "string", "description": "The World Bank's income group."},
-    {"name": "report_section", "type": "string", "description": "Gulf or ASEAN where the issue covers the economy in a regional section; empty otherwise."},
     {"name": "status", "type": "string", "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight is measured or no usage indicator is measured).", "constraints": {"enum": ["ranked", "not ranked"]}},
     {"name": "rank", "type": "integer", "description": "Rank among the ranked economies, 1 is first. Empty when not ranked."},
     {"name": "rank_low", "type": "integer", "description": "Best place in the rank range: the 5th percentile of the economy's simulated rank across 5,000 simulations of the weights, the measurement error of the data, and the estimates. A sensitivity range, not a confidence interval."},
@@ -173,7 +172,7 @@ def main():
         dc = c.get("data_coverage") or {}
         direct = dc.get("directly_measured_weight_share")
         scores.append(ident(c) + [
-            c["group"], c["wb_region"], c["income_group"], c["report_section"] or "", c["status"],
+            c["group"], c["wb_region"], c["income_group"], c["status"],
             num(c["rank"]), pair(c.get("rank_range_90"), 0), pair(c.get("rank_range_90"), 1),
             num(c.get("median_rank_mc")), num(c.get("share_of_draws_ranked_first")),
             num(c["score"]), pair(c.get("score_range_90"), 0), pair(c.get("score_range_90"), 1),
