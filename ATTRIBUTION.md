@@ -213,7 +213,7 @@ Enters: Frontier (the share of the hardware supply chain held), as shares inside
 
 **Counterpoint Research.** Global DRAM and HBM market share, Q2 2026, https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share. Licence: none stated. Enters: Frontier, as shares inside a derived score.
 
-**Infineon Technologies, NXP Semiconductors, and STMicroelectronics.** 2022 revenue from the Infineon Annual Report 2022 (https://www.infineon.com/cms/en/about-infineon/investor/reporting/), the NXP Form 10-K for 2022 (https://www.nxp.com/docs/en/supporting-information/2022-FORM-10-K.pdf), and the STMicroelectronics Form 20-F for 2022 (https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000932787&type=20-F). Public filings. Enters: Frontier, as an allocation key inside a derived score.
+**Infineon Technologies, NXP Semiconductors, and STMicroelectronics.** 2022 revenue from the Infineon Annual Report 2022 (https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2022/infineon-annual-report-report-v12-00-en.pdf), the NXP Form 10-K for 2022 (https://www.nxp.com/docs/en/supporting-information/2022-FORM-10-K.pdf), and the STMicroelectronics Form 20-F for 2022 (https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000932787&type=20-F). Public filings. Enters: Frontier, as an allocation key inside a derived score.
 
 **European Central Bank.** Euro reference exchange rate, US dollar, annual average, 2022, https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A. Enters: Frontier, converting the euro revenue above.
 
