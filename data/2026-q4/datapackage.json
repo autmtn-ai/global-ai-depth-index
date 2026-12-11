@@ -508,7 +508,7 @@
           {
             "name": "position",
             "type": "string",
-            "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (partly estimated)."
+            "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and none of the economy's usage figures is estimated."
           }
         ],
         "primaryKey": [

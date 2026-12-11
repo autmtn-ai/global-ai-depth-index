@@ -2,6 +2,12 @@
 
 Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2026-q4`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
 
+## v2026-q4.3 (December 2026)
+
+A correction to the column notes only. No data changes.
+
+- `datapackage.json`: the description of the `position` column in `peer_comparison.csv` uses the label the data carries, `not called (usage estimated)`, and says when a position is called: only when the whole range is on one side of the peer line and none of the economy's usage figures is estimated.
+
 ## v2026-q4.2 (December 2026)
 
 A correction to the Q4 2026 issue, bringing the files in line with the published page. No score, rank, or range changes, and the method is unchanged.

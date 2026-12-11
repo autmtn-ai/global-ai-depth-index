@@ -127,7 +127,7 @@ PEER_FIELDS = ID + [
     {"name": "gap_to_peer_line", "type": "number", "unit": "points, 0 to 100 scale", "description": "Score minus the peer line: the score countries of similar income per person and population reach, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."},
     {"name": "gap_low", "type": "number", "unit": "points", "description": "5th percentile of the simulated gap."},
     {"name": "gap_high", "type": "number", "unit": "points", "description": "95th percentile of the simulated gap."},
-    {"name": "position", "type": "string", "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (partly estimated)."},
+    {"name": "position", "type": "string", "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and none of the economy's usage figures is estimated."},
 ]
 PEER_LIST_FIELDS = ID + [
     {"name": "peer_order", "type": "integer", "description": "Order in which the report lists the peer."},
