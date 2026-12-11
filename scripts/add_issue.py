@@ -223,6 +223,7 @@ def main():
         }
 
     url = rights["citation"].rsplit(" ", 1)[-1]
+    page = url.rstrip("/")  # the citation may end in a slash; file addresses are built from the bare page
     pkg = {
         "profile": "data-package",
         "name": f"global-ai-depth-index-{issue}",
@@ -248,7 +249,7 @@ def main():
             res("peer-comparison", "peer_comparison.csv", "Comparison with peers", "Each ranked economy's distance from the peer line, with the range, and the World Bank GDP per capita the line uses.", PEER_FIELDS, ["iso3"]),
             res("peers", "peers.csv", "Peers named for each economy", "The peers the report lists for each economy, with their rank, score, and gap.", PEER_LIST_FIELDS, ["iso3", "peer_iso3"]),
             {"name": "index-json", "path": "index.json", "title": "The published index.json", "format": "json", "mediatype": "application/json",
-             "description": f"The issue's published data file, byte for byte as served at {url}/assets/index.json, with the method's metadata.",
+             "description": f"The issue's published data file, byte for byte as served at {page}/assets/index.json, with the method's metadata.",
              "bytes": len(raw), "hash": hashlib.md5(raw).hexdigest()},
         ],
     }

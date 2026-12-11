@@ -2,6 +2,15 @@
 
 Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2026-q4`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
 
+## v2026-q4.2 (December 2026)
+
+A correction to the Q4 2026 issue, bringing the files in line with the published page. No score, rank, or range changes, and the method is unchanged.
+
+- `index.json` and `peer_comparison.csv`: the 32 economies not called against their peers because usage inputs are estimated are labelled `not called (usage estimated)`, from `not called (partly estimated)`, as the report says. Only the label changes.
+- `index.json` and `datapackage.json`: the citation and homepage links end in a slash, as the report's own address does.
+- `datapackage.json`: the recorded size and hash of `scores.csv` and `peer_comparison.csv` match the files.
+- `scripts/add_issue.py`: file addresses are built from the page address without its closing slash.
+
 ## v2026-q4.1 (December 2026)
 
 A correction to the Q4 2026 issue. No score, rank, or range changes, and the method is unchanged.

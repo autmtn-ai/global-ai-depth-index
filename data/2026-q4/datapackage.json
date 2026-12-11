@@ -4,7 +4,7 @@
   "title": "The Global AI Depth Index, Q4 2026",
   "description": "The Global AI Depth Index scores 195 economies (All 193 UN member states plus Taiwan and Hong Kong (195 economies)) on how deeply AI is used and built, and ranks 171. Published in Automaton Quarterly, December 2026. Scores, ranks, rank ranges, pillar scores, coverage, and estimate flags, from the issue's published index.json.",
   "version": "2026-q4 (methodology 1.0)",
-  "homepage": "https://autmtn.com/quarterly/2026-q4",
+  "homepage": "https://autmtn.com/quarterly/2026-q4/",
   "keywords": [
     "artificial intelligence",
     "AI adoption",
@@ -29,7 +29,7 @@
     }
   ],
   "rights": "© 2026 Automaton. Licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0), https://creativecommons.org/licenses/by-nd/4.0/: it may be shared unchanged, for any purpose, with the citation below. News organisations may also redraw its figures and tables in their own style, and translate them, provided the numbers are unchanged and the citation is given. Third-party material quoted in the report remains its owners'.",
-  "citation": "Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4",
+  "citation": "Automaton (2026). The Global AI Depth Index, Q4 2026, methodology version 1.0. Automaton Quarterly. https://autmtn.com/quarterly/2026-q4/",
   "changes": "Source values are transformed: rescaled to 0 to 100 against fixed reference points, converted to ranks where a source publishes ranks, estimated where marked, and combined into pillar and index scores.",
   "analysis_only": "Dealroom.co, Hurun, Artificial Analysis, Oxford Insights, and UNESCO UIS values are used in the analysis only. Their raw values and indicator scores are not included in these files; only their contribution inside the pillar and composite scores is published.",
   "sources": [
@@ -101,8 +101,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 39506,
-      "hash": "9c4b37dfcd4ecff64daec0d2bb2879b3",
+      "bytes": 39217,
+      "hash": "efa448f8e3c3e0c115211a093a883a45",
       "dialect": {
         "delimiter": ",",
         "header": true,
@@ -448,8 +448,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 7533,
-      "hash": "d5b0eb94663663c2e71591c90571b41f",
+      "bytes": 7501,
+      "hash": "1ea8e0946e4212c74793d2023bd21110",
       "dialect": {
         "delimiter": ",",
         "header": true,
@@ -610,8 +610,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "The issue's published data file, byte for byte as served at https://autmtn.com/quarterly/2026-q4/assets/index.json, with the method's metadata.",
-      "bytes": 314806,
-      "hash": "2d8245d0fb37df42690252f9899b6253"
+      "bytes": 314775,
+      "hash": "a92c58d62d8584dcae71e30c5d64f603"
     }
   ]
 }
