@@ -491,7 +491,7 @@
             "name": "gap_to_peer_line",
             "type": "number",
             "unit": "points, 0 to 100 scale",
-            "description": "Score minus the peer line: the score countries of similar income per person and population reach, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."
+            "description": "Score minus the peer line: the score expected for the economy's income per person and population, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."
           },
           {
             "name": "gap_low",
@@ -523,7 +523,7 @@
       "name": "peers",
       "path": "peers.csv",
       "title": "Peers named for each economy",
-      "description": "The peers the report lists for each economy, with their rank, score, and gap.",
+      "description": "The five economies closest to each one on income per person and population combined, with their rank, score, and gap. They are the closest matches, which does not mean they are close on both.",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",

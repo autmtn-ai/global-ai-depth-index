@@ -2,6 +2,12 @@
 
 Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2026-q4`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
 
+## v2026-q4.4 (December 2026)
+
+A correction to descriptions only. No data changes.
+
+- `datapackage.json`, `README.md`, and `methodology/2026-q4.md`: the peer line is described as the score expected for an economy's income per person and population, from "the score countries of similar income per person and population reach". The peers in `peers.csv` are described as the five closest matches on the two measures combined, because the closest economies are not always similar: no economy is close to the United States in both.
+
 ## v2026-q4.3 (December 2026)
 
 A correction to the column notes only. No data changes.

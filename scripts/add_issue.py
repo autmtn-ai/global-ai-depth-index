@@ -124,7 +124,7 @@ ESTIMATE_FIELDS = ID + [
 ]
 PEER_FIELDS = ID + [
     {"name": "gdp_per_capita_usd", "type": "number", "unit": "current US dollars", "description": "GDP per capita, latest year (World Bank, NY.GDP.PCAP.CD). Third-party data: World Bank, CC BY 4.0."},
-    {"name": "gap_to_peer_line", "type": "number", "unit": "points, 0 to 100 scale", "description": "Score minus the peer line: the score countries of similar income per person and population reach, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."},
+    {"name": "gap_to_peer_line", "type": "number", "unit": "points, 0 to 100 scale", "description": "Score minus the peer line: the score expected for the economy's income per person and population, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."},
     {"name": "gap_low", "type": "number", "unit": "points", "description": "5th percentile of the simulated gap."},
     {"name": "gap_high", "type": "number", "unit": "points", "description": "95th percentile of the simulated gap."},
     {"name": "position", "type": "string", "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and none of the economy's usage figures is estimated."},
@@ -247,7 +247,7 @@ def main():
             res("pillars", "pillars.csv", "Pillar scores", "One row per economy and pillar: the five pillar scores and ranks, with each pillar's weight.", PILLAR_FIELDS, ["iso3", "pillar"]),
             res("estimated-inputs", "estimated_inputs.csv", "Estimated and derived inputs", "One row per estimated or derived input, for ranked economies: which input, and how it was estimated. No input values are published.", ESTIMATE_FIELDS, ["iso3", "input"]),
             res("peer-comparison", "peer_comparison.csv", "Comparison with peers", "Each ranked economy's distance from the peer line, with the range, and the World Bank GDP per capita the line uses.", PEER_FIELDS, ["iso3"]),
-            res("peers", "peers.csv", "Peers named for each economy", "The peers the report lists for each economy, with their rank, score, and gap.", PEER_LIST_FIELDS, ["iso3", "peer_iso3"]),
+            res("peers", "peers.csv", "Peers named for each economy", "The five economies closest to each one on income per person and population combined, with their rank, score, and gap. They are the closest matches, which does not mean they are close on both.", PEER_LIST_FIELDS, ["iso3", "peer_iso3"]),
             {"name": "index-json", "path": "index.json", "title": "The published index.json", "format": "json", "mediatype": "application/json",
              "description": f"The issue's published data file, byte for byte as served at {page}/assets/index.json, with the method's metadata.",
              "bytes": len(raw), "hash": hashlib.md5(raw).hexdigest()},
