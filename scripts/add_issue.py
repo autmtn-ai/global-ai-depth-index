@@ -88,7 +88,7 @@ SCORE_FIELDS = ID + [
     {"name": "region", "type": "string", "description": "The region the report shows the economy in: the World Bank's regions, with East Asia and Pacific shown as East Asia and as Southeast Asia and the Pacific, and Europe and Central Asia as Europe and as Central Asia and the Caucasus (Afghanistan and Pakistan with South Asia)."},
     {"name": "world_bank_region", "type": "string", "description": "The World Bank's own region."},
     {"name": "income_group", "type": "string", "description": "The World Bank's income group."},
-    {"name": "status", "type": "string", "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight is measured or no usage indicator is measured).", "constraints": {"enum": ["ranked", "not ranked"]}},
+    {"name": "status", "type": "string", "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight rests on data or no usage figure is published for it).", "constraints": {"enum": ["ranked", "not ranked"]}},
     {"name": "rank", "type": "integer", "description": "Rank among the ranked economies, 1 is first. Empty when not ranked."},
     {"name": "rank_low", "type": "integer", "description": "Best place in the rank range: the 5th percentile of the economy's simulated rank across 5,000 simulations of the weights, the measurement error of the data, and the estimates. A sensitivity range, not a confidence interval."},
     {"name": "rank_high", "type": "integer", "description": "Worst place in the rank range (95th percentile of the simulated rank)."},
@@ -106,8 +106,8 @@ SCORE_FIELDS = ID + [
     {"name": "frontier_stack", "type": "number", "unit": "points, 0 to 100", "description": "Frontier's hardware half: accelerator design, the hardware supply chain, and AI compute arrived."},
     {"name": "coverage_pct", "type": "number", "unit": "percent of nominal index weight", "description": "Share of index weight resting on data (measured values, census zeros, and values derived from a related measured source). A country is ranked only at 75 or more."},
     {"name": "measured_directly_pct", "type": "number", "unit": "percent of nominal index weight", "description": "Share of index weight measured directly: leaves out values estimated by a fixed rule and values derived from a related measured source."},
-    {"name": "partly_estimated", "type": "boolean", "description": "True where a usage indicator (reach or usage intensity) is estimated or bridged. Its estimate's error widens the rank range; the report draws these ranges dashed."},
-    {"name": "has_estimated_input", "type": "boolean", "description": "True where any input is estimated or derived (a usage indicator, or another input such as AI compute estimated from data-centre capacity). These are the economies the report marks partly estimated, with a dagger."},
+    {"name": "partly_estimated", "type": "boolean", "description": "True where the index itself estimates or bridges a usage indicator (reach or usage intensity). Its estimate's error widens the rank range; the report draws these ranges dashed."},
+    {"name": "has_estimated_input", "type": "boolean", "description": "True where any input is estimated or derived (a usage indicator, another input such as AI compute estimated from data-centre capacity, or a regional average that Microsoft gives in place of the economy's own reach). These are the economies the report marks partly estimated, with a dagger."},
     {"name": "not_ranked_reason", "type": "string", "description": "For an economy scored but not ranked: why, and which sources do not cover it."},
 ]
 PILLAR_FIELDS = ID + [
@@ -120,14 +120,14 @@ PILLAR_FIELDS = ID + [
 ESTIMATE_FIELDS = ID + [
     {"name": "input", "type": "string", "description": "The input that is estimated or derived, by name (no value is published)."},
     {"name": "basis", "type": "string", "description": "How it was estimated or derived."},
-    {"name": "usage_indicator", "type": "boolean", "description": "True where the input is a usage indicator (the partly_estimated flag)."},
+    {"name": "usage_indicator", "type": "boolean", "description": "True where the index itself estimated or bridged a usage indicator (the partly_estimated flag); false for the regional averages Microsoft gives."},
 ]
 PEER_FIELDS = ID + [
     {"name": "gdp_per_capita_usd", "type": "number", "unit": "current US dollars", "description": "GDP per capita, latest year (World Bank, NY.GDP.PCAP.CD). Third-party data: World Bank, CC BY 4.0."},
     {"name": "gap_to_peer_line", "type": "number", "unit": "points, 0 to 100 scale", "description": "Score minus the peer line: the score expected for the economy's income per person and population, fitted across the ranked economies with a GDP figure. For comparison only; it enters no score."},
     {"name": "gap_low", "type": "number", "unit": "points", "description": "5th percentile of the simulated gap."},
     {"name": "gap_high", "type": "number", "unit": "points", "description": "95th percentile of the simulated gap."},
-    {"name": "position", "type": "string", "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and none of the economy's usage figures is estimated."},
+    {"name": "position", "type": "string", "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and the index has estimated none of the economy's usage figures."},
 ]
 PEER_LIST_FIELDS = ID + [
     {"name": "peer_order", "type": "integer", "description": "Order in which the report lists the peer."},

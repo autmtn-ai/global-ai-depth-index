@@ -101,8 +101,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 39217,
-      "hash": "efa448f8e3c3e0c115211a093a883a45",
+      "bytes": 39203,
+      "hash": "5d76aad060628419e59eb41f0b17cd11",
       "dialect": {
         "delimiter": ",",
         "header": true,
@@ -152,7 +152,7 @@
           {
             "name": "status",
             "type": "string",
-            "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight is measured or no usage indicator is measured).",
+            "description": "ranked, or not ranked (scored, with a provisional score, because less than 75% of its index weight rests on data or no usage figure is published for it).",
             "constraints": {
               "enum": [
                 "ranked",
@@ -257,12 +257,12 @@
           {
             "name": "partly_estimated",
             "type": "boolean",
-            "description": "True where a usage indicator (reach or usage intensity) is estimated or bridged. Its estimate's error widens the rank range; the report draws these ranges dashed."
+            "description": "True where the index itself estimates or bridges a usage indicator (reach or usage intensity). Its estimate's error widens the rank range; the report draws these ranges dashed."
           },
           {
             "name": "has_estimated_input",
             "type": "boolean",
-            "description": "True where any input is estimated or derived (a usage indicator, or another input such as AI compute estimated from data-centre capacity). These are the economies the report marks partly estimated, with a dagger."
+            "description": "True where any input is estimated or derived (a usage indicator, another input such as AI compute estimated from data-centre capacity, or a regional average that Microsoft gives in place of the economy's own reach). These are the economies the report marks partly estimated, with a dagger."
           },
           {
             "name": "not_ranked_reason",
@@ -381,8 +381,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 4352,
-      "hash": "ccd7108299025386bafe734996275e6b",
+      "bytes": 8313,
+      "hash": "8832355b7498016453abbcb181624ae9",
       "dialect": {
         "delimiter": ",",
         "header": true,
@@ -427,7 +427,7 @@
           {
             "name": "usage_indicator",
             "type": "boolean",
-            "description": "True where the input is a usage indicator (the partly_estimated flag)."
+            "description": "True where the index itself estimated or bridged a usage indicator (the partly_estimated flag); false for the regional averages Microsoft gives."
           }
         ],
         "primaryKey": [
@@ -508,7 +508,7 @@
           {
             "name": "position",
             "type": "string",
-            "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and none of the economy's usage figures is estimated."
+            "description": "above (ahead of its peers), below (behind its peers), within (in line with its peers), or not called (usage estimated): a position is called only when the whole range is on one side of the line and the index has estimated none of the economy's usage figures."
           }
         ],
         "primaryKey": [
@@ -610,8 +610,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "The issue's published data file, byte for byte as served at https://autmtn.com/quarterly/2026-q4/assets/index.json, with the method's metadata.",
-      "bytes": 314775,
-      "hash": "a92c58d62d8584dcae71e30c5d64f603"
+      "bytes": 326339,
+      "hash": "293f0400149fa68b2f3449344d1c1431"
     }
   ]
 }

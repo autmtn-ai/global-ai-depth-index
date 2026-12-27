@@ -2,6 +2,15 @@
 
 Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2026-q4`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
 
+## v2026-q4.5 (December 2026)
+
+A correction to the Q4 2026 issue: labels, notes, and one new field. No score, rank, or range changes, and the method is unchanged.
+
+- `index.json`, `scores.csv`, and `estimated_inputs.csv`: 35 economies whose reach is the average Microsoft gives their region are marked as having an estimated input, and `measured_directly_pct` leaves that input out. They were counted as measured. 82 ranked economies now carry an estimated input, from 52; five of the 35 carried one already.
+- `index.json`: `has_estimated_input` is given for the 24 economies not ranked, which all rest on estimates. `rank_with_five_more_points` is new: the place an economy would hold with five more points and every other score unchanged.
+- `methodology/2026-q4.md`: the regional averages are explained; 41 countries sit at the ceiling of developer growth, from 39; and the statement that missing data cannot help a country is removed.
+- `datapackage.json`: the descriptions of the estimate flags, `status`, and `position` say which estimates are the index's own.
+
 ## v2026-q4.4 (December 2026)
 
 A correction to descriptions only. No data changes.

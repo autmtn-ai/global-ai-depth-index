@@ -57,7 +57,7 @@ Each issue has its own folder under [`data/`](data/), and a published issue is n
 |:---|:---|:---|
 | [`scores.csv`](data/2026-q4/scores.csv) | economy (195) | Score, rank, rank and score ranges, the per-person and Frontier views, coverage, and estimate flags |
 | [`pillars.csv`](data/2026-q4/pillars.csv) | economy and pillar (975) | The five pillar scores and ranks, with each pillar's weight |
-| [`estimated_inputs.csv`](data/2026-q4/estimated_inputs.csv) | estimated input (54) | Which inputs are estimated or derived for each economy, and how; no input values |
+| [`estimated_inputs.csv`](data/2026-q4/estimated_inputs.csv) | estimated input (89) | Which inputs are estimated or derived for each economy, and how; no input values |
 | [`peer_comparison.csv`](data/2026-q4/peer_comparison.csv) | ranked economy with a GDP figure (165) | Distance from the peer line, with its range |
 | [`peers.csv`](data/2026-q4/peers.csv) | economy and peer (825) | The five closest matches to each economy on income per person and population combined |
 | [`datapackage.json`](data/2026-q4/datapackage.json) | | A [Frictionless](https://specs.frictionlessdata.io/) data package: every field, its type, and its unit, with the licence and sources |
