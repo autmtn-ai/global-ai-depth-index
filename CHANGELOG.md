@@ -1,6 +1,14 @@
 # Changelog
 
-Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2026-q4`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
+Each issue of the Global AI Depth Index is released as `v<issue>`, for example `v2027-q1`. A correction to a published issue is released as `v<issue>.<n>`, numbered from 1, and recorded here with what changed, from what, to what, and why.
+
+## v2027-q1 (January 2027)
+
+The first issue takes the name of the quarter it opens. It was released on 8 December 2026 as Q4 2026 and is Q1 2027 from 1 January 2027, its official date, as every later issue is named for the coming quarter and dated its first day. No score, rank, or range changes, and the method is unchanged.
+
+- Data in `data/2027-q1/`: the five CSV files are identical to those in `data/2026-q4/`. `index.json` and `datapackage.json` carry the new name, date, citation, and addresses.
+- The method as published, in `methodology/2027-q1.md`, says when the issue was first released, and under what name.
+- `data/2026-q4/`, `methodology/2026-q4.md`, and the releases under the first name stay in the [GitHub repository](https://github.com/autmtn-ai/global-ai-depth-index), so links and citations to them go on working. The report's old address leads to the new one.
 
 ## v2026-q4.5 (December 2026)
 

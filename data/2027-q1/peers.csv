@@ -1,0 +1,826 @@
+iso3,iso2,name,peer_order,peer_iso3,peer_name,peer_rank,peer_score,peer_gap_to_peer_line
+USA,US,United States,1,DEU,Germany,12,52.3,-0.9
+USA,US,United States,2,JPN,Japan,16,48.5,1.1
+USA,US,United States,3,GBR,United Kingdom,8,53.4,1.5
+USA,US,United States,4,FRA,France,6,54.2,4.3
+USA,US,United States,5,ITA,Italy,26,41.5,-6.1
+CHN,CN,China,1,BRA,Brazil,44,35.6,0.4
+CHN,CN,China,2,IND,India,56,33.2,6.2
+CHN,CN,China,3,IDN,Indonesia,77,29.5,0.3
+CHN,CN,China,4,RUS,Russia,89,27.4,-11
+CHN,CN,China,5,MEX,Mexico,76,29.6,-7.7
+SGP,SG,Singapore,1,NOR,Norway,13,51.3,-0.4
+SGP,SG,Singapore,2,IRL,Ireland,22,44.1,-10.8
+SGP,SG,Singapore,3,DNK,Denmark,17,48.1,-0.5
+SGP,SG,Singapore,4,CHE,Switzerland,7,53.7,-2.1
+SGP,SG,Singapore,5,FIN,Finland,20,45,0.3
+KOR,KR,South Korea,1,ESP,Spain,18,46.4,1
+KOR,KR,South Korea,2,ITA,Italy,26,41.5,-6.1
+KOR,KR,South Korea,3,SAU,Saudi Arabia,35,38.8,-5.8
+KOR,KR,South Korea,4,FRA,France,6,54.2,4.3
+KOR,KR,South Korea,5,GBR,United Kingdom,8,53.4,1.5
+ARE,AE,UAE,1,ISR,Israel,11,53.1,6.6
+ARE,AE,UAE,2,SWE,Sweden,15,48.9,1.5
+ARE,AE,UAE,3,BEL,Belgium,28,40.8,-6.7
+ARE,AE,UAE,4,AUT,Austria,25,41.9,-5.3
+ARE,AE,UAE,5,CZE,Czechia,34,39,-1.3
+FRA,FR,France,1,GBR,United Kingdom,8,53.4,1.5
+FRA,FR,France,2,ITA,Italy,26,41.5,-6.1
+FRA,FR,France,3,DEU,Germany,12,52.3,-0.9
+FRA,FR,France,4,KOR,South Korea,4,58.2,12.4
+FRA,FR,France,5,ESP,Spain,18,46.4,1
+CHE,CH,Switzerland,1,SGP,Singapore,3,61.4,8.7
+CHE,CH,Switzerland,2,IRL,Ireland,22,44.1,-10.8
+CHE,CH,Switzerland,3,NOR,Norway,13,51.3,-0.4
+CHE,CH,Switzerland,4,DNK,Denmark,17,48.1,-0.5
+CHE,CH,Switzerland,5,AUT,Austria,25,41.9,-5.3
+GBR,GB,United Kingdom,1,FRA,France,6,54.2,4.3
+GBR,GB,United Kingdom,2,DEU,Germany,12,52.3,-0.9
+GBR,GB,United Kingdom,3,ITA,Italy,26,41.5,-6.1
+GBR,GB,United Kingdom,4,CAN,Canada,10,53.3,2.5
+GBR,GB,United Kingdom,5,KOR,South Korea,4,58.2,12.4
+NLD,NL,Netherlands,1,AUS,Australia,14,51.1,-0.7
+NLD,NL,Netherlands,2,BEL,Belgium,28,40.8,-6.7
+NLD,NL,Netherlands,3,SWE,Sweden,15,48.9,1.5
+NLD,NL,Netherlands,4,ARE,UAE,5,54.7,8.9
+NLD,NL,Netherlands,5,ISR,Israel,11,53.1,6.6
+CAN,CA,Canada,1,AUS,Australia,14,51.1,-0.7
+CAN,CA,Canada,2,ITA,Italy,26,41.5,-6.1
+CAN,CA,Canada,3,GBR,United Kingdom,8,53.4,1.5
+CAN,CA,Canada,4,SAU,Saudi Arabia,35,38.8,-5.8
+CAN,CA,Canada,5,KOR,South Korea,4,58.2,12.4
+ISR,IL,Israel,1,SWE,Sweden,15,48.9,1.5
+ISR,IL,Israel,2,AUT,Austria,25,41.9,-5.3
+ISR,IL,Israel,3,ARE,UAE,5,54.7,8.9
+ISR,IL,Israel,4,BEL,Belgium,28,40.8,-6.7
+ISR,IL,Israel,5,FIN,Finland,20,45,0.3
+DEU,DE,Germany,1,GBR,United Kingdom,8,53.4,1.5
+DEU,DE,Germany,2,FRA,France,6,54.2,4.3
+DEU,DE,Germany,3,ITA,Italy,26,41.5,-6.1
+DEU,DE,Germany,4,KOR,South Korea,4,58.2,12.4
+DEU,DE,Germany,5,CAN,Canada,10,53.3,2.5
+NOR,NO,Norway,1,SGP,Singapore,3,61.4,8.7
+NOR,NO,Norway,2,IRL,Ireland,22,44.1,-10.8
+NOR,NO,Norway,3,DNK,Denmark,17,48.1,-0.5
+NOR,NO,Norway,4,CHE,Switzerland,7,53.7,-2.1
+NOR,NO,Norway,5,FIN,Finland,20,45,0.3
+AUS,AU,Australia,1,NLD,Netherlands,9,53.4,2.2
+AUS,AU,Australia,2,CAN,Canada,10,53.3,2.5
+AUS,AU,Australia,3,SAU,Saudi Arabia,35,38.8,-5.8
+AUS,AU,Australia,4,BEL,Belgium,28,40.8,-6.7
+AUS,AU,Australia,5,ESP,Spain,18,46.4,1
+SWE,SE,Sweden,1,ISR,Israel,11,53.1,6.6
+SWE,SE,Sweden,2,BEL,Belgium,28,40.8,-6.7
+SWE,SE,Sweden,3,AUT,Austria,25,41.9,-5.3
+SWE,SE,Sweden,4,ARE,UAE,5,54.7,8.9
+SWE,SE,Sweden,5,NLD,Netherlands,9,53.4,2.2
+JPN,JP,Japan,1,FRA,France,6,54.2,4.3
+JPN,JP,Japan,2,DEU,Germany,12,52.3,-0.9
+JPN,JP,Japan,3,ITA,Italy,26,41.5,-6.1
+JPN,JP,Japan,4,GBR,United Kingdom,8,53.4,1.5
+JPN,JP,Japan,5,KOR,South Korea,4,58.2,12.4
+DNK,DK,Denmark,1,NOR,Norway,13,51.3,-0.4
+DNK,DK,Denmark,2,SGP,Singapore,3,61.4,8.7
+DNK,DK,Denmark,3,FIN,Finland,20,45,0.3
+DNK,DK,Denmark,4,NZL,New Zealand,27,41.1,-2.6
+DNK,DK,Denmark,5,AUT,Austria,25,41.9,-5.3
+ESP,ES,Spain,1,KOR,South Korea,4,58.2,12.4
+ESP,ES,Spain,2,ITA,Italy,26,41.5,-6.1
+ESP,ES,Spain,3,SAU,Saudi Arabia,35,38.8,-5.8
+ESP,ES,Spain,4,FRA,France,6,54.2,4.3
+ESP,ES,Spain,5,POL,Poland,31,39.3,-1.3
+FIN,FI,Finland,1,NZL,New Zealand,27,41.1,-2.6
+FIN,FI,Finland,2,DNK,Denmark,17,48.1,-0.5
+FIN,FI,Finland,3,AUT,Austria,25,41.9,-5.3
+FIN,FI,Finland,4,ISR,Israel,11,53.1,6.6
+FIN,FI,Finland,5,KWT,Kuwait,75,29.7,-9.1
+LUX,LU,Luxembourg,1,ISL,Iceland,23,43.9,0.3
+LUX,LU,Luxembourg,2,MLT,Malta,32,39.3,2.2
+LUX,LU,Luxembourg,3,BHS,Bahamas,84,28.5,-6.7
+LUX,LU,Luxembourg,4,QAT,Qatar,40,36.7,-10.6
+LUX,LU,Luxembourg,5,BRN,Brunei,67,30.9,-2.9
+IRL,IE,Ireland,1,SGP,Singapore,3,61.4,8.7
+IRL,IE,Ireland,2,NOR,Norway,13,51.3,-0.4
+IRL,IE,Ireland,3,CHE,Switzerland,7,53.7,-2.1
+IRL,IE,Ireland,4,DNK,Denmark,17,48.1,-0.5
+IRL,IE,Ireland,5,QAT,Qatar,40,36.7,-10.6
+ISL,IS,Iceland,1,LUX,Luxembourg,21,44.4,-6.9
+ISL,IS,Iceland,2,MLT,Malta,32,39.3,2.2
+ISL,IS,Iceland,3,BHS,Bahamas,84,28.5,-6.7
+ISL,IS,Iceland,4,BRN,Brunei,67,30.9,-2.9
+ISL,IS,Iceland,5,BRB,Barbados,82,29,-2
+LTU,LT,Lithuania,1,URY,Uruguay,51,34.2,-0.7
+LTU,LT,Lithuania,2,SVN,Slovenia,33,39.3,1.9
+LTU,LT,Lithuania,3,HRV,Croatia,47,35.2,0.1
+LTU,LT,Lithuania,4,LVA,Latvia,38,37.9,4.4
+LTU,LT,Lithuania,5,KWT,Kuwait,75,29.7,-9.1
+AUT,AT,Austria,1,ISR,Israel,11,53.1,6.6
+AUT,AT,Austria,2,SWE,Sweden,15,48.9,1.5
+AUT,AT,Austria,3,ARE,UAE,5,54.7,8.9
+AUT,AT,Austria,4,BEL,Belgium,28,40.8,-6.7
+AUT,AT,Austria,5,DNK,Denmark,17,48.1,-0.5
+ITA,IT,Italy,1,KOR,South Korea,4,58.2,12.4
+ITA,IT,Italy,2,FRA,France,6,54.2,4.3
+ITA,IT,Italy,3,ESP,Spain,18,46.4,1
+ITA,IT,Italy,4,GBR,United Kingdom,8,53.4,1.5
+ITA,IT,Italy,5,CAN,Canada,10,53.3,2.5
+NZL,NZ,New Zealand,1,FIN,Finland,20,45,0.3
+NZL,NZ,New Zealand,2,DNK,Denmark,17,48.1,-0.5
+NZL,NZ,New Zealand,3,KWT,Kuwait,75,29.7,-9.1
+NZL,NZ,New Zealand,4,AUT,Austria,25,41.9,-5.3
+NZL,NZ,New Zealand,5,ISR,Israel,11,53.1,6.6
+BEL,BE,Belgium,1,SWE,Sweden,15,48.9,1.5
+BEL,BE,Belgium,2,ARE,UAE,5,54.7,8.9
+BEL,BE,Belgium,3,ISR,Israel,11,53.1,6.6
+BEL,BE,Belgium,4,AUT,Austria,25,41.9,-5.3
+BEL,BE,Belgium,5,NLD,Netherlands,9,53.4,2.2
+PRT,PT,Portugal,1,CZE,Czechia,34,39,-1.3
+PRT,PT,Portugal,2,GRC,Greece,41,36.6,-0.8
+PRT,PT,Portugal,3,HUN,Hungary,42,36.5,-0.3
+PRT,PT,Portugal,4,ARE,UAE,5,54.7,8.9
+PRT,PT,Portugal,5,SVK,Slovakia,43,35.8,-0.8
+EST,EE,Estonia,1,CYP,Cyprus,36,38.3,4
+EST,EE,Estonia,2,BHR,Bahrain,53,33.8,-1.5
+EST,EE,Estonia,3,SVN,Slovenia,33,39.3,1.9
+EST,EE,Estonia,4,LVA,Latvia,38,37.9,4.4
+EST,EE,Estonia,5,GUY,Guyana,116,22.7,-11.3
+POL,PL,Poland,1,SAU,Saudi Arabia,35,38.8,-5.8
+POL,PL,Poland,2,ESP,Spain,18,46.4,1
+POL,PL,Poland,3,KOR,South Korea,4,58.2,12.4
+POL,PL,Poland,4,ROU,Romania,60,32.1,-4.6
+POL,PL,Poland,5,ARG,Argentina,55,33.5,-1.5
+MLT,MT,Malta,1,BHS,Bahamas,84,28.5,-6.7
+MLT,MT,Malta,2,BRN,Brunei,67,30.9,-2.9
+MLT,MT,Malta,3,GUY,Guyana,116,22.7,-11.3
+MLT,MT,Malta,4,ISL,Iceland,23,43.9,0.3
+MLT,MT,Malta,5,BRB,Barbados,82,29,-2
+SVN,SI,Slovenia,1,BHR,Bahrain,53,33.8,-1.5
+SVN,SI,Slovenia,2,LTU,Lithuania,24,42.9,6.4
+SVN,SI,Slovenia,3,EST,Estonia,30,39.7,4.1
+SVN,SI,Slovenia,4,LVA,Latvia,38,37.9,4.4
+SVN,SI,Slovenia,5,CYP,Cyprus,36,38.3,4
+CZE,CZ,Czechia,1,PRT,Portugal,29,39.7,0.4
+CZE,CZ,Czechia,2,GRC,Greece,41,36.6,-0.8
+CZE,CZ,Czechia,3,HUN,Hungary,42,36.5,-0.3
+CZE,CZ,Czechia,4,ARE,UAE,5,54.7,8.9
+CZE,CZ,Czechia,5,ISR,Israel,11,53.1,6.6
+SAU,SA,Saudi Arabia,1,ESP,Spain,18,46.4,1
+SAU,SA,Saudi Arabia,2,KOR,South Korea,4,58.2,12.4
+SAU,SA,Saudi Arabia,3,POL,Poland,31,39.3,-1.3
+SAU,SA,Saudi Arabia,4,ITA,Italy,26,41.5,-6.1
+SAU,SA,Saudi Arabia,5,CAN,Canada,10,53.3,2.5
+CYP,CY,Cyprus,1,EST,Estonia,30,39.7,4.1
+CYP,CY,Cyprus,2,BHR,Bahrain,53,33.8,-1.5
+CYP,CY,Cyprus,3,LVA,Latvia,38,37.9,4.4
+CYP,CY,Cyprus,4,TTO,Trinidad and Tobago,80,29.1,-1.7
+CYP,CY,Cyprus,5,GUY,Guyana,116,22.7,-11.3
+AND,AD,Andorra,1,BRB,Barbados,82,29,-2
+AND,AD,Andorra,2,BHS,Bahamas,84,28.5,-6.7
+AND,AD,Andorra,3,LCA,Saint Lucia,88,27.5,2.1
+AND,AD,Andorra,4,ISL,Iceland,23,43.9,0.3
+AND,AD,Andorra,5,BRN,Brunei,67,30.9,-2.9
+LVA,LV,Latvia,1,BHR,Bahrain,53,33.8,-1.5
+LVA,LV,Latvia,2,CYP,Cyprus,36,38.3,4
+LVA,LV,Latvia,3,TTO,Trinidad and Tobago,80,29.1,-1.7
+LVA,LV,Latvia,4,EST,Estonia,30,39.7,4.1
+LVA,LV,Latvia,5,SVN,Slovenia,33,39.3,1.9
+BGR,BG,Bulgaria,1,CRI,Costa Rica,58,32.3,-1.1
+BGR,BG,Bulgaria,2,OMN,Oman,62,31.7,-2.4
+BGR,BG,Bulgaria,3,SRB,Serbia,48,35.1,4.1
+BGR,BG,Bulgaria,4,PAN,Panama,81,29.1,-4.2
+BGR,BG,Bulgaria,5,SVK,Slovakia,43,35.8,-0.8
+QAT,QA,Qatar,1,NOR,Norway,13,51.3,-0.4
+QAT,QA,Qatar,2,DNK,Denmark,17,48.1,-0.5
+QAT,QA,Qatar,3,IRL,Ireland,22,44.1,-10.8
+QAT,QA,Qatar,4,SGP,Singapore,3,61.4,8.7
+QAT,QA,Qatar,5,FIN,Finland,20,45,0.3
+GRC,GR,Greece,1,HUN,Hungary,42,36.5,-0.3
+GRC,GR,Greece,2,PRT,Portugal,29,39.7,0.4
+GRC,GR,Greece,3,CZE,Czechia,34,39,-1.3
+GRC,GR,Greece,4,BGR,Bulgaria,39,36.8,3.6
+GRC,GR,Greece,5,ROU,Romania,60,32.1,-4.6
+HUN,HU,Hungary,1,GRC,Greece,41,36.6,-0.8
+HUN,HU,Hungary,2,PRT,Portugal,29,39.7,0.4
+HUN,HU,Hungary,3,CZE,Czechia,34,39,-1.3
+HUN,HU,Hungary,4,BGR,Bulgaria,39,36.8,3.6
+HUN,HU,Hungary,5,SVK,Slovakia,43,35.8,-0.8
+SVK,SK,Slovakia,1,OMN,Oman,62,31.7,-2.4
+SVK,SK,Slovakia,2,KWT,Kuwait,75,29.7,-9.1
+SVK,SK,Slovakia,3,HRV,Croatia,47,35.2,0.1
+SVK,SK,Slovakia,4,CRI,Costa Rica,58,32.3,-1.1
+SVK,SK,Slovakia,5,PAN,Panama,81,29.1,-4.2
+BRA,BR,Brazil,1,MEX,Mexico,76,29.6,-7.7
+BRA,BR,Brazil,2,RUS,Russia,89,27.4,-11
+BRA,BR,Brazil,3,IDN,Indonesia,77,29.5,0.3
+BRA,BR,Brazil,4,TUR,Turkiye,49,35,-2.6
+BRA,BR,Brazil,5,THA,Thailand,64,31.1,1
+MYS,MY,Malaysia,1,ARG,Argentina,55,33.5,-1.5
+MYS,MY,Malaysia,2,PER,Peru,74,29.7,-0.3
+MYS,MY,Malaysia,3,KAZ,Kazakhstan,57,32.9,-0.6
+MYS,MY,Malaysia,4,COL,Colombia,59,32.1,1.9
+MYS,MY,Malaysia,5,CHL,Chile,46,35.2,0.3
+CHL,CL,Chile,1,KAZ,Kazakhstan,57,32.9,-0.6
+CHL,CL,Chile,2,ROU,Romania,60,32.1,-4.6
+CHL,CL,Chile,3,MYS,Malaysia,45,35.6,2.7
+CHL,CL,Chile,4,DOM,Dominican Republic,90,26.5,-3.5
+CHL,CL,Chile,5,POL,Poland,31,39.3,-1.3
+HRV,HR,Croatia,1,URY,Uruguay,51,34.2,-0.7
+HRV,HR,Croatia,2,PAN,Panama,81,29.1,-4.2
+HRV,HR,Croatia,3,SVK,Slovakia,43,35.8,-0.8
+HRV,HR,Croatia,4,OMN,Oman,62,31.7,-2.4
+HRV,HR,Croatia,5,LTU,Lithuania,24,42.9,6.4
+SRB,RS,Serbia,1,BGR,Bulgaria,39,36.8,3.6
+SRB,RS,Serbia,2,CRI,Costa Rica,58,32.3,-1.1
+SRB,RS,Serbia,3,OMN,Oman,62,31.7,-2.4
+SRB,RS,Serbia,4,PAN,Panama,81,29.1,-4.2
+SRB,RS,Serbia,5,DOM,Dominican Republic,90,26.5,-3.5
+TUR,TR,Turkiye,1,MEX,Mexico,76,29.6,-7.7
+TUR,TR,Turkiye,2,RUS,Russia,89,27.4,-11
+TUR,TR,Turkiye,3,ARG,Argentina,55,33.5,-1.5
+TUR,TR,Turkiye,4,THA,Thailand,64,31.1,1
+TUR,TR,Turkiye,5,MYS,Malaysia,45,35.6,2.7
+MNE,ME,Montenegro,1,MDV,Maldives,86,28.2,1.7
+MNE,ME,Montenegro,2,MUS,Mauritius,66,30.9,3.9
+MNE,ME,Montenegro,3,BLZ,Belize,122,21,-1.4
+MNE,ME,Montenegro,4,SUR,Suriname,131,19.5,-2.9
+MNE,ME,Montenegro,5,TTO,Trinidad and Tobago,80,29.1,-1.7
+URY,UY,Uruguay,1,HRV,Croatia,47,35.2,0.1
+URY,UY,Uruguay,2,LTU,Lithuania,24,42.9,6.4
+URY,UY,Uruguay,3,PAN,Panama,81,29.1,-4.2
+URY,UY,Uruguay,4,SVK,Slovakia,43,35.8,-0.8
+URY,UY,Uruguay,5,OMN,Oman,62,31.7,-2.4
+GEO,GE,Georgia,1,BIH,Bosnia and Herzegovina,72,30,3.2
+GEO,GE,Georgia,2,ARM,Armenia,92,26.3,0.3
+GEO,GE,Georgia,3,JAM,Jamaica,91,26.5,1.3
+GEO,GE,Georgia,4,MNG,Mongolia,85,28.5,3.9
+GEO,GE,Georgia,5,GAB,Gabon,118,21.5,-3.9
+BHR,BH,Bahrain,1,EST,Estonia,30,39.7,4.1
+BHR,BH,Bahrain,2,CYP,Cyprus,36,38.3,4
+BHR,BH,Bahrain,3,LVA,Latvia,38,37.9,4.4
+BHR,BH,Bahrain,4,SVN,Slovenia,33,39.3,1.9
+BHR,BH,Bahrain,5,TTO,Trinidad and Tobago,80,29.1,-1.7
+VNM,VN,Vietnam,1,IRN,Iran,104,24.3,-3.4
+VNM,VN,Vietnam,2,PHL,Philippines,78,29.3,3.2
+VNM,VN,Vietnam,3,EGY,Egypt,93,26,1.1
+VNM,VN,Vietnam,4,ZAF,South Africa,65,31.1,2.5
+VNM,VN,Vietnam,5,THA,Thailand,64,31.1,1
+ARG,AR,Argentina,1,MYS,Malaysia,45,35.6,2.7
+ARG,AR,Argentina,2,TUR,Turkiye,49,35,-2.6
+ARG,AR,Argentina,3,PER,Peru,74,29.7,-0.3
+ARG,AR,Argentina,4,COL,Colombia,59,32.1,1.9
+ARG,AR,Argentina,5,POL,Poland,31,39.3,-1.3
+IND,IN,India,1,IDN,Indonesia,77,29.5,0.3
+IND,IN,India,2,PAK,Pakistan,109,23.2,2.4
+IND,IN,India,3,CHN,China,2,68.8,26.5
+IND,IN,India,4,NGA,Nigeria,117,21.9,2.9
+IND,IN,India,5,BGD,Bangladesh,126,20.6,-3.2
+KAZ,KZ,Kazakhstan,1,CHL,Chile,46,35.2,0.3
+KAZ,KZ,Kazakhstan,2,ROU,Romania,60,32.1,-4.6
+KAZ,KZ,Kazakhstan,3,MYS,Malaysia,45,35.6,2.7
+KAZ,KZ,Kazakhstan,4,DOM,Dominican Republic,90,26.5,-3.5
+KAZ,KZ,Kazakhstan,5,PER,Peru,74,29.7,-0.3
+CRI,CR,Costa Rica,1,OMN,Oman,62,31.7,-2.4
+CRI,CR,Costa Rica,2,PAN,Panama,81,29.1,-4.2
+CRI,CR,Costa Rica,3,BGR,Bulgaria,39,36.8,3.6
+CRI,CR,Costa Rica,4,SVK,Slovakia,43,35.8,-0.8
+CRI,CR,Costa Rica,5,HRV,Croatia,47,35.2,0.1
+COL,CO,Colombia,1,THA,Thailand,64,31.1,1
+COL,CO,Colombia,2,ZAF,South Africa,65,31.1,2.5
+COL,CO,Colombia,3,IRQ,Iraq,110,23.1,-4.7
+COL,CO,Colombia,4,DZA,Algeria,94,25.9,-1.5
+COL,CO,Colombia,5,PER,Peru,74,29.7,-0.3
+ROU,RO,Romania,1,CHL,Chile,46,35.2,0.3
+ROU,RO,Romania,2,KAZ,Kazakhstan,57,32.9,-0.6
+ROU,RO,Romania,3,GRC,Greece,41,36.6,-0.8
+ROU,RO,Romania,4,POL,Poland,31,39.3,-1.3
+ROU,RO,Romania,5,HUN,Hungary,42,36.5,-0.3
+MDA,MD,Moldova,1,BWA,Botswana,98,25.4,0.4
+MDA,MD,Moldova,2,GAB,Gabon,118,21.5,-3.9
+MDA,MD,Moldova,3,JAM,Jamaica,91,26.5,1.3
+MDA,MD,Moldova,4,ARM,Armenia,92,26.3,0.3
+MDA,MD,Moldova,5,MKD,North Macedonia,71,30.2,4.4
+OMN,OM,Oman,1,CRI,Costa Rica,58,32.3,-1.1
+OMN,OM,Oman,2,PAN,Panama,81,29.1,-4.2
+OMN,OM,Oman,3,BGR,Bulgaria,39,36.8,3.6
+OMN,OM,Oman,4,SVK,Slovakia,43,35.8,-0.8
+OMN,OM,Oman,5,HRV,Croatia,47,35.2,0.1
+AZE,AZ,Azerbaijan,1,BLR,Belarus,97,25.5,-2.3
+AZE,AZ,Azerbaijan,2,LBY,Libya,103,24.3,-1.2
+AZE,AZ,Azerbaijan,3,TKM,Turkmenistan,161,13.2,-11.5
+AZE,AZ,Azerbaijan,4,PRY,Paraguay,96,25.7,0.4
+AZE,AZ,Azerbaijan,5,JOR,Jordan,69,30.3,5.9
+THA,TH,Thailand,1,ZAF,South Africa,65,31.1,2.5
+THA,TH,Thailand,2,COL,Colombia,59,32.1,1.9
+THA,TH,Thailand,3,IRN,Iran,104,24.3,-3.4
+THA,TH,Thailand,4,IRQ,Iraq,110,23.1,-4.7
+THA,TH,Thailand,5,DZA,Algeria,94,25.9,-1.5
+ZAF,ZA,South Africa,1,THA,Thailand,64,31.1,1
+ZAF,ZA,South Africa,2,DZA,Algeria,94,25.9,-1.5
+ZAF,ZA,South Africa,3,IRQ,Iraq,110,23.1,-4.7
+ZAF,ZA,South Africa,4,COL,Colombia,59,32.1,1.9
+ZAF,ZA,South Africa,5,IRN,Iran,104,24.3,-3.4
+MUS,MU,Mauritius,1,MKD,North Macedonia,71,30.2,4.4
+MUS,MU,Mauritius,2,TTO,Trinidad and Tobago,80,29.1,-1.7
+MUS,MU,Mauritius,3,ALB,Albania,70,30.2,2.5
+MUS,MU,Mauritius,4,MNE,Montenegro,50,34.4,7.7
+MUS,MU,Mauritius,5,FJI,Fiji,101,24.6,2.2
+BRN,BN,Brunei,1,BHS,Bahamas,84,28.5,-6.7
+BRN,BN,Brunei,2,MLT,Malta,32,39.3,2.2
+BRN,BN,Brunei,3,BRB,Barbados,82,29,-2
+BRN,BN,Brunei,4,GUY,Guyana,116,22.7,-11.3
+BRN,BN,Brunei,5,MDV,Maldives,86,28.2,1.7
+LBN,LB,Lebanon,1,SLV,El Salvador,95,25.7,1.6
+LBN,LB,Lebanon,2,TKM,Turkmenistan,161,13.2,-11.5
+LBN,LB,Lebanon,3,PRY,Paraguay,96,25.7,0.4
+LBN,LB,Lebanon,4,LBY,Libya,103,24.3,-1.2
+LBN,LB,Lebanon,5,NIC,Nicaragua,120,21.3,1.1
+JOR,JO,Jordan,1,BOL,Bolivia,106,23.8,0.2
+JOR,JO,Jordan,2,TUN,Tunisia,73,29.8,6.7
+JOR,JO,Jordan,3,AZE,Azerbaijan,63,31.3,4.5
+JOR,JO,Jordan,4,TKM,Turkmenistan,161,13.2,-11.5
+JOR,JO,Jordan,5,HND,Honduras,119,21.5,-0.3
+ALB,AL,Albania,1,MKD,North Macedonia,71,30.2,4.4
+ALB,AL,Albania,2,BIH,Bosnia and Herzegovina,72,30,3.2
+ALB,AL,Albania,3,GAB,Gabon,118,21.5,-3.9
+ALB,AL,Albania,4,ARM,Armenia,92,26.3,0.3
+ALB,AL,Albania,5,BWA,Botswana,98,25.4,0.4
+MKD,MK,North Macedonia,1,ALB,Albania,70,30.2,2.5
+MKD,MK,North Macedonia,2,GAB,Gabon,118,21.5,-3.9
+MKD,MK,North Macedonia,3,MDA,Moldova,61,31.9,7.1
+MKD,MK,North Macedonia,4,BWA,Botswana,98,25.4,0.4
+MKD,MK,North Macedonia,5,MUS,Mauritius,66,30.9,3.9
+BIH,BA,Bosnia and Herzegovina,1,ARM,Armenia,92,26.3,0.3
+BIH,BA,Bosnia and Herzegovina,2,GEO,Georgia,52,34,7.3
+BIH,BA,Bosnia and Herzegovina,3,JAM,Jamaica,91,26.5,1.3
+BIH,BA,Bosnia and Herzegovina,4,GAB,Gabon,118,21.5,-3.9
+BIH,BA,Bosnia and Herzegovina,5,BWA,Botswana,98,25.4,0.4
+TUN,TN,Tunisia,1,BOL,Bolivia,106,23.8,0.2
+TUN,TN,Tunisia,2,JOR,Jordan,69,30.3,5.9
+TUN,TN,Tunisia,3,HND,Honduras,119,21.5,-0.3
+TUN,TN,Tunisia,4,PNG,Papua New Guinea,157,14.2,-6.6
+TUN,TN,Tunisia,5,LKA,Sri Lanka,108,23.4,-1.1
+PER,PE,Peru,1,MYS,Malaysia,45,35.6,2.7
+PER,PE,Peru,2,COL,Colombia,59,32.1,1.9
+PER,PE,Peru,3,IRQ,Iraq,110,23.1,-4.7
+PER,PE,Peru,4,DZA,Algeria,94,25.9,-1.5
+PER,PE,Peru,5,UKR,Ukraine,79,29.3,3.2
+KWT,KW,Kuwait,1,SVK,Slovakia,43,35.8,-0.8
+KWT,KW,Kuwait,2,HRV,Croatia,47,35.2,0.1
+KWT,KW,Kuwait,3,NZL,New Zealand,27,41.1,-2.6
+KWT,KW,Kuwait,4,URY,Uruguay,51,34.2,-0.7
+KWT,KW,Kuwait,5,LTU,Lithuania,24,42.9,6.4
+MEX,MX,Mexico,1,RUS,Russia,89,27.4,-11
+MEX,MX,Mexico,2,TUR,Turkiye,49,35,-2.6
+MEX,MX,Mexico,3,BRA,Brazil,44,35.6,0.4
+MEX,MX,Mexico,4,THA,Thailand,64,31.1,1
+MEX,MX,Mexico,5,JPN,Japan,16,48.5,1.1
+IDN,ID,Indonesia,1,BGD,Bangladesh,126,20.6,-3.2
+IDN,ID,Indonesia,2,BRA,Brazil,44,35.6,0.4
+IDN,ID,Indonesia,3,PHL,Philippines,78,29.3,3.2
+IDN,ID,Indonesia,4,EGY,Egypt,93,26,1.1
+IDN,ID,Indonesia,5,VNM,Vietnam,54,33.7,6.5
+PHL,PH,Philippines,1,EGY,Egypt,93,26,1.1
+PHL,PH,Philippines,2,VNM,Vietnam,54,33.7,6.5
+PHL,PH,Philippines,3,IRN,Iran,104,24.3,-3.4
+PHL,PH,Philippines,4,BGD,Bangladesh,126,20.6,-3.2
+PHL,PH,Philippines,5,ZAF,South Africa,65,31.1,2.5
+UKR,UA,Ukraine,1,MAR,Morocco,87,28.1,3.3
+UKR,UA,Ukraine,2,DZA,Algeria,94,25.9,-1.5
+UKR,UA,Ukraine,3,IRQ,Iraq,110,23.1,-4.7
+UKR,UA,Ukraine,4,VEN,Venezuela,128,20.2,-4.2
+UKR,UA,Ukraine,5,UZB,Uzbekistan,99,25.2,2
+TTO,TT,Trinidad and Tobago,1,LVA,Latvia,38,37.9,4.4
+TTO,TT,Trinidad and Tobago,2,CYP,Cyprus,36,38.3,4
+TTO,TT,Trinidad and Tobago,3,MUS,Mauritius,66,30.9,3.9
+TTO,TT,Trinidad and Tobago,4,BHR,Bahrain,53,33.8,-1.5
+TTO,TT,Trinidad and Tobago,5,EST,Estonia,30,39.7,4.1
+PAN,PA,Panama,1,CRI,Costa Rica,58,32.3,-1.1
+PAN,PA,Panama,2,OMN,Oman,62,31.7,-2.4
+PAN,PA,Panama,3,HRV,Croatia,47,35.2,0.1
+PAN,PA,Panama,4,BGR,Bulgaria,39,36.8,3.6
+PAN,PA,Panama,5,URY,Uruguay,51,34.2,-0.7
+BRB,BB,Barbados,1,BRN,Brunei,67,30.9,-2.9
+BRB,BB,Barbados,2,BHS,Bahamas,84,28.5,-6.7
+BRB,BB,Barbados,3,LCA,Saint Lucia,88,27.5,2.1
+BRB,BB,Barbados,4,MLT,Malta,32,39.3,2.2
+BRB,BB,Barbados,5,MDV,Maldives,86,28.2,1.7
+ECU,EC,Ecuador,1,GTM,Guatemala,115,22.7,-3.7
+ECU,EC,Ecuador,2,LKA,Sri Lanka,108,23.4,-1.1
+ECU,EC,Ecuador,3,JOR,Jordan,69,30.3,5.9
+ECU,EC,Ecuador,4,AZE,Azerbaijan,63,31.3,4.5
+ECU,EC,Ecuador,5,BOL,Bolivia,106,23.8,0.2
+BHS,BS,Bahamas,1,BRN,Brunei,67,30.9,-2.9
+BHS,BS,Bahamas,2,MLT,Malta,32,39.3,2.2
+BHS,BS,Bahamas,3,BRB,Barbados,82,29,-2
+BHS,BS,Bahamas,4,GUY,Guyana,116,22.7,-11.3
+BHS,BS,Bahamas,5,ISL,Iceland,23,43.9,0.3
+MNG,MN,Mongolia,1,JAM,Jamaica,91,26.5,1.3
+MNG,MN,Mongolia,2,ARM,Armenia,92,26.3,0.3
+MNG,MN,Mongolia,3,GEO,Georgia,52,34,7.3
+MNG,MN,Mongolia,4,BWA,Botswana,98,25.4,0.4
+MNG,MN,Mongolia,5,GAB,Gabon,118,21.5,-3.9
+MDV,MV,Maldives,1,MNE,Montenegro,50,34.4,7.7
+MDV,MV,Maldives,2,BLZ,Belize,122,21,-1.4
+MDV,MV,Maldives,3,SUR,Suriname,131,19.5,-2.9
+MDV,MV,Maldives,4,MUS,Mauritius,66,30.9,3.9
+MDV,MV,Maldives,5,TTO,Trinidad and Tobago,80,29.1,-1.7
+MAR,MA,Morocco,1,UKR,Ukraine,79,29.3,3.2
+MAR,MA,Morocco,2,UZB,Uzbekistan,99,25.2,2
+MAR,MA,Morocco,3,VEN,Venezuela,128,20.2,-4.2
+MAR,MA,Morocco,4,DZA,Algeria,94,25.9,-1.5
+MAR,MA,Morocco,5,IRQ,Iraq,110,23.1,-4.7
+LCA,LC,Saint Lucia,1,BRB,Barbados,82,29,-2
+LCA,LC,Saint Lucia,2,MDV,Maldives,86,28.2,1.7
+LCA,LC,Saint Lucia,3,BLZ,Belize,122,21,-1.4
+LCA,LC,Saint Lucia,4,MNE,Montenegro,50,34.4,7.7
+LCA,LC,Saint Lucia,5,BRN,Brunei,67,30.9,-2.9
+RUS,RU,Russia,1,MEX,Mexico,76,29.6,-7.7
+RUS,RU,Russia,2,TUR,Turkiye,49,35,-2.6
+RUS,RU,Russia,3,BRA,Brazil,44,35.6,0.4
+RUS,RU,Russia,4,JPN,Japan,16,48.5,1.1
+RUS,RU,Russia,5,THA,Thailand,64,31.1,1
+DOM,DO,Dominican Republic,1,BLR,Belarus,97,25.5,-2.3
+DOM,DO,Dominican Republic,2,AZE,Azerbaijan,63,31.3,4.5
+DOM,DO,Dominican Republic,3,SRB,Serbia,48,35.1,4.1
+DOM,DO,Dominican Republic,4,KAZ,Kazakhstan,57,32.9,-0.6
+DOM,DO,Dominican Republic,5,ECU,Ecuador,83,28.5,1.4
+JAM,JM,Jamaica,1,BWA,Botswana,98,25.4,0.4
+JAM,JM,Jamaica,2,GAB,Gabon,118,21.5,-3.9
+JAM,JM,Jamaica,3,ARM,Armenia,92,26.3,0.3
+JAM,JM,Jamaica,4,MDA,Moldova,61,31.9,7.1
+JAM,JM,Jamaica,5,BIH,Bosnia and Herzegovina,72,30,3.2
+ARM,AM,Armenia,1,BIH,Bosnia and Herzegovina,72,30,3.2
+ARM,AM,Armenia,2,JAM,Jamaica,91,26.5,1.3
+ARM,AM,Armenia,3,GAB,Gabon,118,21.5,-3.9
+ARM,AM,Armenia,4,BWA,Botswana,98,25.4,0.4
+ARM,AM,Armenia,5,GEO,Georgia,52,34,7.3
+EGY,EG,Egypt,1,PHL,Philippines,78,29.3,3.2
+EGY,EG,Egypt,2,VNM,Vietnam,54,33.7,6.5
+EGY,EG,Egypt,3,BGD,Bangladesh,126,20.6,-3.2
+EGY,EG,Egypt,4,IRN,Iran,104,24.3,-3.4
+EGY,EG,Egypt,5,KEN,Kenya,114,22.7,1.7
+DZA,DZ,Algeria,1,IRQ,Iraq,110,23.1,-4.7
+DZA,DZ,Algeria,2,UKR,Ukraine,79,29.3,3.2
+DZA,DZ,Algeria,3,ZAF,South Africa,65,31.1,2.5
+DZA,DZ,Algeria,4,COL,Colombia,59,32.1,1.9
+DZA,DZ,Algeria,5,MAR,Morocco,87,28.1,3.3
+SLV,SV,El Salvador,1,TKM,Turkmenistan,161,13.2,-11.5
+SLV,SV,El Salvador,2,PRY,Paraguay,96,25.7,0.4
+SLV,SV,El Salvador,3,LBY,Libya,103,24.3,-1.2
+SLV,SV,El Salvador,4,LBN,Lebanon,68,30.4,7.8
+SLV,SV,El Salvador,5,AZE,Azerbaijan,63,31.3,4.5
+PRY,PY,Paraguay,1,LBY,Libya,103,24.3,-1.2
+PRY,PY,Paraguay,2,TKM,Turkmenistan,161,13.2,-11.5
+PRY,PY,Paraguay,3,SLV,El Salvador,95,25.7,1.6
+PRY,PY,Paraguay,4,AZE,Azerbaijan,63,31.3,4.5
+PRY,PY,Paraguay,5,BLR,Belarus,97,25.5,-2.3
+BLR,BY,Belarus,1,AZE,Azerbaijan,63,31.3,4.5
+BLR,BY,Belarus,2,DOM,Dominican Republic,90,26.5,-3.5
+BLR,BY,Belarus,3,LBY,Libya,103,24.3,-1.2
+BLR,BY,Belarus,4,PRY,Paraguay,96,25.7,0.4
+BLR,BY,Belarus,5,TKM,Turkmenistan,161,13.2,-11.5
+BWA,BW,Botswana,1,MDA,Moldova,61,31.9,7.1
+BWA,BW,Botswana,2,GAB,Gabon,118,21.5,-3.9
+BWA,BW,Botswana,3,JAM,Jamaica,91,26.5,1.3
+BWA,BW,Botswana,4,ARM,Armenia,92,26.3,0.3
+BWA,BW,Botswana,5,BIH,Bosnia and Herzegovina,72,30,3.2
+UZB,UZ,Uzbekistan,1,AGO,Angola,140,17,-5
+UZB,UZ,Uzbekistan,2,CIV,Cote d'Ivoire,121,21.3,-0.5
+UZB,UZ,Uzbekistan,3,MAR,Morocco,87,28.1,3.3
+UZB,UZ,Uzbekistan,4,VEN,Venezuela,128,20.2,-4.2
+UZB,UZ,Uzbekistan,5,GHA,Ghana,113,22.8,1.6
+BTN,BT,Bhutan,1,DJI,Djibouti,130,19.6,0.3
+BTN,BT,Bhutan,2,SWZ,Eswatini,124,20.8,0.9
+BTN,BT,Bhutan,3,CPV,Cabo Verde,112,22.9,2.5
+BTN,BT,Bhutan,4,FJI,Fiji,101,24.6,2.2
+BTN,BT,Bhutan,5,SUR,Suriname,131,19.5,-2.9
+FJI,FJ,Fiji,1,SUR,Suriname,131,19.5,-2.9
+FJI,FJ,Fiji,2,BTN,Bhutan,100,24.8,5
+FJI,FJ,Fiji,3,CPV,Cabo Verde,112,22.9,2.5
+FJI,FJ,Fiji,4,SWZ,Eswatini,124,20.8,0.9
+FJI,FJ,Fiji,5,DJI,Djibouti,130,19.6,0.3
+NPL,NP,Nepal,1,CMR,Cameroon,123,20.9,1.5
+NPL,NP,Nepal,2,MLI,Mali,159,13.6,-3.1
+NPL,NP,Nepal,3,ZMB,Zambia,129,19.6,2.7
+NPL,NP,Nepal,4,SEN,Senegal,111,23,4.4
+NPL,NP,Nepal,5,BFA,Burkina Faso,144,16.4,0.3
+LBY,LY,Libya,1,PRY,Paraguay,96,25.7,0.4
+LBY,LY,Libya,2,TKM,Turkmenistan,161,13.2,-11.5
+LBY,LY,Libya,3,SLV,El Salvador,95,25.7,1.6
+LBY,LY,Libya,4,AZE,Azerbaijan,63,31.3,4.5
+LBY,LY,Libya,5,BLR,Belarus,97,25.5,-2.3
+IRN,IR,Iran,1,VNM,Vietnam,54,33.7,6.5
+IRN,IR,Iran,2,PHL,Philippines,78,29.3,3.2
+IRN,IR,Iran,3,ZAF,South Africa,65,31.1,2.5
+IRN,IR,Iran,4,THA,Thailand,64,31.1,1
+IRN,IR,Iran,5,EGY,Egypt,93,26,1.1
+KGZ,KG,Kyrgyzstan,1,COG,Congo,145,16.4,-2.9
+KGZ,KG,Kyrgyzstan,2,NIC,Nicaragua,120,21.3,1.1
+KGZ,KG,Kyrgyzstan,3,LAO,Laos,136,17.8,-0.9
+KGZ,KG,Kyrgyzstan,4,MRT,Mauritania,134,18.8,0.5
+KGZ,KG,Kyrgyzstan,5,PNG,Papua New Guinea,157,14.2,-6.6
+BOL,BO,Bolivia,1,TUN,Tunisia,73,29.8,6.7
+BOL,BO,Bolivia,2,JOR,Jordan,69,30.3,5.9
+BOL,BO,Bolivia,3,HND,Honduras,119,21.5,-0.3
+BOL,BO,Bolivia,4,PNG,Papua New Guinea,157,14.2,-6.6
+BOL,BO,Bolivia,5,GTM,Guatemala,115,22.7,-3.7
+NAM,NA,Namibia,1,MNG,Mongolia,85,28.5,3.9
+NAM,NA,Namibia,2,JAM,Jamaica,91,26.5,1.3
+NAM,NA,Namibia,3,LBN,Lebanon,68,30.4,7.8
+NAM,NA,Namibia,4,BWA,Botswana,98,25.4,0.4
+NAM,NA,Namibia,5,MDA,Moldova,61,31.9,7.1
+LKA,LK,Sri Lanka,1,VEN,Venezuela,128,20.2,-4.2
+LKA,LK,Sri Lanka,2,GTM,Guatemala,115,22.7,-3.7
+LKA,LK,Sri Lanka,3,ECU,Ecuador,83,28.5,1.4
+LKA,LK,Sri Lanka,4,MAR,Morocco,87,28.1,3.3
+LKA,LK,Sri Lanka,5,UKR,Ukraine,79,29.3,3.2
+PAK,PK,Pakistan,1,NGA,Nigeria,117,21.9,2.9
+PAK,PK,Pakistan,2,ETH,Ethiopia,142,16.9,-1.7
+PAK,PK,Pakistan,3,BGD,Bangladesh,126,20.6,-3.2
+PAK,PK,Pakistan,4,COD,DR Congo,160,13.3,-2.8
+PAK,PK,Pakistan,5,EGY,Egypt,93,26,1.1
+IRQ,IQ,Iraq,1,DZA,Algeria,94,25.9,-1.5
+IRQ,IQ,Iraq,2,UKR,Ukraine,79,29.3,3.2
+IRQ,IQ,Iraq,3,ZAF,South Africa,65,31.1,2.5
+IRQ,IQ,Iraq,4,COL,Colombia,59,32.1,1.9
+IRQ,IQ,Iraq,5,MAR,Morocco,87,28.1,3.3
+SEN,SN,Senegal,1,GIN,Guinea,156,14.2,-4.1
+SEN,SN,Senegal,2,BEN,Benin,127,20.4,2.8
+SEN,SN,Senegal,3,ZWE,Zimbabwe,133,18.8,-1.7
+SEN,SN,Senegal,4,CMR,Cameroon,123,20.9,1.5
+SEN,SN,Senegal,5,ZMB,Zambia,129,19.6,2.7
+CPV,CV,Cabo Verde,1,SUR,Suriname,131,19.5,-2.9
+CPV,CV,Cabo Verde,2,BTN,Bhutan,100,24.8,5
+CPV,CV,Cabo Verde,3,BLZ,Belize,122,21,-1.4
+CPV,CV,Cabo Verde,4,FJI,Fiji,101,24.6,2.2
+CPV,CV,Cabo Verde,5,DJI,Djibouti,130,19.6,0.3
+GHA,GH,Ghana,1,CIV,Cote d'Ivoire,121,21.3,-0.5
+GHA,GH,Ghana,2,AGO,Angola,140,17,-5
+GHA,GH,Ghana,3,CMR,Cameroon,123,20.9,1.5
+GHA,GH,Ghana,4,UZB,Uzbekistan,99,25.2,2
+GHA,GH,Ghana,5,KEN,Kenya,114,22.7,1.7
+KEN,KE,Kenya,1,AGO,Angola,140,17,-5
+KEN,KE,Kenya,2,GHA,Ghana,113,22.8,1.6
+KEN,KE,Kenya,3,MMR,Myanmar,148,16.1,-2.4
+KEN,KE,Kenya,4,CIV,Cote d'Ivoire,121,21.3,-0.5
+KEN,KE,Kenya,5,CMR,Cameroon,123,20.9,1.5
+GTM,GT,Guatemala,1,ECU,Ecuador,83,28.5,1.4
+GTM,GT,Guatemala,2,LKA,Sri Lanka,108,23.4,-1.1
+GTM,GT,Guatemala,3,JOR,Jordan,69,30.3,5.9
+GTM,GT,Guatemala,4,BOL,Bolivia,106,23.8,0.2
+GTM,GT,Guatemala,5,TUN,Tunisia,73,29.8,6.7
+GUY,GY,Guyana,1,CYP,Cyprus,36,38.3,4
+GUY,GY,Guyana,2,EST,Estonia,30,39.7,4.1
+GUY,GY,Guyana,3,BRN,Brunei,67,30.9,-2.9
+GUY,GY,Guyana,4,MLT,Malta,32,39.3,2.2
+GUY,GY,Guyana,5,BHR,Bahrain,53,33.8,-1.5
+NGA,NG,Nigeria,1,PAK,Pakistan,109,23.2,2.4
+NGA,NG,Nigeria,2,ETH,Ethiopia,142,16.9,-1.7
+NGA,NG,Nigeria,3,COD,DR Congo,160,13.3,-2.8
+NGA,NG,Nigeria,4,BGD,Bangladesh,126,20.6,-3.2
+NGA,NG,Nigeria,5,TZA,Tanzania,147,16.2,-1.8
+GAB,GA,Gabon,1,BWA,Botswana,98,25.4,0.4
+GAB,GA,Gabon,2,MDA,Moldova,61,31.9,7.1
+GAB,GA,Gabon,3,JAM,Jamaica,91,26.5,1.3
+GAB,GA,Gabon,4,ARM,Armenia,92,26.3,0.3
+GAB,GA,Gabon,5,BIH,Bosnia and Herzegovina,72,30,3.2
+HND,HN,Honduras,1,PNG,Papua New Guinea,157,14.2,-6.6
+HND,HN,Honduras,2,TUN,Tunisia,73,29.8,6.7
+HND,HN,Honduras,3,BOL,Bolivia,106,23.8,0.2
+HND,HN,Honduras,4,JOR,Jordan,69,30.3,5.9
+HND,HN,Honduras,5,NIC,Nicaragua,120,21.3,1.1
+NIC,NI,Nicaragua,1,KGZ,Kyrgyzstan,105,24.2,4.7
+NIC,NI,Nicaragua,2,COG,Congo,145,16.4,-2.9
+NIC,NI,Nicaragua,3,LAO,Laos,136,17.8,-0.9
+NIC,NI,Nicaragua,4,PNG,Papua New Guinea,157,14.2,-6.6
+NIC,NI,Nicaragua,5,MRT,Mauritania,134,18.8,0.5
+CIV,CI,Cote d'Ivoire,1,GHA,Ghana,113,22.8,1.6
+CIV,CI,Cote d'Ivoire,2,AGO,Angola,140,17,-5
+CIV,CI,Cote d'Ivoire,3,UZB,Uzbekistan,99,25.2,2
+CIV,CI,Cote d'Ivoire,4,CMR,Cameroon,123,20.9,1.5
+CIV,CI,Cote d'Ivoire,5,VEN,Venezuela,128,20.2,-4.2
+BLZ,BZ,Belize,1,SUR,Suriname,131,19.5,-2.9
+BLZ,BZ,Belize,2,CPV,Cabo Verde,112,22.9,2.5
+BLZ,BZ,Belize,3,MDV,Maldives,86,28.2,1.7
+BLZ,BZ,Belize,4,MNE,Montenegro,50,34.4,7.7
+BLZ,BZ,Belize,5,FJI,Fiji,101,24.6,2.2
+CMR,CM,Cameroon,1,NPL,Nepal,102,24.5,6.3
+CMR,CM,Cameroon,2,GHA,Ghana,113,22.8,1.6
+CMR,CM,Cameroon,3,SEN,Senegal,111,23,4.4
+CMR,CM,Cameroon,4,CIV,Cote d'Ivoire,121,21.3,-0.5
+CMR,CM,Cameroon,5,AGO,Angola,140,17,-5
+SWZ,SZ,Eswatini,1,DJI,Djibouti,130,19.6,0.3
+SWZ,SZ,Eswatini,2,BTN,Bhutan,100,24.8,5
+SWZ,SZ,Eswatini,3,FJI,Fiji,101,24.6,2.2
+SWZ,SZ,Eswatini,4,NAM,Namibia,107,23.8,2
+SWZ,SZ,Eswatini,5,CPV,Cabo Verde,112,22.9,2.5
+RWA,RW,Rwanda,1,TCD,Chad,166,10.9,-5.1
+RWA,RW,Rwanda,2,BEN,Benin,127,20.4,2.8
+RWA,RW,Rwanda,3,TJK,Tajikistan,146,16.4,-0.5
+RWA,RW,Rwanda,4,ZMB,Zambia,129,19.6,2.7
+RWA,RW,Rwanda,5,BFA,Burkina Faso,144,16.4,0.3
+BGD,BD,Bangladesh,1,EGY,Egypt,93,26,1.1
+BGD,BD,Bangladesh,2,PHL,Philippines,78,29.3,3.2
+BGD,BD,Bangladesh,3,PAK,Pakistan,109,23.2,2.4
+BGD,BD,Bangladesh,4,VNM,Vietnam,54,33.7,6.5
+BGD,BD,Bangladesh,5,IDN,Indonesia,77,29.5,0.3
+BEN,BJ,Benin,1,GIN,Guinea,156,14.2,-4.1
+BEN,BJ,Benin,2,SEN,Senegal,111,23,4.4
+BEN,BJ,Benin,3,TJK,Tajikistan,146,16.4,-0.5
+BEN,BJ,Benin,4,RWA,Rwanda,125,20.6,4.6
+BEN,BJ,Benin,5,HTI,Haiti,162,13.1,-5.9
+VEN,VE,Venezuela,1,LKA,Sri Lanka,108,23.4,-1.1
+VEN,VE,Venezuela,2,MAR,Morocco,87,28.1,3.3
+VEN,VE,Venezuela,3,UKR,Ukraine,79,29.3,3.2
+VEN,VE,Venezuela,4,UZB,Uzbekistan,99,25.2,2
+VEN,VE,Venezuela,5,CIV,Cote d'Ivoire,121,21.3,-0.5
+ZMB,ZM,Zambia,1,MLI,Mali,159,13.6,-3.1
+ZMB,ZM,Zambia,2,TCD,Chad,166,10.9,-5.1
+ZMB,ZM,Zambia,3,BFA,Burkina Faso,144,16.4,0.3
+ZMB,ZM,Zambia,4,NPL,Nepal,102,24.5,6.3
+ZMB,ZM,Zambia,5,RWA,Rwanda,125,20.6,4.6
+DJI,DJ,Djibouti,1,SWZ,Eswatini,124,20.8,0.9
+DJI,DJ,Djibouti,2,BTN,Bhutan,100,24.8,5
+DJI,DJ,Djibouti,3,FJI,Fiji,101,24.6,2.2
+DJI,DJ,Djibouti,4,CPV,Cabo Verde,112,22.9,2.5
+DJI,DJ,Djibouti,5,NAM,Namibia,107,23.8,2
+SUR,SR,Suriname,1,FJI,Fiji,101,24.6,2.2
+SUR,SR,Suriname,2,CPV,Cabo Verde,112,22.9,2.5
+SUR,SR,Suriname,3,BLZ,Belize,122,21,-1.4
+SUR,SR,Suriname,4,BTN,Bhutan,100,24.8,5
+SUR,SR,Suriname,5,MNE,Montenegro,50,34.4,7.7
+TGO,TG,Togo,1,TJK,Tajikistan,146,16.4,-0.5
+TGO,TG,Togo,2,SLE,Sierra Leone,151,15.4,1
+TGO,TG,Togo,3,RWA,Rwanda,125,20.6,4.6
+TGO,TG,Togo,4,BEN,Benin,127,20.4,2.8
+TGO,TG,Togo,5,LAO,Laos,136,17.8,-0.9
+ZWE,ZW,Zimbabwe,1,KHM,Cambodia,143,16.8,-4.1
+ZWE,ZW,Zimbabwe,2,HTI,Haiti,162,13.1,-5.9
+ZWE,ZW,Zimbabwe,3,SEN,Senegal,111,23,4.4
+ZWE,ZW,Zimbabwe,4,GIN,Guinea,156,14.2,-4.1
+ZWE,ZW,Zimbabwe,5,PNG,Papua New Guinea,157,14.2,-6.6
+MRT,MR,Mauritania,1,COG,Congo,145,16.4,-2.9
+MRT,MR,Mauritania,2,KGZ,Kyrgyzstan,105,24.2,4.7
+MRT,MR,Mauritania,3,LAO,Laos,136,17.8,-0.9
+MRT,MR,Mauritania,4,NIC,Nicaragua,120,21.3,1.1
+MRT,MR,Mauritania,5,TGO,Togo,132,19,2.7
+GMB,GM,Gambia,1,LSO,Lesotho,137,17.7,3.5
+GMB,GM,Gambia,2,GNB,Guinea-Bissau,170,10.1,-4
+GMB,GM,Gambia,3,LBR,Liberia,153,14.8,0.6
+GMB,GM,Gambia,4,TLS,Timor-Leste,139,17.2,2.4
+GMB,GM,Gambia,5,CAF,Central African Republic,171,9.1,-3.3
+LAO,LA,Laos,1,KGZ,Kyrgyzstan,105,24.2,4.7
+LAO,LA,Laos,2,COG,Congo,145,16.4,-2.9
+LAO,LA,Laos,3,NIC,Nicaragua,120,21.3,1.1
+LAO,LA,Laos,4,MRT,Mauritania,134,18.8,0.5
+LAO,LA,Laos,5,HTI,Haiti,162,13.1,-5.9
+LSO,LS,Lesotho,1,GNB,Guinea-Bissau,170,10.1,-4
+LSO,LS,Lesotho,2,GMB,Gambia,135,18.6,4.9
+LSO,LS,Lesotho,3,TLS,Timor-Leste,139,17.2,2.4
+LSO,LS,Lesotho,4,LBR,Liberia,153,14.8,0.6
+LSO,LS,Lesotho,5,CAF,Central African Republic,171,9.1,-3.3
+TLS,TL,Timor-Leste,1,GNB,Guinea-Bissau,170,10.1,-4
+TLS,TL,Timor-Leste,2,LSO,Lesotho,137,17.7,3.5
+TLS,TL,Timor-Leste,3,GMB,Gambia,135,18.6,4.9
+TLS,TL,Timor-Leste,4,DJI,Djibouti,130,19.6,0.3
+TLS,TL,Timor-Leste,5,SWZ,Eswatini,124,20.8,0.9
+AGO,AO,Angola,1,GHA,Ghana,113,22.8,1.6
+AGO,AO,Angola,2,CIV,Cote d'Ivoire,121,21.3,-0.5
+AGO,AO,Angola,3,UZB,Uzbekistan,99,25.2,2
+AGO,AO,Angola,4,KEN,Kenya,114,22.7,1.7
+AGO,AO,Angola,5,MAR,Morocco,87,28.1,3.3
+MDG,MG,Madagascar,1,MOZ,Mozambique,154,14.5,-0.3
+MDG,MG,Madagascar,2,NER,Niger,168,10.3,-4.7
+MDG,MG,Madagascar,3,MWI,Malawi,149,16.1,2.6
+MDG,MG,Madagascar,4,AFG,Afghanistan,164,11.9,-1.3
+MDG,MG,Madagascar,5,SOM,Somalia,158,14,-0.1
+ETH,ET,Ethiopia,1,NGA,Nigeria,117,21.9,2.9
+ETH,ET,Ethiopia,2,COD,DR Congo,160,13.3,-2.8
+ETH,ET,Ethiopia,3,TZA,Tanzania,147,16.2,-1.8
+ETH,ET,Ethiopia,4,PAK,Pakistan,109,23.2,2.4
+ETH,ET,Ethiopia,5,MMR,Myanmar,148,16.1,-2.4
+KHM,KH,Cambodia,1,ZWE,Zimbabwe,133,18.8,-1.7
+KHM,KH,Cambodia,2,SEN,Senegal,111,23,4.4
+KHM,KH,Cambodia,3,HTI,Haiti,162,13.1,-5.9
+KHM,KH,Cambodia,4,PNG,Papua New Guinea,157,14.2,-6.6
+KHM,KH,Cambodia,5,GIN,Guinea,156,14.2,-4.1
+BFA,BF,Burkina Faso,1,MLI,Mali,159,13.6,-3.1
+BFA,BF,Burkina Faso,2,TCD,Chad,166,10.9,-5.1
+BFA,BF,Burkina Faso,3,ZMB,Zambia,129,19.6,2.7
+BFA,BF,Burkina Faso,4,NER,Niger,168,10.3,-4.7
+BFA,BF,Burkina Faso,5,RWA,Rwanda,125,20.6,4.6
+COG,CG,Congo,1,KGZ,Kyrgyzstan,105,24.2,4.7
+COG,CG,Congo,2,NIC,Nicaragua,120,21.3,1.1
+COG,CG,Congo,3,LAO,Laos,136,17.8,-0.9
+COG,CG,Congo,4,MRT,Mauritania,134,18.8,0.5
+COG,CG,Congo,5,PNG,Papua New Guinea,157,14.2,-6.6
+TJK,TJ,Tajikistan,1,TGO,Togo,132,19,2.7
+TJK,TJ,Tajikistan,2,BEN,Benin,127,20.4,2.8
+TJK,TJ,Tajikistan,3,RWA,Rwanda,125,20.6,4.6
+TJK,TJ,Tajikistan,4,GIN,Guinea,156,14.2,-4.1
+TJK,TJ,Tajikistan,5,HTI,Haiti,162,13.1,-5.9
+TZA,TZ,Tanzania,1,MMR,Myanmar,148,16.1,-2.4
+TZA,TZ,Tanzania,2,UGA,Uganda,150,15.4,-1.9
+TZA,TZ,Tanzania,3,SDN,Sudan,163,13,-3.9
+TZA,TZ,Tanzania,4,ETH,Ethiopia,142,16.9,-1.7
+TZA,TZ,Tanzania,5,KEN,Kenya,114,22.7,1.7
+MMR,MM,Myanmar,1,UGA,Uganda,150,15.4,-1.9
+MMR,MM,Myanmar,2,TZA,Tanzania,147,16.2,-1.8
+MMR,MM,Myanmar,3,SDN,Sudan,163,13,-3.9
+MMR,MM,Myanmar,4,KEN,Kenya,114,22.7,1.7
+MMR,MM,Myanmar,5,NPL,Nepal,102,24.5,6.3
+MWI,MW,Malawi,1,SOM,Somalia,158,14,-0.1
+MWI,MW,Malawi,2,MDG,Madagascar,141,16.9,2.9
+MWI,MW,Malawi,3,NER,Niger,168,10.3,-4.7
+MWI,MW,Malawi,4,MOZ,Mozambique,154,14.5,-0.3
+MWI,MW,Malawi,5,AFG,Afghanistan,164,11.9,-1.3
+UGA,UG,Uganda,1,SDN,Sudan,163,13,-3.9
+UGA,UG,Uganda,2,MMR,Myanmar,148,16.1,-2.4
+UGA,UG,Uganda,3,TZA,Tanzania,147,16.2,-1.8
+UGA,UG,Uganda,4,NPL,Nepal,102,24.5,6.3
+UGA,UG,Uganda,5,MOZ,Mozambique,154,14.5,-0.3
+SLE,SL,Sierra Leone,1,LBR,Liberia,153,14.8,0.6
+SLE,SL,Sierra Leone,2,TGO,Togo,132,19,2.7
+SLE,SL,Sierra Leone,3,RWA,Rwanda,125,20.6,4.6
+SLE,SL,Sierra Leone,4,TJK,Tajikistan,146,16.4,-0.5
+SLE,SL,Sierra Leone,5,CAF,Central African Republic,171,9.1,-3.3
+LBR,LR,Liberia,1,SLE,Sierra Leone,151,15.4,1
+LBR,LR,Liberia,2,CAF,Central African Republic,171,9.1,-3.3
+LBR,LR,Liberia,3,TGO,Togo,132,19,2.7
+LBR,LR,Liberia,4,GMB,Gambia,135,18.6,4.9
+LBR,LR,Liberia,5,TJK,Tajikistan,146,16.4,-0.5
+MOZ,MZ,Mozambique,1,MDG,Madagascar,141,16.9,2.9
+MOZ,MZ,Mozambique,2,NER,Niger,168,10.3,-4.7
+MOZ,MZ,Mozambique,3,MWI,Malawi,149,16.1,2.6
+MOZ,MZ,Mozambique,4,AFG,Afghanistan,164,11.9,-1.3
+MOZ,MZ,Mozambique,5,SOM,Somalia,158,14,-0.1
+GIN,GN,Guinea,1,BEN,Benin,127,20.4,2.8
+GIN,GN,Guinea,2,SEN,Senegal,111,23,4.4
+GIN,GN,Guinea,3,HTI,Haiti,162,13.1,-5.9
+GIN,GN,Guinea,4,TJK,Tajikistan,146,16.4,-0.5
+GIN,GN,Guinea,5,ZWE,Zimbabwe,133,18.8,-1.7
+PNG,PG,Papua New Guinea,1,HND,Honduras,119,21.5,-0.3
+PNG,PG,Papua New Guinea,2,KGZ,Kyrgyzstan,105,24.2,4.7
+PNG,PG,Papua New Guinea,3,HTI,Haiti,162,13.1,-5.9
+PNG,PG,Papua New Guinea,4,NIC,Nicaragua,120,21.3,1.1
+PNG,PG,Papua New Guinea,5,TUN,Tunisia,73,29.8,6.7
+SOM,SO,Somalia,1,MWI,Malawi,149,16.1,2.6
+SOM,SO,Somalia,2,NER,Niger,168,10.3,-4.7
+SOM,SO,Somalia,3,TCD,Chad,166,10.9,-5.1
+SOM,SO,Somalia,4,MDG,Madagascar,141,16.9,2.9
+SOM,SO,Somalia,5,BFA,Burkina Faso,144,16.4,0.3
+MLI,ML,Mali,1,BFA,Burkina Faso,144,16.4,0.3
+MLI,ML,Mali,2,ZMB,Zambia,129,19.6,2.7
+MLI,ML,Mali,3,TCD,Chad,166,10.9,-5.1
+MLI,ML,Mali,4,NPL,Nepal,102,24.5,6.3
+MLI,ML,Mali,5,NER,Niger,168,10.3,-4.7
+COD,CD,DR Congo,1,ETH,Ethiopia,142,16.9,-1.7
+COD,CD,DR Congo,2,TZA,Tanzania,147,16.2,-1.8
+COD,CD,DR Congo,3,SDN,Sudan,163,13,-3.9
+COD,CD,DR Congo,4,NGA,Nigeria,117,21.9,2.9
+COD,CD,DR Congo,5,UGA,Uganda,150,15.4,-1.9
+TKM,TM,Turkmenistan,1,LBY,Libya,103,24.3,-1.2
+TKM,TM,Turkmenistan,2,PRY,Paraguay,96,25.7,0.4
+TKM,TM,Turkmenistan,3,SLV,El Salvador,95,25.7,1.6
+TKM,TM,Turkmenistan,4,AZE,Azerbaijan,63,31.3,4.5
+TKM,TM,Turkmenistan,5,LBN,Lebanon,68,30.4,7.8
+HTI,HT,Haiti,1,GIN,Guinea,156,14.2,-4.1
+HTI,HT,Haiti,2,ZWE,Zimbabwe,133,18.8,-1.7
+HTI,HT,Haiti,3,LAO,Laos,136,17.8,-0.9
+HTI,HT,Haiti,4,PNG,Papua New Guinea,157,14.2,-6.6
+HTI,HT,Haiti,5,BEN,Benin,127,20.4,2.8
+SDN,SD,Sudan,1,UGA,Uganda,150,15.4,-1.9
+SDN,SD,Sudan,2,TZA,Tanzania,147,16.2,-1.8
+SDN,SD,Sudan,3,MMR,Myanmar,148,16.1,-2.4
+SDN,SD,Sudan,4,MOZ,Mozambique,154,14.5,-0.3
+SDN,SD,Sudan,5,NPL,Nepal,102,24.5,6.3
+AFG,AF,Afghanistan,1,MDG,Madagascar,141,16.9,2.9
+AFG,AF,Afghanistan,2,MOZ,Mozambique,154,14.5,-0.3
+AFG,AF,Afghanistan,3,MWI,Malawi,149,16.1,2.6
+AFG,AF,Afghanistan,4,NER,Niger,168,10.3,-4.7
+AFG,AF,Afghanistan,5,SOM,Somalia,158,14,-0.1
+BDI,BI,Burundi,1,MWI,Malawi,149,16.1,2.6
+BDI,BI,Burundi,2,SOM,Somalia,158,14,-0.1
+BDI,BI,Burundi,3,AFG,Afghanistan,164,11.9,-1.3
+BDI,BI,Burundi,4,MDG,Madagascar,141,16.9,2.9
+BDI,BI,Burundi,5,CAF,Central African Republic,171,9.1,-3.3
+TCD,TD,Chad,1,BFA,Burkina Faso,144,16.4,0.3
+TCD,TD,Chad,2,MLI,Mali,159,13.6,-3.1
+TCD,TD,Chad,3,ZMB,Zambia,129,19.6,2.7
+TCD,TD,Chad,4,RWA,Rwanda,125,20.6,4.6
+TCD,TD,Chad,5,NER,Niger,168,10.3,-4.7
+NER,NE,Niger,1,MOZ,Mozambique,154,14.5,-0.3
+NER,NE,Niger,2,MDG,Madagascar,141,16.9,2.9
+NER,NE,Niger,3,BFA,Burkina Faso,144,16.4,0.3
+NER,NE,Niger,4,SOM,Somalia,158,14,-0.1
+NER,NE,Niger,5,TCD,Chad,166,10.9,-5.1
+GNB,GW,Guinea-Bissau,1,LSO,Lesotho,137,17.7,3.5
+GNB,GW,Guinea-Bissau,2,GMB,Gambia,135,18.6,4.9
+GNB,GW,Guinea-Bissau,3,TLS,Timor-Leste,139,17.2,2.4
+GNB,GW,Guinea-Bissau,4,LBR,Liberia,153,14.8,0.6
+GNB,GW,Guinea-Bissau,5,CAF,Central African Republic,171,9.1,-3.3
+CAF,CF,Central African Republic,1,LBR,Liberia,153,14.8,0.6
+CAF,CF,Central African Republic,2,SLE,Sierra Leone,151,15.4,1
+CAF,CF,Central African Republic,3,GMB,Gambia,135,18.6,4.9
+CAF,CF,Central African Republic,4,TGO,Togo,132,19,2.7
+CAF,CF,Central African Republic,5,LSO,Lesotho,137,17.7,3.5

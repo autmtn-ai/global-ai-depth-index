@@ -5,7 +5,7 @@ On publication day, run it against the issue's published index.json:
 
     python3 scripts/add_issue.py <issue> <path to index.json>
 
-    e.g. python3 scripts/add_issue.py 2026-q4 ../deck/public/quarterly/2026-q4/assets/index.json
+    e.g. python3 scripts/add_issue.py 2027-q1 ../deck/public/quarterly/2027-q1/assets/index.json
 
 It writes data/<issue>/: index.json (a byte-for-byte copy of the published file), the tidy CSV tables, and
 datapackage.json. Every value comes from index.json and nothing else; the rights, citation, attribution, and changes
@@ -141,7 +141,7 @@ PEER_LIST_FIELDS = ID + [
 
 def main():
     if len(sys.argv) != 3:
-        fail("usage: python3 scripts/add_issue.py <issue, e.g. 2026-q4> <path to the issue's published index.json>")
+        fail("usage: python3 scripts/add_issue.py <issue, e.g. 2027-q1> <path to the issue's published index.json>")
     issue, src = sys.argv[1], Path(sys.argv[2])
     raw = src.read_bytes()
     d = json.loads(raw)
